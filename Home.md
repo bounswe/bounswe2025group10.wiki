@@ -6,4 +6,5 @@ Members: <br>
 [Eren Akçin's CV](https://github.com/bounswe/bounswe2025group10/wiki/Eren-Akcin) <br>
 [Bora Toprak Temir](https://github.com/bounswe/bounswe2025group10/wiki/Toprak-Temir) <br>
 [Umut Şendağ](https://github.com/bounswe/bounswe2025group10/wiki/Umut-%C5%9Eenda%C4%9F) <br>
-[Berkay Ak's CV](https://github.com/bounswe/bounswe2025group10/wiki/Berkay-Ak)
+[Berkay Ak's CV](https://github.com/bounswe/bounswe2025group10/wiki/Berkay-Ak) <br>
+[Ceyda İrem Irwin](https://github.com/bounswe/bounswe2025group10/wiki/Ceyda-%C4%B0rem-Irwin)
