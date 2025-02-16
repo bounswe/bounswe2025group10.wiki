@@ -9,3 +9,4 @@ Members: <br>
 [Berkay Ak's CV](https://github.com/bounswe/bounswe2025group10/wiki/Berkay-Ak) <br>
 [Ceyda İrem Irwin](https://github.com/bounswe/bounswe2025group10/wiki/Ceyda-%C4%B0rem-Irwin) <br>
 [Cenk Yilmaz](https://github.com/bounswe/bounswe2025group10/wiki/Cenk-Yilmaz)
+[Mert Kirman](https://github.com/bounswe/bounswe2025group10/wiki/Mert-Kirman)
