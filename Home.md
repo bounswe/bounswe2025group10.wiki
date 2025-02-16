@@ -4,7 +4,7 @@
 
 <div align="center">
   <img src="https://github.com/bounswe/bounswe2025group10/blob/main/Images/eren.jpeg" width="200" height="200"><br>
-  <a href="https://github.com/bounswe/bounswe2025group10/wiki/Eren-Akcin"><strong>Eren Akçin</strong></a>
+  <a href="https://github.com/bounswe/bounswe2025group10/wiki/Eren-Akçin"><strong>Eren Akçin</strong></a>
 </div>
 
 [Bora Toprak Temir](https://github.com/bounswe/bounswe2025group10/wiki/Toprak-Temir)  
