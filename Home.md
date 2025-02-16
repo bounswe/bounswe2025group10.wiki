@@ -13,4 +13,4 @@
 [Ceyda İrem Irwin](https://github.com/bounswe/bounswe2025group10/wiki/Ceyda-%C4%B0rem-Irwin)  
 [Cenk Yilmaz](https://github.com/bounswe/bounswe2025group10/wiki/Cenk-Yilmaz)  
 [Mert Kirman](https://github.com/bounswe/bounswe2025group10/wiki/Mert-Kirman)  
-[Samed Kızılhan](https://github.com/bounswe/bounswe2025group10/wiki/Samed-K%C4%B1z%C4%B1lhan/_edit)
+[Samed Kızılhan](https://github.com/bounswe/bounswe2025group10/wiki/Samed-K%C4%B1z%C4%B1lhan)
