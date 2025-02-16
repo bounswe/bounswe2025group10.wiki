@@ -3,6 +3,7 @@
 ## Members:
 
 <img src="https://github.com/bounswe/bounswe2025group10/blob/main/Images/eren.jpeg" width="200" height="200">
+
 [Eren Akçin](https://github.com/bounswe/bounswe2025group10/wiki/Eren-Akcin)  
 [Bora Toprak Temir](https://github.com/bounswe/bounswe2025group10/wiki/Toprak-Temir)  
 [Umut Şendağ](https://github.com/bounswe/bounswe2025group10/wiki/Umut-%C5%9Eenda%C4%9F)  
