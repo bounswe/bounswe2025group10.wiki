@@ -1,4 +1,4 @@
-# Welcome to the bounswe2025group10 wiki!
+# Welcome to the bounswe2025group10 Wiki!
 
 ## Members:
 
