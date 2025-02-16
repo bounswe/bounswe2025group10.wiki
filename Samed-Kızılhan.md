@@ -1,5 +1,5 @@
 # About Me
-As a passionate computer engineering student, I am committed to continuous learning and growth in the ever-evolving field of software engineering.
+As a passionate computer engineering student, I am committed to continuous learning and growth in the ever-evolving field of computer science and technology.
 
 ## 👨‍💻 Samed Kızılhan  
 📍 Istanbul, Turkey  
