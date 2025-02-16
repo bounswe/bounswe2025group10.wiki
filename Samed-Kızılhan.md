@@ -1,1 +1,1 @@
-* Deneme *
+[Samed Kızılhan](https://github.com/bounswe/bounswe2025group10/wiki/Samed-K%C4%B1z%C4%B1lhan/_edit)* Deneme *
