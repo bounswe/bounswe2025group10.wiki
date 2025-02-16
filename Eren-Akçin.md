@@ -51,7 +51,7 @@
 ---
 
 ### 🎸 Extracurricular Activities  
-- ** Band Member, BUMK (Bogazici University Music Club)** 🎵  
+- **Band Member, BUMK (Bogazici University Music Club)** 🎵  
   - Managed multiple bands and performed as a guitarist.
 
 ---
