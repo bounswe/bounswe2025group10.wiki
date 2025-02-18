@@ -20,7 +20,7 @@
 </div>
  
 <div align="center">
-  <img src="https://github.com/bounswe/bounswe2025group10/blob/main/Images/basar.jpeg" width="200" height="200"><br>
+  <img src="https://github.com/bounswe/bounswe2025group10/blob/main/Images/basar.jpg" width="200" height="200"><br>
   <a href="https://github.com/bounswe/bounswe2025group10/wiki/Başar-Temiz"><strong>Başar Temiz</strong></a>
 </div>
 
