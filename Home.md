@@ -19,4 +19,8 @@
   <a href="https://github.com/bounswe/bounswe2025group10/wiki/Samed-K%C4%B1z%C4%B1lhan"><strong>Samed Kızılhan</strong></a>
 </div>
  
+<div align="center">
+  <img src="https://github.com/bounswe/bounswe2025group10/blob/main/Images/basar.jpeg" width="200" height="200"><br>
+  <a href="https://github.com/bounswe/bounswe2025group10/wiki/Başar-Temiz"><strong>Başar Temiz</strong></a>
+</div>
 
