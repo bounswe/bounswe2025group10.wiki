@@ -24,3 +24,4 @@
   <a href="https://github.com/bounswe/bounswe2025group10/wiki/Başar-Temiz"><strong>Başar Temiz</strong></a>
 </div>
 
+[Issue Conventions](https://github.com/bounswe/bounswe2025group10/wiki/Issue-Conventions)
