@@ -24,7 +24,7 @@ Welcome to the Boun SWE 2025 - Group 10 Wiki!
 [Mert Kirman](https://github.com/bounswe/bounswe2025group10/wiki/Mert-Kirman) 
 
 <div align="center">
-  <img src="https://github.com/bounswe/bounswe2025group10/blob/main/Images/Mustafa.jpeg" width="200" height="200"><br>
+  <img src="https://github.com/bounswe/bounswe2025group10/blob/main/Images/mustafaprofil.png" width="200" height="200"><br>
   <a href="https://github.com/bounswe/bounswe2025group10/wiki/Mustafa-Ocak"><strong>Mustafa Ocak</strong></a>
 </div>
 
