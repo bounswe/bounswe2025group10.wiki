@@ -1,6 +1,3 @@
-# Home
-Welcome to the Group 10 GitHub Wiki page!
-
 ## Table of Contents
 - [Members](https://github.com/bounswe/bounswe2025group10/wiki#-Members)
 - [Meeting Reports](https://github.com/bounswe/bounswe2025group10/wiki#-Meeting-Reports)
