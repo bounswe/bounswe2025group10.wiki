@@ -8,7 +8,7 @@
 
 
 # Meeting Reports
-- 
+- [Meeting 1](https://github.com/bounswe/bounswe2025group10/wiki/Meetings)
 
 
 
