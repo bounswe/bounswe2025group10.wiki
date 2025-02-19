@@ -1,5 +1,3 @@
-Mustafa Ocak
-
 ## 🏷️ Basic Information  
 - **Full Name:** {{Mustafa Ocak}}  
 - **Profession:** {{Entrepreneur}}  
