@@ -1,11 +1,11 @@
-:wave: Hello there! I'm **Cenk Yilmaz** ✌🏿
+## 🤙 About me 
+Hello there! I'm Cenk Yilmaz ✌🏿 and I don't like eating 🐟. 
 
-## :mortar_board: Education
+## 🎓 Education
 **Bogazici University, Istanbul, Turkey**  
 *Bachelor of Science in Computer Science (Minor in Management)*  
-**Oct. 2020 – 2026**  
 
-## :briefcase: Experience
+## 💼 Experience
 
 ### **Software Developer** | *Meeapps, Istanbul, Turkey*  
 **Jul 2024 – Present**  
@@ -13,8 +13,8 @@
 - Optimized **WebSocket** communications and low-level **C sockets**.  
 - Worked with **Docker, MySQL, PostgreSQL, and GitHub CI/CD** to support backend services and deployment pipelines.  
 
-## :telephone_receiver: Contact Me
+## 📞 Contact Me
 **:email: Email:** [cenkyilmaz48.5@gmail.com](mailto:cenkyilmaz48.5@gmail.com)  
 **:link: LinkedIn:** [linkedin.com/in/cenkylmz](https://linkedin.com/in/cenkylmz)  
 
-_Thanks for reading!_ :sparkles:
+_Thanks for reading!_ ✨ 
