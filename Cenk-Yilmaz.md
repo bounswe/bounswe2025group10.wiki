@@ -5,7 +5,7 @@
 *Bachelor of Science in Computer Science (Minor in Management)*  
 **Oct. 2020 – 2026**  
 
-# Contact
+# **:telephone_receiver: Contact Me
 **:email: Email:** [cenkyilmaz48.5@gmail.com](mailto:cenkyilmaz48.5@gmail.com)  
 **:link: LinkedIn:** [linkedin.com/in/cenkylmz](https://linkedin.com/in/cenkylmz)  
 
