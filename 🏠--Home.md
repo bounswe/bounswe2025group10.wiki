@@ -3,13 +3,13 @@ Welcome to the Boun SWE 2025 - Group 10 Wiki!
 
 
 
-# Table of Contents
+# 📌  Table of Contents
 •⁠  ⁠[Members](#-Members)  
 •⁠  ⁠[Weekly Meeting Reports](#-Meeting-Reports)  
 
 
 
-## Members:
+## 👥  Members:
 
 <div align="center">
   <img src="https://github.com/bounswe/bounswe2025group10/blob/main/Images/eren.jpeg" width="200" height="200"><br>
