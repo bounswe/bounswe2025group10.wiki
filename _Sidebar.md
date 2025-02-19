@@ -1,4 +1,9 @@
-# [Home](https://github.com/bounswe/bounswe2025group10/wiki)
+# Home
+Welcome to the Group 10 GitHub Wiki page!
+
+## Table of Contents
+- [Members](https://github.com/bounswe/bounswe2025group10/wiki#-Members)
+- [Meeting Reports](https://github.com/bounswe/bounswe2025group10/wiki#-Meeting-Reports)
 
 ## Members
 - [Bora Toprak Temir](https://github.com/bounswe/bounswe2025group10/wiki/Toprak-Temir)
@@ -12,7 +17,7 @@
 - [Başar Temiz](https://github.com/bounswe/bounswe2025group10/wiki/Başar-Temir)
 
 
-# Meeting Reports
+## Meeting Reports
 - [Meeting 1](https://github.com/bounswe/bounswe2025group10/wiki/Meetings)
 
 
