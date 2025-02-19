@@ -34,7 +34,7 @@ Welcome to the Boun SWE 2025 - Group 10 Wiki!
 </div>
 
 # Meeting Notes
-- [Meeting 1 - 16.02.2025](https://github.com/bounswe/bounswe2025group10/wiki/Meetings) _to be filled since our friend Mustafa who has taken on the task to write the meeting notes is yet to be taken into the GitHub page_
+- [Meeting 1 - 16.02.2025](https://github.com/bounswe/bounswe2025group10/wiki/Meetings) notes of the Meeting 1 can be seen via this link: https://docs.google.com/document/d/1Rb9ir0uE2553C7vSdBF2CBX8Wb5hCW1-hQFl2TGdmF8/edit?usp=sharing
 
 # Issue Conventions
 To be filled, partly with our first meeting notes and partly seeing what we'll need when actually starting to work together
