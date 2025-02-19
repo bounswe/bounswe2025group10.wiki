@@ -3,7 +3,7 @@ Welcome to the Boun SWE 2025 - Group 10 Wiki!
 
 
 
-# 📌  Table of Contents
+## 📌  Table of Contents
 •⁠  ⁠[Members](#-Members)  
 •⁠  ⁠[Weekly Meeting Reports](#-Meeting-Reports)  
 
