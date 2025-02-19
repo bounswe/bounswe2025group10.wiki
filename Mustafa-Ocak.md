@@ -1,26 +1,27 @@
 ## 🏷️ Basic Information  
-- **Full Name:** {{Mustafa Ocak}}  
-- **Profession:** {{Entrepreneur}}  
-- **Location:** {{Istanbul, TR}}  
+- **Full Name:** Mustafa Ocak
+- **Profession:** User  
+- **Location:** Istanbul, TR
 
 ## 💼 Experience  
-- **{{Current Position}}** at **{{XYZ Studios}}** ({{2025 - Present}})  
-- **{{Previous Position}}** at **{{Architecht}}** ({{2023 - 2024}})  
+- **Team Lead** at **XYZ Studios** (2025 - Present)  
+- **Software Engineer** at **Architecht** (2023 - 2024)  
 - **Expertise in:** {{Delegation, Sales}}  
 
 ## 📚 Education  
-- **{{Computer Engineering}}** – {{Boğaziçi University}} 
+- **Computer Engineering** – Boğaziçi University
 
 ## 🛠️ Skills  
-- {{Web Development}}  
-- {{Game Development}}  
-- {{Delegation}}  
-- {{Marketing & Sales}}  
+- Web Development
+- Game Development  
+- Delegation  
+- Marketing & Sales  
 
 ## 📂 Entrprises 
-- **{{XYZ Studios}}** – {{Creating quality. Fast.}}  
-- **{{AyshGames}}** – {{Created three games with a team of three gamers.}}  
+- **XYZ Studios** – Creating quality. Fast.  
+- **AyshGames** – Created three games with a team of three gamers.
+- **AyshTech** – Funded multiple devs. Provided mentorship. Created multiple apps.
 
 ## 🌐 Links  
-- **Website:** [{{Website}}]({{mustafaocak.xyz}})   
+- **Website:** [Website](mustafaocak.xyz)   
 
