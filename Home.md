@@ -1,4 +1,12 @@
-# Welcome to the bounswe2025group10 Wiki!
+# Welcome to the Boun SWE 2025 - Group 1 Wiki!
+
+
+
+# Table of Contents
+•⁠  ⁠[Members](#-Members)  
+•⁠  ⁠[Weekly Meeting Reports](#-Meeting-Reports)  
+
+
 
 ## Members:
 
@@ -24,4 +32,6 @@
   <a href="https://github.com/bounswe/bounswe2025group10/wiki/Başar-Temiz"><strong>Başar Temiz</strong></a>
 </div>
 
-[Issue Conventions](https://github.com/bounswe/bounswe2025group10/wiki/Issue-Conventions)
+
+
+# [Issue Conventions](https://github.com/bounswe/bounswe2025group10/wiki/Issue-Conventions)
