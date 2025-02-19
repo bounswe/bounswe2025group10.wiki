@@ -1,4 +1,4 @@
-# {{Mustafa Ocak}}  
+Mustafa Ocak
 
 ## 🏷️ Basic Information  
 - **Full Name:** {{Mustafa Ocak}}  
