@@ -3,8 +3,13 @@
 ## Members
 - [Bora Toprak Temir](https://github.com/bounswe/bounswe2025group10/wiki/Toprak-Temir)
 - [Eren Akçin](https://github.com/bounswe/bounswe2025group10/wiki/Eren-Akçin)
-- ... to be filled
-
+- [Umut Şendağ](https://github.com/bounswe/bounswe2025group10/wiki/Umut-Şendağ)
+- [Berkay Ak](https://github.com/bounswe/bounswe2025group10/wiki/Berkay-Ak)
+- [Ceyda İrem Irwin](https://github.com/bounswe/bounswe2025group10/wiki/Ceyda-İrem-Irwin)
+- [Cenk Yılmaz](https://github.com/bounswe/bounswe2025group10/wiki/Cenk-Yilmaz)
+- [Mert Kirman](https://github.com/bounswe/bounswe2025group10/wiki/Mert-Kirman)
+- [Samed Kızılhan](https://github.com/bounswe/bounswe2025group10/wiki/Samed-Kızılhan)
+- [Başar Temiz](https://github.com/bounswe/bounswe2025group10/wiki/Başar-Temir)
 
 
 # Meeting Reports
