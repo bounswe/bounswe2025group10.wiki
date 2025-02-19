@@ -2,8 +2,8 @@
 Hi, I'm Toprak. I'm a 3rd year Computer Engineering and Mathematics student at Bogazici University. My plans for future is getting my MsC and/or PhD working in Computer Science, AI and intersections with neuroscience. I am currently working with CoLoRs, AI and Robotics research lab.
 
 # Education
-### Bogazici University
-*Computer Engineering & Mathematics* 
+- Bogazici University  
+*Computer Engineering & Mathematics*  
 _2022-2027_
 
 
