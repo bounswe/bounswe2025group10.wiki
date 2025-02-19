@@ -32,6 +32,8 @@
   <a href="https://github.com/bounswe/bounswe2025group10/wiki/Başar-Temiz"><strong>Başar Temiz</strong></a>
 </div>
 
+# Meeting Notes
+- [Meeting 1 - 16.02.2025](https://github.com/bounswe/bounswe2025group10/wiki/Meetings) _to be filled since our friend Mustafa who has taken on the task to write the meeting notes is yet to be taken into the GitHub page_
 
-
-# [Issue Conventions](https://github.com/bounswe/bounswe2025group10/wiki/Issue-Conventions)
+# Issue Conventions
+To be filled, partly with our first meeting notes and partly seeing what we'll need when actually starting to work together
