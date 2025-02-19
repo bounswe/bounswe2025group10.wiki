@@ -23,5 +23,5 @@
 - **AyshTech** – Funded multiple devs. Provided mentorship. Created multiple apps.
 
 ## 🌐 Links  
-- **Website:** [Website](mustafaocak.xyz)   
+- **Website:** [mustafaocak.xyz](mustafaocak.xyz)   
 
