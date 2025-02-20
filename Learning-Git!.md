@@ -14,3 +14,23 @@ I was also familiar with Git thanks to various Computer Engineering courses, suc
 1. Create a new branch:
    ```bash
    git checkout -b feature/awesome-feature
+
+
+### Eren Akçin
+
+I learned Git through a combination of online tutorials and hands-on experience in software development projects. One of the most useful resources for me was this interactive Git tutorial:  
+[[Learn Git Branching](https://learngitbranching.js.org/)](https://learngitbranching.js.org/)
+
+One interesting Git fact I discovered is that **you can undo almost any mistake** using `git reflog`. This command tracks every action you take in Git, allowing you to recover lost commits, reset to previous states, and even retrieve deleted branches.
+
+**For example**:
+1. View the history of recent Git actions:
+   ```bash
+   git reflog
+   ```
+2. Reset to a previous commit safely:
+   ```bash
+   git reset --hard HEAD@{2}
+   ```
+
+This has saved me many times when I accidentally committed something wrong.
