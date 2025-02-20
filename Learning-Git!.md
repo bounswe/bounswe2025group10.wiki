@@ -19,7 +19,7 @@ I was also familiar with Git thanks to various Computer Engineering courses, suc
 ### Eren Akçin
 
 I learned Git through a combination of online tutorials and hands-on experience in software development projects. One of the most useful resources for me was this interactive Git tutorial:  
-[Learn Git Branching](https://learngitbranching.js.org/)](https://learngitbranching.js.org/)
+[Learning Branching](https://learngitbranching.js.org/)
 
 One interesting Git fact I discovered is that **you can undo almost any mistake** using `git reflog`. This command tracks every action you take in Git, allowing you to recover lost commits, reset to previous states, and even retrieve deleted branches.
 
