@@ -19,8 +19,8 @@ I am a 3rd year Computer Engineering student at Boğaziçi University with a dee
 
 ---
 ## 🛠 Technical Skills
-- ** Programming Languages:** Python, Java, C/C++, Assembly
-- ** Developer Tools: ** Docker, Git, JetBrains Softwares
+- **Programming Languages:** Python, Java, C/C++, Assembly
+- **Developer Tools:** Docker, Git, JetBrains Softwares
 
 ---
 ## Experience 💼
