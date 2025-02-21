@@ -34,3 +34,7 @@ One interesting Git fact I discovered is that **you can undo almost any mistake*
    ```
 
 This has saved me many times when I accidentally committed something wrong.
+
+### Mustafa Ocak
+
+I will learn git and update my notes here.
