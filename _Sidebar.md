@@ -7,6 +7,7 @@
 - [Eren Akçin](https://github.com/bounswe/bounswe2025group10/wiki/Eren-Akçin)
 - [Umut Şendağ](https://github.com/bounswe/bounswe2025group10/wiki/Umut-Şendağ)
 - [Berkay Ak](https://github.com/bounswe/bounswe2025group10/wiki/Berkay-Ak)
+- [Ömer Faruk Çelik](https://github.com/bounswe/bounswe2025group10/wiki/%C3%96mer-Faruk-%C3%87elik)
 - [Ceyda İrem Irwin](https://github.com/bounswe/bounswe2025group10/wiki/Ceyda-İrem-Irwin)
 - [Cenk Yılmaz](https://github.com/bounswe/bounswe2025group10/wiki/Cenk-Yilmaz)
 - [Mert Kirman](https://github.com/bounswe/bounswe2025group10/wiki/Mert-Kirman)
