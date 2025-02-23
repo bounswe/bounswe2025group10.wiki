@@ -38,3 +38,28 @@ This has saved me many times when I accidentally committed something wrong.
 ### Mustafa Ocak
 
 I will learn git and update my notes here.
+
+### Umut Şendağ
+
+I learned git through Youtube tutorials such as [Git and GitHub Tutorial for Beginners
+](https://www.youtube.com/watch?v=tRZGeaHPoaw) by Kevin Stratvert and [Git Tutorial for Beginners: Learn Git in 1 Hour](https://www.youtube.com/watch?v=8JJ101D3knE) by Programming with Mosh.
+
+I also had some experience with Git in previous CMPE courses and in my internship. In the previous courses I learned about the concepts of "What is a repository?" and "How to use a repository by commits, pushes, cloning, etc. Meanwhile, during my internship I got to use branches and pull requests.
+
+One useful thing we can use in git is to create a ".gitignore" file in order to make git not track some unnecessary or secret files.
+
+**For Example:**
+
+We can create this .gitignore file in order to make git not track the Images file and a text file named "secret.txt" in the root folder:
+
+```bash
+   # Ignores the Images file in the root directory.
+   # If we remove the first "/" it would ignore every directory named "Images" in any level
+   /Images/
+   
+   # Ignores the secret.txt directory in root.
+   /secret.txt
+   ```
+
+Another thing which is useful about arranging issues and/or pull requests is using the projects tab in Github. For example we can create a project for a feature to implement and add relevant issues to that project, adding them to "Todo", "In Progress", "Completed, or some custom columns. (I will organize this text further)
+
