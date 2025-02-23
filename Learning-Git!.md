@@ -63,3 +63,21 @@ We can create this .gitignore file in order to make git not track the Images fil
 
 Another thing which is useful about arranging issues and/or pull requests is using the projects tab in Github. For example we can create a project for a feature to implement and add relevant issues to that project, adding them to "Todo", "In Progress", "Completed, or some custom columns. (I will organize this text further)
 
+
+
+### Ceyda İrem Irwin
+
+I learned GitHub primarily through a blend of official documentation and engaging YouTube tutorials. One of the most comprehensive resources was the **official GitHub Docs** ([docs.github.com/en](https://docs.github.com/en)), which covers topics ranging from repository management and collaboration workflows to advanced features like GitHub Actions. I also gained practical insights from these two YouTube tutorials:
+<br>[Git and GitHub for Beginners - Crash Course](https://www.youtube.com/watch?v=RGOj5yH7evk)
+<br>[Git & GitHub Crash Course 2025](https://www.youtube.com/watch?v=vA5TTz6BXhY)
+
+These resources taught me several key concepts. For instance, I learned about the **git clone command** which is fundamental in Git for creating a local copy of an existing repository. It copies not only the files but also the entire commit history, branches, and tags from the remote repository, allowing you to work on the project offline or modify it on your local machine: 
+
+```bash
+   git clone https://github.com/username/repository.git
+   ```
+
+I also discovered how **pull requests** not only facilitate code reviews and discussions among team members but also ensure that only well-vetted changes are merged into the main branch. 
+
+Together, these resources have provided me with a solid foundation in using GitHub for version control, collaboration, and automation in real-world projects.
+
