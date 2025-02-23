@@ -1,8 +1,16 @@
-# Toplantı Gündemi - 23 Şubat 2025
+# Meeting Agenda - February 23, 2025
 
-## 1. Projeler
-- Hangi projede ilerleyeceğimiz
-- Seçilen proje için gereksinim (requirement) analizi
+## 1. Projects
+- Deciding which project to move forward with
+- Conducting a requirement analysis for the selected project
 
 ## 2. Issue Convention
-- Eren’in hazırladığı issue convention’ın analizi
+- Analyzing the **Issue Convention** prepared by Eren
+
+# Meeting Agenda - February 25, 2025
+
+## 1. Project #5
+- Exploring requirement analysis ideas for **Project #5**
+
+## 2. Google Form Process
+- Filling out the Backend/Frontend Google Form
