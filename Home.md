@@ -2,10 +2,32 @@
 
 ## Members:
 
+<!--  -->
+
 <div align="center">
   <img src="https://github.com/bounswe/bounswe2025group10/blob/main/Images/eren.jpeg" width="200" height="200"><br>
   <a href="https://github.com/bounswe/bounswe2025group10/wiki/Eren-Akçin"><strong>Eren Akçin</strong></a>
 </div>
+<br></br>
+
+<div align="center">
+  <img src="https://github.com/bounswe/bounswe2025group10/blob/main/Images/mustafaprofil.png" width="200" height="200"><br>
+  <a href="https://github.com/bounswe/bounswe2025group10/wiki/Mustafa-Ocak"><strong>Mustafa Ocak</strong></a>
+</div>
+<br></br>
+
+<div align="center">
+  <img src="https://github.com/bounswe/bounswe2025group10/blob/main/Images/Samed.jpeg" width="200" height="200"><br>
+  <a href="https://github.com/bounswe/bounswe2025group10/wiki/Samed-K%C4%B1z%C4%B1lhan"><strong>Samed Kızılhan</strong></a>
+</div>
+<br></br>
+
+<div align="center">
+  <img src="https://github.com/bounswe/bounswe2025group10/blob/main/Images/basar.jpg" width="200" height="200"><br>
+  <a href="https://github.com/bounswe/bounswe2025group10/wiki/Başar-Temiz"><strong>Başar Temiz</strong></a>
+</div>
+<br></br>
+
 
 [Bora Toprak Temir](https://github.com/bounswe/bounswe2025group10/wiki/Toprak-Temir)  
 [Umut Şendağ](https://github.com/bounswe/bounswe2025group10/wiki/Umut-%C5%9Eenda%C4%9F)  
@@ -14,21 +36,5 @@
 [Ceyda İrem Irwin](https://github.com/bounswe/bounswe2025group10/wiki/Ceyda-%C4%B0rem-Irwin)  
 [Cenk Yilmaz](https://github.com/bounswe/bounswe2025group10/wiki/Cenk-Yilmaz)  
 [Mert Kirman](https://github.com/bounswe/bounswe2025group10/wiki/Mert-Kirman) 
- 
-<div align="center">
-  <img src="https://github.com/bounswe/bounswe2025group10/blob/main/Images/mustafaprofil.png" width="200" height="200"><br>
-  <a href="https://github.com/bounswe/bounswe2025group10/wiki/Mustafa-Ocak"><strong>Mustafa Ocak</strong></a>
-</div> 
-
-<div align="center">
-  <img src="https://github.com/bounswe/bounswe2025group10/blob/main/Images/Samed.jpeg" width="200" height="200"><br>
-  <a href="https://github.com/bounswe/bounswe2025group10/wiki/Samed-K%C4%B1z%C4%B1lhan"><strong>Samed Kızılhan</strong></a>
-</div> 
-
-<div align="center">
-  <img src="https://github.com/bounswe/bounswe2025group10/blob/main/Images/basar.jpg" width="200" height="200"><br>
-  <a href="https://github.com/bounswe/bounswe2025group10/wiki/Başar-Temiz"><strong>Başar Temiz</strong></a>
-</div>
-
 
 [Issue Conventions](https://github.com/bounswe/bounswe2025group10/wiki/Issue-Conventions)
