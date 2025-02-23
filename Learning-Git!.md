@@ -81,3 +81,60 @@ I also discovered how **pull requests** not only facilitate code reviews and dis
 
 Together, these resources have provided me with a solid foundation in using GitHub for version control, collaboration, and automation in real-world projects.
 
+### Samed Kızılhan
+
+I learned Git and GitHub by taking a course in BTK Akademi. The course link is here: (https://www.btkakademi.gov.tr/portal/course/versiyon-kontrolleri-git-ve-github-19439)
+ 
+**Here is a quick summary:**
+
+### **Basic Git Commands**
+- **`git init`** - Initializes a new Git repository.
+- **`git add`** - Stages changes for the next commit.
+- **`git commit`** - Saves staged changes with a message.
+- **`git status`** - Shows the current state of the working directory and staging area.
+- **`git log`** - Displays the commit history.
+
+### **Branch Management**
+- **`git branch`** - Lists all branches in the repository.
+- **`git branch <branch_name>`** - Creates a new branch.
+- **`git switch <branch_name>`** - Switches to the specified branch.
+- **`git merge <branch_name>`** - Merges the specified branch into the current branch.
+
+### **Undoing Changes**
+- **`git restore`** - Discards changes in the working directory.
+- **`git checkout <commit_id>`** - Switches to a specific commit *(deprecated in favor of `git switch`)*.
+- **`git reset <commit_id>`** - Moves the HEAD to a specific commit, keeping changes.
+- **`git reset --hard <commit_id>`** - Moves the HEAD to a specific commit and **discards all changes**.
+- **`git revert <commit_id>`** - Creates a new commit that undoes a previous commit.
+
+### **Comparing Changes**
+- **`git diff <commit_id> <commit_id>`** - Shows the differences between two commits.
+
+---
+
+## **GitHub Commands**
+### **Remote Repository Management**
+- **`git remote add origin <url>`** - Links the local repository to a remote repository.
+- **`git push origin <branch_name>`** - Pushes local commits to a remote branch.
+
+### **Fetching & Pulling Updates**
+- **`git fetch`** - Downloads updates from the remote repository **without merging**.
+- **`git fetch origin <branch_name>`** - Downloads the latest updates of the specified branch (**<branch_name>**) from the remote repository (**origin**) **without merging**. *(Useful for examining changes before merging.)*
+- **`git pull`** - Fetches and merges updates from the remote repository.
+
+### **Cloning Repositories**
+- **`git clone <url>`** - Creates a local copy of a remote repository.
+
+---
+
+### Compare and Pull Request:
+- Used to propose changes from one branch to another, usually for review.
+
+### Fork:
+- Creates a copy of a repository under your GitHub account to make independent changes.
+
+### To make contributions to others' projects:
+1) **Fork the repository.**
+2) **Clone the forked repository locally.**
+3) **Make changes and push them to the remote repository.**
+4) **Create a pull request on GitHub.**
