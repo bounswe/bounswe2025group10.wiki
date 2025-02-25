@@ -1,6 +1,8 @@
-**Date:** 25 Feb 2025
+**Date:** 
+25 Feb 2025
 
 **Participants:**
+
 Başar Temiz - Mustafa Ocak - Samed Kızılhan - Umut Şendağ - Mert Kirman - Ömer Faruk Çelik - Toprak Temir - Ceyda Irwin - Berkay Ak - Eren Akçin
 
 **Agenda:** Selecting a project and achieving the requirement analysis & creating scenarios and questions related to the project
