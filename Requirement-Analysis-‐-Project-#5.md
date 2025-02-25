@@ -56,11 +56,15 @@ The users of our platform are individuals who seek to track and reduce their was
 - Lacks a structured method to measure waste reduction.  
 - Uncertain about effective eco-friendly product swaps.  
 
-### **How They Will Use the Platform:**  
+### **How They Would Use the Platform:**  
 - Logs waste to track personal progress.  
 - Seeks recommendations for eco-friendly alternatives.  
 - Participates in goal-setting and sustainability challenges.  
 
+### **How the System Would Keep the User Engaged:**
+- **Environmental Impact Visualization:** The system displays the total waste reduction impact by showing equivalent real-world savings. For example, “You’ve saved 50 plastic bottles so far—that’s enough to fill an entire trash bag!". This can also be done by showing the equivalent number of trees saved from being cut down, or liters of water saved from pollution.
+- **Personalized Progress Milestones:** The system notifies users when they hit significant waste reduction milestones, such as “You’ve reduced 20% more waste compared to last month—keep up the great work!”
+- **Real-Life Impact Stories:** The system shares stories from other users who have successfully cut their waste, creating motivation and a sense of community.
 ---
 
 ## **2. The Competitive Recycler**  
@@ -73,10 +77,15 @@ The users of our platform are individuals who seek to track and reduce their was
 - Needs consistent motivation to stay engaged in waste reduction efforts.  
 - Enjoys a sense of achievement but lacks measurable incentives.  
 
-### **How They Will Use the Platform:**  
+### **How They Would Use the Platform:**  
 - Competes on leaderboards and participates in waste reduction challenges.  
 - Earns badges and rewards for milestones.  
 - Shares progress and strategies with the community.  
+
+### **How the System Would Keep the User Engaged:**
+- **Progress Tracking with Dynamic Rankings:** Users receive updates about their leaderboard standing: “You’re now ranked #7! Just 10 more recycled items to reach the top 5!”
+- **Exclusive Rewards for High Achievers:** Users who reach certain milestones (e.g., 100 recycled items) unlock limited-time badges, special profile themes, or exclusive discount codes.
+- **Challenge Streaks:** If a user completes multiple challenges in a row, they earn streak bonuses. Example: “10-day recycling streak! Keep it up for a 50-point bonus!”
 
 ---
 
@@ -90,10 +99,17 @@ The users of our platform are individuals who seek to track and reduce their was
 - Overwhelmed by the vast amount of sustainability information.  
 - Needs simple, engaging ways to build sustainable habits.  
 
-### **How They Will Use the Platform:**  
+### **How They Would Use the Platform:**  
 - Starts with beginner-friendly challenges.  
 - Engages in discussions with experienced members to gain deeper insights.  
 - Uses an easy-to-follow waste tracking system to make incremental changes.  
+
+### **How the System Would Keep the User Engaged:**
+- **Incremental Goal System:** Users receive easy, progressively harder challenges to build habits:
+  - “Try using a reusable bottle for a week—earn 10 points!”
+  - “Next step: Cut down single-use plastics for 3 days!”
+
+- **Reminders to help build habits:** Users receive reminders when they haven't logged for 3 days, or a week.
 
 ---
 
