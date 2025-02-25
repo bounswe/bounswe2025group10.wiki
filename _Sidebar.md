@@ -21,6 +21,8 @@
 - [Meeting 2](https://github.com/bounswe/bounswe2025group10/wiki/Meeting-2-Notes)
 - [Meeting Agenda](https://github.com/bounswe/bounswe2025group10/wiki/Meeting-Agenda)
 
+## Learning Git
+- [Learning Git] (https://github.com/bounswe/bounswe2025group10/wiki/Learning-Git!)
 
 ## Issue Conventions
 - [Issue Conventions](https://github.com/bounswe/bounswe2025group10/wiki/Issue-Conventions)
