@@ -1,13 +1,130 @@
-## Summary
+# Summary
 
-## Draft Requirements
+# Draft Requirements
 
-## Elicitation Questions
+# Elicitation Questions
 
-## Specifics of the App
+# Specifics of the App
 
-## Boundaries of the App
+# Boundaries of the App
 
-## Definition of User / Audience
+# **Definition of Users / Audience**  
 
-## Scenarios / Use Cases
+The users of our platform are individuals who seek to track and reduce their waste. To design an application that effectively supports this audience, we must thoroughly understand their **motivations** and **pain points**. Gaining insight into what drives them and the challenges they face will allow us to shape a platform that aligns with their needs and encourages meaningful engagement.  
+
+---
+
+## **1. The Conscious Consumer**  
+**Profile:** Environmentally conscious professionals or students.  
+
+### **Motivation:**  
+- Wants to actively reduce waste but struggles with tracking progress and finding sustainable alternatives.  
+
+### **Pain Points:**  
+- Lacks a structured method to measure waste reduction.  
+- Uncertain about effective eco-friendly product swaps.  
+
+### **How They Will Use the Platform:**  
+- Logs waste to track personal progress.  
+- Seeks recommendations for eco-friendly alternatives.  
+- Participates in goal-setting and sustainability challenges.  
+
+---
+
+## **2. The Competitive Recycler**  
+**Profile:** Individuals who enjoy competition and gamification.  
+
+### **Motivation:**  
+- Wants to turn sustainability into a challenge by competing with others.  
+
+### **Pain Points:**  
+- Needs consistent motivation to stay engaged in waste reduction efforts.  
+- Enjoys a sense of achievement but lacks measurable incentives.  
+
+### **How They Will Use the Platform:**  
+- Competes on leaderboards and participates in waste reduction challenges.  
+- Earns badges and rewards for milestones.  
+- Shares progress and strategies with the community.  
+
+---
+
+## **3. The Curious Newcomer**  
+**Profile:** Students or young professionals new to sustainability.  
+
+### **Motivation:**  
+- Interested in becoming more eco-friendly but unsure where to start.  
+
+### **Pain Points:**  
+- Overwhelmed by the vast amount of sustainability information.  
+- Needs simple, engaging ways to build sustainable habits.  
+
+### **How They Will Use the Platform:**  
+- Starts with beginner-friendly challenges.  
+- Engages in discussions with experienced members to gain deeper insights.  
+- Uses an easy-to-follow waste tracking system to make incremental changes.  
+
+---
+
+# **Scenarios / Use Cases**  
+
+## **Scenario 1: The Conscious Consumer**  
+
+### **Intent:**  
+User wants to track their waste reduction progress and find sustainable alternatives to frequently used products.  
+
+### **How the System Facilitates the User:**  
+
+**1. Waste Tracking:**  
+User logs their weekly waste, categorizing items such as "Plastic bottles (3)," "Food waste (2 lbs)," and "Cardboard boxes (5)."  
+
+**2. Visual Progress Reports:**  
+The system generates a trend report, showing a steady decrease in plastic waste over three months, motivating the user.  
+
+**3. Community Engagement:**  
+User joins the “Plastic-Free July” challenge, competing with others to minimize single-use plastics.  
+
+**4. Rewards & Incentives:**  
+User earns 50 points for maintaining a zero-waste week, which can be redeemed for discounts on sustainable products.  
+
+---
+
+## **Scenario 2: The Competitive Recycler**  
+
+### **Intent:**  
+User wants to gamify their waste reduction journey and climb the leaderboard.  
+
+### **How the System Facilitates the User:**  
+
+**1. Gamified Challenges:**  
+User views the “Top Waste Reducers This Month” leaderboard and notices they are ranked #10.  
+
+**2. Achievements & Rewards:**  
+User earns the "Recycling Master" badge after successfully logging 100 properly sorted recyclable items.  
+
+**3. Community Challenges:**  
+User joins a “Recycle Right” challenge, uploading photos of accurately sorted recyclables for verification.  
+
+**4. Social Sharing & Engagement:**  
+The system prompts the user to share their progress: *"You just reduced 5 lbs of waste this month! Inspire others by sharing your journey."*  
+
+---
+
+## **Scenario 3: The Curious Newcomer**  
+
+### **Intent:**  
+User wants a simple and engaging way to begin their sustainability journey by tracking small steps toward reducing waste.  
+
+### **How the System Facilitates the User:**  
+
+**1. Beginner Challenges:**  
+The app suggests an easy starting point: *"Try our ‘One Plastic-Free Day’ challenge!"*  
+
+**2. Guided Learning:**  
+User follows a structured "Getting Started" guide, learning about recycling symbols and common mistakes.  
+
+**3. Low-Stakes Tracking:**  
+User logs a single-use coffee cup, prompting the system to suggest: *"Next time, bring a reusable mug—many cafés offer discounts for that!"*  
+
+**4. Progress Motivation:**  
+After a month, the system notifies the user: *“You’ve saved 12 coffee cups from landfill! That’s the equivalent of keeping one garbage bag out of the waste stream.”*  
+
