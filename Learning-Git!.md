@@ -138,3 +138,25 @@ I learned Git and GitHub by taking a course in BTK Akademi. The course link is h
 2) **Clone the forked repository locally.**
 3) **Make changes and push them to the remote repository.**
 4) **Create a pull request on GitHub.**
+
+
+### Mustafa Ocak
+
+I learned Git via AI and YouTube tutorials. Also I have been in team projects that required me to use Git frequently.
+
+Here are the commands that we will be using most of the time:
+
+1. **Pull the latest changes**  
+   ```bash
+   git pull origin main
+
+2. **Commit your changes**  
+   ```bash
+   git add .
+   git commit -m "Your change goes here"
+
+3. **Push changes to main**  
+   ```bash
+   git push origin main
+
+Important: Always run "git pull" first to avoid conflicts.
