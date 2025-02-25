@@ -19,6 +19,7 @@
 ## Meeting Reports
 - [Meeting 1](https://github.com/bounswe/bounswe2025group10/wiki/Meeting-1-Notes)
 - [Meeting 2](https://github.com/bounswe/bounswe2025group10/wiki/Meeting-2-Notes)
+- [Meeting 3](https://github.com/bounswe/bounswe2025group10/wiki/Meeting-3-Notes)
 - [Meeting Agenda](https://github.com/bounswe/bounswe2025group10/wiki/Meeting-Agenda)
 
 ## Learning Git
