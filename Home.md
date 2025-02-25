@@ -28,7 +28,12 @@
 </div>
 <br></br>
 
-[Umut Şendağ](https://github.com/bounswe/bounswe2025group10/wiki/Umut-%C5%9Eenda%C4%9F)  
+<div align="center">
+  <img src="https://github.com/bounswe/bounswe2025group10/blob/main/Images/umut.jpg" width="200" height="200"><br>
+  <a href="https://github.com/bounswe/bounswe2025group10/wiki/Umut-Şendağ"><strong>Umut Şendağ</strong></a>
+</div>
+<br></br>
+
 [Bora Toprak Temir](https://github.com/bounswe/bounswe2025group10/wiki/Toprak-Temir)  
 [Berkay Ak's CV](https://github.com/bounswe/bounswe2025group10/wiki/Berkay-Ak)  
 [Ömer Faruk Çelik's CV](https://github.com/bounswe/bounswe2025group10/wiki/%C3%96mer-Faruk-%C3%87elik)  
