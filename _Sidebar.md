@@ -1,6 +1,8 @@
 ## Table of Contents
 - [Members](https://github.com/bounswe/bounswe2025group10/wiki#-Members)
 - [Meeting Reports](https://github.com/bounswe/bounswe2025group10/wiki#-Meeting-Reports)
+- [Learning Git](https://github.com/bounswe/bounswe2025group10/wiki#-Learning-Git)
+- [Issue Conventions](https://github.com/bounswe/bounswe2025group10/wiki#-Issue-Conventions)
 
 ## Members
 - [Bora Toprak Temir](https://github.com/bounswe/bounswe2025group10/wiki/Toprak-Temir)
