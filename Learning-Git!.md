@@ -55,6 +55,7 @@ Here are the commands that we will be using most of the time:
    git push origin main
 
 Important: Always run "git pull" first to avoid conflicts.
+
 ### Ömer Faruk Çelik
 
 I learned the basics of Git from a crash course video [Git & GitHub Crash Course For Beginners](https://www.youtube.com/watch?v=SWYqp7iY_Tc&t=1s) This introductory resource taught me essential Git concepts, such as repository cloning, branching, and committing changes. Example workflow:
@@ -75,7 +76,7 @@ I learned the basics of Git from a crash course video [Git & GitHub Crash Course
 At work, I have further enhanced my skills by applying Git to various projects. I primarily use Git through the Visual Studio extension, which accelerates my workflow by visually displaying changes and differences in the code. When needed, I also use the terminal for direct command-line operations.
 With visual studio extension, you can directly stage your changes and commit them:
 
-<img width="219" alt="Screenshot 2025-02-25 at 10 42 04" src="https://github.com/user-attachments/assets/45087f9b-c855-4343-9d41-67381a053fec" />
+![Screenshot 2025-02-25 at 10 42 04 (1)](https://github.com/user-attachments/assets/e501f563-363a-4140-816f-c4d2d6d4268a)
 
 
 This combination of self-learning through online resources and hands-on experience at work has solidified my understanding of Git, enabling me to efficiently manage version control and collaborate on projects.
