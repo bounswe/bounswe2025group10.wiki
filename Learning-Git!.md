@@ -104,7 +104,7 @@ We can create this .gitignore file in order to make git not track the Images fil
    /secret.txt
    ```
 
-Another thing which is useful about arranging issues and/or pull requests is using the projects tab in Github. For example we can create a project for a feature to implement and add relevant issues to that project, adding them to "Todo", "In Progress", "Completed, or some custom columns. (I will organize this text further)
+Another thing which is useful about arranging issues and/or pull requests is using the projects tab in Github. For example we can create a project for a feature to implement and add relevant issues to that project, adding them to "Todo", "In Progress", "Completed, or some custom columns.
 
 
 
