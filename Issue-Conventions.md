@@ -31,6 +31,8 @@ Labels help categorize issues based on priority, type, and scope. The following 
 - `task` – General tasks that need to be done.
 - `documentation` – Issues related to updating documentation.
 - `question` – Clarifications or inquiries related to the project.
+- `research` – Subjects that must be researched.
+
 
 ## Issue Description Template
 Every issue should follow a structured format for better readability and understanding. Use the following template:
@@ -44,19 +46,19 @@ A clear and concise description of the issue.
 2. Step 2
 3. Step 3
 
-### Expected Behavior
+### Expected Behavior (For Bugs)
 Describe what should happen.
 
-### Actual Behavior
+### Actual Behavior (For Bugs)
 Describe what actually happens.
 
-### Proposed Solution (If Applicable)
+### Proposed Solution (If Applicable) (For Bugs)
 Provide any suggested fixes or improvements.
 
 ### Priority
 Label the issue with `pr:low`, `pr:high`, or `pr:urgent`.
 
-### Additional Context
+### Additional Context (If required)
 Add any other context, logs, or screenshots related to the issue.
 ```
 
