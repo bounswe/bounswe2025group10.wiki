@@ -4,6 +4,38 @@
 
 # Elicitation Questions
 
+Below are elicitation questions designed to clarify the specifics and boundaries of the project. These questions aim to eliminate ambiguity, prevent effort on unnecessary features, and ensure the final product aligns with customer needs:
+
+1. What is considered waste / which types of waste should the system track?
+2. Should there be a carbon footprint estimation feature alongside waste tracking?
+3. What should the visual progress report include?
+4. What kind of rewards / incentives should there be? (Reward points, t-shirts and accessories, coupons the user can spend in real life, etc.)
+5. Should the rewards system have a tiered structure based on difficulty levels of challenges? (Different rewards for challenges with different difficulty levels)
+6. What methods should be available for users to input their waste tracking data (manual entry, scanning receipts, etc.)?
+	- Should the platform estimate waste reduction based on product barcodes and shopping receipts?
+	- How should the platform verify the accuracy of self-reported waste tracking data?
+	- What mechanisms should be in place to prevent fraudulent activity in waste tracking?
+7. Should there be a reporting system for users to flag incorrect data entries or abuse?
+8. How should challenges be structured (time-based, goal-based, group - individual)?
+9. Are there leaderboards separate for individual rankings and team rankings?
+10. If team competition is allowed, are rewards distributed equally or will personal contribution inside the team be the determining factor?
+11. What social interaction features should be included (forums, messaging, sharing achievements)?
+	- What kind of user-generated content should be allowed (e.g., video guides, blog posts, discussion forums)?
+12. Who will be sharing the tips; the users in a forum-like environment or the app itself as educational quotes? 
+13. Who will be making the eco-friendly product recommendations, the app or users?
+14. Should the platform provide real-time notifications for progress updates or new challenges?
+15. How should community challenges be managed? Should users be able to create their own or is it the app's responsibility?
+16. Should users be able to suggest and vote on new challenge ideas? (Any kind of feedback)
+17. What types of gamification elements (badges, streaks, levels) should be included?
+18. How should the platform handle inactive users? Should there be reminders or re-engagement strategies? (Such as Duolingo bird messages, etc.)
+19. Should there be a mobile-first design approach, or will desktop users be equally prioritized?
+20. Regarding avatars of the users (if there will be any), should there be special avatars which users can unlock as rewards?
+21. Should users be able to share their achievements or progress on social media?
+22. Should users be able to invite friends or family to join? If so, how should the platform encourage users to do so? (Extra reward points, etc.)
+23. Should users have the option to customize the difficulty level of their challenges? (Filters to show desired difficulty level challenges? Easier challenges to tackle for the new users?)
+24. Regarding accessibility; what kind of support should the app provide for people with visual or hearing impairments, elderly people?
+25. Should leaderboards be reset periodically (e.g., monthly, annually) to give new users a chance to compete?
+
 # Specifics of the App
 
 # Boundaries of the App
