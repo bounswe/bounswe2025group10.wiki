@@ -76,7 +76,7 @@ I learned the basics of Git from a crash course video [Git & GitHub Crash Course
 At work, I have further enhanced my skills by applying Git to various projects. I primarily use Git through the Visual Studio extension, which accelerates my workflow by visually displaying changes and differences in the code. When needed, I also use the terminal for direct command-line operations.
 With visual studio extension, you can directly stage your changes and commit them:
 
-![Screenshot 2025-02-25 at 10 42 04 (1)](https://github.com/user-attachments/assets/e501f563-363a-4140-816f-c4d2d6d4268a)
+![Screenshot 2025-02-25 at 10 42 04 (3)](https://github.com/user-attachments/assets/89453ca7-8c7f-4764-9343-37d1b75bf5a8)
 
 
 This combination of self-learning through online resources and hands-on experience at work has solidified my understanding of Git, enabling me to efficiently manage version control and collaborate on projects.
