@@ -176,3 +176,24 @@ User logs a single-use coffee cup, prompting the system to suggest: *"Next time,
 **4. Progress Motivation:**  
 After a month, the system notifies the user: *“You’ve saved 12 coffee cups from landfill! That’s the equivalent of keeping one garbage bag out of the waste stream.”*  
 
+### **Scenario 4: The Community Organizer**
+
+### **Intent:**
+Wants to host a neighborhood clean-up and track how much waste is collected.
+
+### **How the System Facilitates the User:**  
+
+** 1.Create Group Challenge:**
+The organizer sets up “Neighborhood Green Week: Clean-Up Challenge” with a start/end date.
+
+** 2.Invitations:**
+Invites neighbors through the platform (or shares a unique link on social media or community boards).
+
+** 3.Real-Time Tracking:**
+As participants log the waste they collect or properly recycle, the system tallies a cumulative total.
+
+** 4.Milestone Updates:** 
+The platform automatically posts updates to the event feed: “Great job! We’ve collectively gathered 50 lbs of recyclable materials!”
+
+** 5.Celebratory Wrap-Up:**
+At the end of the challenge, the system sends out badges, discount codes from local eco-friendly businesses, and a final summary of the total impact.
