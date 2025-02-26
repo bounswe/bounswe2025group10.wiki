@@ -1,40 +1,65 @@
-# Summary
+# Zero Waste Challenge - Draft Requirements
 
-# Draft Requirements
+## 1. Summary
+The Zero Waste Challenge is a gamified platform designed to help individuals and communities track and reduce waste through goal-setting, friendly competition, and shared sustainability efforts.
 
-## Having a landing page and being able to register / log in users.
+---
 
-Also this landing page should show what's inside.
+## 2. Functional Requirements
 
-## Having an authenticaton system and satisfying following items:
-* Users can create accounts / log in
-* Having role-based access: regular users, moderators and etc.
+### 2.1 Landing Page & User Registration
+1. The platform shall have a landing page that provides an overview of the Zero Waste Challenge.  
+2. The landing page shall include testimonials, success stories, and a call to action such as **"Let's make the world a better place."**  
+3. Users shall be able to register and log in through the platform.  
 
-## Core Features
+### 2.2 Authentication System
+4. The authentication system shall allow users to create accounts and log in.  
+5. The authentication system shall support third-party authentication via **Google, Facebook, and Apple.**  
+6. The authentication system shall support **role-based access**, including regular users, moderators, and administrators.  
 
-### Personal Dashboard
-* Users can log waste entries
-* Automated progress visualizations (charts, graphs)
-* Weekly / Monthly summary reports
-* Users can set personal waste challenges and track them
-* Achievement panel for encouragement
+---
 
-### Community
-* Mass challenges every user can contribute
-* Leaderboards based on contributions
+## 3. Core Features
 
-### Social & Sharing
-* Users can post texts, images or videos
-* Comment & like system
+### 3.1 Personal Dashboard
+7. Users shall be able to log their waste entries through the dashboard.  
+8. The platform shall provide **automated progress visualizations** in the form of **charts and graphs.**  
+9. Users shall be able to **customize their visualizations** by selecting specific time ranges and metrics.  
+10. The system shall generate **weekly and monthly summary reports.**  
+11. The platform shall **send these reports via email notifications.**  
+12. Users shall be able to **set personal waste reduction challenges** and track their progress.  
+13. Personal challenges shall include **deadlines, rewards, and reminders.**  
+14. The dashboard shall feature an **achievement panel** to encourage user engagement.  
 
-### Additional Pages & Functionalities
-* Achievement page for users
-* Having a moderation system that will allow admins to;
-  * Moderate content
-  * Create mass challenges
-  * Manage user roles
+### 3.2 Community Engagement
+15. The platform shall support **mass sustainability challenges** that all users can contribute to.  
+16. The platform shall have a **leaderboard** to rank users based on their contributions.  
+17. The leaderboard shall feature **badges and rewards** for top contributors.  
 
-## Technical Requirements
+### 3.3 Social & Sharing
+18. Users shall be able to **create and share posts** containing **text, images, or videos.**  
+19. The platform shall support **hashtags** in posts to improve content organization.  
+20. Users shall have **personal profiles** displaying **bios and waste reduction statistics.**  
+21. The platform shall include a **comment and like system** for user engagement.  
+
+---
+
+## 4. Additional Features & Functionalities
+
+### 4.1 Achievement System
+22. The platform shall provide an **achievement page** where users can view their earned badges and milestones.  
+
+### 4.2 Sustainability Tips Integration
+23. The platform shall maintain a **database of eco-friendly habits.**  
+24. Users shall be able to **submit and vote on sustainability tips.**  
+
+### 4.3 Moderation System
+25. The platform shall have a **moderation system** that allows administrators to manage content and user interactions.  
+26. The content moderation system shall include one or more of the following mechanisms: **manual review, automated flagging, and a reporting system.**  
+27. Administrators shall be able to **create and manage mass sustainability challenges.**  
+28. Administrators shall be able to **assign and manage user roles.**  
+
+## Technical Requirements(will defined later)
 * Frontend: React
 * Backend: Java Spring
 * Database: MySQL
@@ -45,63 +70,35 @@ Also this landing page should show what's inside.
 
 Below are elicitation questions designed to clarify the specifics and boundaries of the project. These questions aim to eliminate ambiguity, prevent effort on unnecessary features, and ensure the final product aligns with customer needs:
 
-### Waste Management Related Questions:
-1. What is considered waste / which types of waste should the system track?  
-2. Should there be a carbon footprint estimation feature alongside waste tracking?  
-
-### User Interactions Related Questions:
-3. What methods should be available for users to input their waste tracking data (manual entry, scanning receipts, etc.)?  
-
-   - Should the platform estimate waste reduction based on product barcodes and shopping receipts?  
-   - How should the platform verify the accuracy of self-reported waste tracking data?  
-   - What mechanisms should be in place to prevent fraudulent activity in waste tracking?  
-
-4. Should there be a reporting system for users to flag incorrect data entries or abuse?  
-5. What social interaction features should be included (forums, messaging, sharing achievements)?  
-
-   - What kind of user-generated content should be allowed (e.g., video guides, blog posts, discussion forums)?  
-
-6. Should users be able to suggest and vote on new challenge ideas? (Any kind of feedback)  
-7. Should users be able to share their achievements or progress on social media?  
-8. Should users be able to invite friends or family to join? If so, how should the platform encourage users to do so? (Extra reward points, etc.)  
-9. Should users have the option to customize the difficulty level of their challenges?  
-
-   - Filters to show desired difficulty level challenges?  
-   - Easier challenges to tackle for new users?  
-
-### Rewards/Points System Related Questions:
-10. What should the visual progress report include?  
-11. What kind of rewards/incentives should there be? (Reward points, t-shirts and accessories, coupons the user can spend in real life, etc.)  
-12. Should the rewards system have a tiered structure based on difficulty levels of challenges?  
-
-   - Different rewards for challenges with different difficulty levels?  
-
-13. How should challenges be structured (time-based, goal-based, group - individual)?  
-14. Are there leaderboards separate for individual rankings and team rankings?  
-15. If team competition is allowed, are rewards distributed equally or will personal contribution inside the team be the determining factor?  
-16. What types of gamification elements (badges, streaks, levels) should be included?  
-17. Regarding avatars of the users (if there will be any), should there be special avatars which users can unlock as rewards?  
-18. Should leaderboards be reset periodically (e.g., monthly, annually) to give new users a chance to compete?  
-
-### App Related Questions:
-19. Who will be sharing the tips; the users in a forum-like environment or the app itself as educational quotes?  
-20. Who will be making the eco-friendly product recommendations, the app or users?  
-21. Should the platform provide real-time notifications for progress updates or new challenges?  
-22. How should community challenges be managed?  
-
-   - Should users be able to create their own, or is it the app's responsibility?  
-
-23. How should the platform handle inactive users?  
-
-   - Should there be reminders or re-engagement strategies? (Such as Duolingo bird messages, etc.)  
-
-24. Should there be a mobile-first design approach, or will desktop users be equally prioritized?  
-25. Regarding accessibility, what kind of support should the app provide for:  
-
-   - People with visual or hearing impairments?  
-   - Elderly people?  
-
-
+1. What is considered waste / which types of waste should the system track?
+2. Should there be a carbon footprint estimation feature alongside waste tracking?
+3. What should the visual progress report include?
+4. What kind of rewards / incentives should there be? (Reward points, t-shirts and accessories, coupons the user can spend in real life, etc.)
+5. Should the rewards system have a tiered structure based on difficulty levels of challenges? (Different rewards for challenges with different difficulty levels)
+6. What methods should be available for users to input their waste tracking data (manual entry, scanning receipts, etc.)?
+	- Should the platform estimate waste reduction based on product barcodes and shopping receipts?
+	- How should the platform verify the accuracy of self-reported waste tracking data?
+	- What mechanisms should be in place to prevent fraudulent activity in waste tracking?
+7. Should there be a reporting system for users to flag incorrect data entries or abuse?
+8. How should challenges be structured (time-based, goal-based, group - individual)?
+9. Are there leaderboards separate for individual rankings and team rankings?
+10. If team competition is allowed, are rewards distributed equally or will personal contribution inside the team be the determining factor?
+11. What social interaction features should be included (forums, messaging, sharing achievements)?
+	- What kind of user-generated content should be allowed (e.g., video guides, blog posts, discussion forums)?
+12. Who will be sharing the tips; the users in a forum-like environment or the app itself as educational quotes? 
+13. Who will be making the eco-friendly product recommendations, the app or users?
+14. Should the platform provide real-time notifications for progress updates or new challenges?
+15. How should community challenges be managed? Should users be able to create their own or is it the app's responsibility?
+16. Should users be able to suggest and vote on new challenge ideas? (Any kind of feedback)
+17. What types of gamification elements (badges, streaks, levels) should be included?
+18. How should the platform handle inactive users? Should there be reminders or re-engagement strategies? (Such as Duolingo bird messages, etc.)
+19. Should there be a mobile-first design approach, or will desktop users be equally prioritized?
+20. Regarding avatars of the users (if there will be any), should there be special avatars which users can unlock as rewards?
+21. Should users be able to share their achievements or progress on social media?
+22. Should users be able to invite friends or family to join? If so, how should the platform encourage users to do so? (Extra reward points, etc.)
+23. Should users have the option to customize the difficulty level of their challenges? (Filters to show desired difficulty level challenges? Easier challenges to tackle for the new users?)
+24. Regarding accessibility; what kind of support should the app provide for people with visual or hearing impairments, elderly people?
+25. Should leaderboards be reset periodically (e.g., monthly, annually) to give new users a chance to compete?
 
 # Specifics of the App
 
