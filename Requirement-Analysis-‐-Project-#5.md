@@ -1,8 +1,17 @@
 # Summary
 
-# Draft Requirements
+## Draft Requirements
 
-# Elicitation Questions
+# Having a landing page and being able to register / log in users.
+
+# Having an authenticaton system and satisfying following items:
+* Users can create accounts / log in
+* Having role-based access: regular users, moderators and etc.
+
+# Core Features
+
+
+## Elicitation Questions
 
 Below are elicitation questions designed to clarify the specifics and boundaries of the project. These questions aim to eliminate ambiguity, prevent effort on unnecessary features, and ensure the final product aligns with customer needs:
 
