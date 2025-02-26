@@ -30,9 +30,9 @@ Also this landing page should show what's inside.
 ### Additional Pages & Functionalities
 * Achievement page for users
 * Having a moderation system that will allow admins to;
-* * Moderate content
-* * Create mass challenges
-* * Manage user roles
+ * Moderate content
+ * Create mass challenges
+ * Manage user roles
 
 ## Technical Requirements
 * Frontend: React
