@@ -295,7 +295,7 @@ At the end of the challenge, the system sends out badges, discount codes from lo
 ### **Requirements covered**
 
 * 15 . The platform shall support mass sustainability challenges that all users can contribute to.
-* 17 . The leaderboard shall feature badges and rewards for top contributors.
+* 17 . The leaderboard shall feature badges for top contributors.
 * 18 . Users shall be able to create and share posts containing text, images, or videos.
 * 21 . The platform shall include a comment and like system for user engagement.
 * 22 . The platform shall provide an achievement page where users can view their earned badges.
