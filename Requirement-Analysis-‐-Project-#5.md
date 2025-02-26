@@ -34,7 +34,7 @@ The Zero Waste Challenge is a gamified platform designed to help individuals and
 ### 3.2 Community Engagement
 15. The platform shall support **mass sustainability challenges** that all users can contribute to.  
 16. The platform shall have a **leaderboard** to rank users based on their contributions.  
-17. The leaderboard shall feature **badges** for top contributors.  
+17. The leaderboard shall feature **badges and rewards** for top contributors.  
 
 ### 3.3 Social & Sharing
 18. Users shall be able to **create and share posts** containing **text, images, or videos.**  
