@@ -111,7 +111,7 @@ The users of our platform are individuals who seek to track and reduce their was
 ---
 
 ## **1. The Conscious Consumer**  
-**Profile:** Environmentally conscious professionals or students.  
+**Profile:** Alex 29, an environmentally conscious professionals or students.  
 
 ### **Motivation:**  
 - Wants to actively reduce waste but struggles with tracking progress and finding sustainable alternatives.  
@@ -129,6 +129,7 @@ The users of our platform are individuals who seek to track and reduce their was
 - **Environmental Impact Visualization:** The system displays the total waste reduction impact by showing equivalent real-world savings. For example, “You’ve saved 50 plastic bottles so far—that’s enough to fill an entire trash bag!". This can also be done by showing the equivalent number of trees saved from being cut down, or liters of water saved from pollution.
 - **Personalized Progress Milestones:** The system notifies users when they hit significant waste reduction milestones, such as “You’ve reduced 20% more waste compared to last month—keep up the great work!”
 - **Real-Life Impact Stories:** The system shares stories from other users who have successfully cut their waste, creating motivation and a sense of community.
+
 ---
 
 ## **2. The Competitive Recycler**  
@@ -182,76 +183,105 @@ The users of our platform are individuals who seek to track and reduce their was
 ## **Scenario 1: The Conscious Consumer**  
 
 ### **Intent:**  
-User wants to track their waste reduction progress and find sustainable alternatives to frequently used products.  
+Alex wants to track their waste reduction progress and find sustainable alternatives to frequently used products.  
 
 ### **How the System Facilitates the User:**  
 
 **1. Waste Tracking:**  
-User logs their weekly waste, categorizing items such as "Plastic bottles (3)," "Food waste (2 lbs)," and "Cardboard boxes (5)."  
+Alex logs their weekly waste, categorizing items such as "Plastic bottles (3)," "Food waste (2 lbs)," and "Cardboard boxes (5)." He can change his visualization preferences to see his data in different time ranges and metrics.
 
-**2. Visual Progress Reports:**  
-The system generates a trend report, showing a steady decrease in plastic waste over three months, motivating the user.  
+**2. Progress Reports:**  
+The system generates a trend report inside the system and via emails, showing a steady decrease in plastic waste over three months, motivating the user.  
 
 **3. Community Engagement:**  
-User joins the “Plastic-Free July” challenge, competing with others to minimize single-use plastics.  
+Alex joins the “Plastic-Free July” challenge, competing with others to minimize single-use plastics.  
 
 **4. Rewards & Incentives:**  
-User earns 50 points for maintaining a zero-waste week, which can be redeemed for discounts on sustainable products.  
+Alex earns 50 points for maintaining a zero-waste week, which can be redeemed for discounts on sustainable products.  
 
+### **Requirements covered**
+
+* 7 . Users shall be able to log their waste entries through the dashboard.
+* 8 . The platform shall provide automated progress visualizations in the form of charts and graphs.
+* 9 . Users shall be able to customize their visualizations by selecting specific time ranges and metrics.
+* 10 . The system shall generate weekly and monthly summary reports on waste entries.
+* 11 . The platform shall send these reports via email notifications.
+* 13 . Personal challenges shall include deadlines, rewards, and reminders.
+* 15 . The dashboard shall feature an achievement panel to encourage user engagement.
 ---
 
 ## **Scenario 2: The Competitive Recycler**  
 
 ### **Intent:**  
-User wants to gamify their waste reduction journey and climb the leaderboard.  
+Jordan 35, a competitive person who enjoys gamification and community challenges wants to gamify their waste reduction journey and climb the leaderboard.  
 
 ### **How the System Facilitates the User:**  
 
 **1. Gamified Challenges:**  
-User views the “Top Waste Reducers This Month” leaderboard and notices they are ranked #10.  
+Jordan views the “Top Waste Reducers This Month” leaderboard and notices they are ranked #10.  
 
 **2. Achievements & Rewards:**  
-User earns the "Recycling Master" badge after successfully logging 100 properly sorted recyclable items.  
+Jordan earns the "Recycling Master" badge after successfully logging 100 properly sorted recyclable items.  
 
 **3. Community Challenges:**  
-User joins a “Recycle Right” challenge, uploading photos of accurately sorted recyclables for verification.  
+Jordan joins a “Recycle Right” challenge, uploading photos of accurately sorted recyclables for verification. In this challenge he can see other person's contributions via hashtags and support the other contributors through likes and comments.
 
 **4. Social Sharing & Engagement:**  
-The system prompts the user to share their progress: *"You just reduced 5 lbs of waste this month! Inspire others by sharing your journey."*  
+The system prompts Jordan to share their progress: *"You just reduced 5 lbs of waste this month! Inspire others by sharing your journey."*  
+
+**5. Setting Personal Challenges:**
+Jordan creates some personal challenges for himself and track his progress in these challenges.
+
+### **Requirements covered**
+
+* 12 . Users shall be able to set personal waste reduction challenges and track their progress.
+* 16 . The platform shall have a leaderboard to rank users based on their contributions.
+* 17 . The leaderboard shall feature badges for top contributors.
+* 18 . Users shall be able to create and share posts containing text, images, or videos.
+* 19 . The platform shall support hashtags in posts to improve content organization.
+* 21 . The platform shall include a comment and like system for user engagement.
+* 22 . The platform shall provide an achievement page where users can view their earned badges.
 
 ---
 
 ## **Scenario 3: The Curious Newcomer**  
 
 ### **Intent:**  
-User wants a simple and engaging way to begin their sustainability journey by tracking small steps toward reducing waste.  
+Chris 24, who is a college student who is new to sustainability but wants to learn without feeling overwhelmed wants a simple and engaging way to begin their sustainability journey by tracking small steps toward reducing waste.  
 
 ### **How the System Facilitates the User:**  
 
-**1. Beginner Challenges:**  
+**1. Profile Creation:**
+Chris creates a personal profile. His profile will display his bios and statistics in waste reduction.
+
+**2. Beginner Challenges:**  
 The app suggests an easy starting point: *"Try our ‘One Plastic-Free Day’ challenge!"*  
 
-**2. Guided Learning:**  
-User follows a structured "Getting Started" guide, learning about recycling symbols and common mistakes.  
+**3. Guided Learning:**  
+Chris follows a structured "Getting Started" guide, learning about recycling symbols and common mistakes.  
 
-**3. Low-Stakes Tracking:**  
-User logs a single-use coffee cup, prompting the system to suggest: *"Next time, bring a reusable mug—many cafés offer discounts for that!"*  
+**4. Low-Stakes Tracking:**  
+Chris logs a single-use coffee cup, prompting the system to suggest: *"Next time, bring a reusable mug—many cafés offer discounts for that!"*  
 
 **4. Progress Motivation:**  
 After a month, the system notifies the user: *“You’ve saved 12 coffee cups from landfill! That’s the equivalent of keeping one garbage bag out of the waste stream.”*  
 
+### **Requirements covered**
+* 7 . Users shall be able to log their waste entries through the dashboard.
+* 20 . Users shall have personal profiles displaying bios and waste reduction statistics.
+
 ## **Scenario 4: The Community Organizer**  
 
 ### **Intent:**
-Wants to host a neighborhood clean-up and track how much waste is collected.
+Diana 35, an activist who wants to host a neighborhood clean-up and track how much waste is collected.
 
 ### **How the System Facilitates the User:**  
 
 **1.Create Group Challenge:**
-The organizer sets up “Neighborhood Green Week: Clean-Up Challenge” with a start/end date.
+Diana sets up “Neighborhood Green Week: Clean-Up Challenge” with a start/end date.
 
 **2.Invitations:**
-Invites neighbors through the platform (or shares a unique link on social media or community boards).
+Diana invites neighbors through the platform (or shares a unique link on social media or community boards).
 
 **3.Real-Time Tracking:**
 As participants log the waste they collect or properly recycle, the system tallies a cumulative total.
@@ -261,3 +291,15 @@ The platform automatically posts updates to the event feed: “Great job! We’v
 
 **5.Celebratory Wrap-Up:**
 At the end of the challenge, the system sends out badges, discount codes from local eco-friendly businesses, and a final summary of the total impact.
+
+### **Requirements covered**
+
+* 15 . The platform shall support mass sustainability challenges that all users can contribute to.
+* 17 . The leaderboard shall feature badges and rewards for top contributors.
+* 18 . Users shall be able to create and share posts containing text, images, or videos.
+* 21 . The platform shall include a comment and like system for user engagement.
+* 22 . The platform shall provide an achievement page where users can view their earned badges.
+
+
+
+
