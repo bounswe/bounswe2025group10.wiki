@@ -25,7 +25,7 @@ The Zero Waste Challenge is a gamified platform designed to help individuals and
 7. Users shall be able to log their waste entries through the dashboard.  
 8. The platform shall provide **automated progress visualizations** in the form of **charts and graphs.**  
 9. Users shall be able to **customize their visualizations** by selecting specific time ranges and metrics.  
-10. The system shall generate **weekly and monthly summary reports.**  
+10. The system shall generate **weekly and monthly summary reports on waste entries.**  
 11. The platform shall **send these reports via email notifications.**  
 12. Users shall be able to **set personal waste reduction challenges** and track their progress.  
 13. Personal challenges shall include **deadlines, rewards, and reminders.**  
@@ -34,7 +34,7 @@ The Zero Waste Challenge is a gamified platform designed to help individuals and
 ### 3.2 Community Engagement
 15. The platform shall support **mass sustainability challenges** that all users can contribute to.  
 16. The platform shall have a **leaderboard** to rank users based on their contributions.  
-17. The leaderboard shall feature **badges and rewards** for top contributors.  
+17. The leaderboard shall feature **badges** for top contributors.  
 
 ### 3.3 Social & Sharing
 18. Users shall be able to **create and share posts** containing **text, images, or videos.**  
@@ -47,7 +47,7 @@ The Zero Waste Challenge is a gamified platform designed to help individuals and
 ## 4. Additional Features & Functionalities
 
 ### 4.1 Achievement System
-22. The platform shall provide an **achievement page** where users can view their earned badges and milestones.  
+22. The platform shall provide an **achievement page** where users can view their earned badges.  
 
 ### 4.2 Sustainability Tips Integration
 23. The platform shall maintain a **database of eco-friendly habits.**  
