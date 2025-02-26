@@ -1,17 +1,37 @@
 # Summary
 
-## Draft Requirements
+# Draft Requirements
 
-# Having a landing page and being able to register / log in users.
+## Having a landing page and being able to register / log in users.
 
-# Having an authenticaton system and satisfying following items:
+Also this landing page should show what's inside.
+
+## Having an authenticaton system and satisfying following items:
 * Users can create accounts / log in
 * Having role-based access: regular users, moderators and etc.
 
-# Core Features
+## Core Features
+
+### Personal Dashboard
+* Users can log waste entries
+* Automated progress visualizations (charts, graphs)
+* Weekly / Monthly summary reports
+* Users can set personal waste challenges and track them
+* Achievement panel for encouragement
+
+### Community
+* Mass challenges every user can contribute
+* Leaderboards based on contributions
+
+### Social & Sharing
+* Users can post texts, images or videos
+* Comment & like system
+
+### Additional Pages & Functionalities
+* Achievement page for users
 
 
-## Elicitation Questions
+# Elicitation Questions
 
 Below are elicitation questions designed to clarify the specifics and boundaries of the project. These questions aim to eliminate ambiguity, prevent effort on unnecessary features, and ensure the final product aligns with customer needs:
 
