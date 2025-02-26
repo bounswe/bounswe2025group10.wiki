@@ -176,7 +176,7 @@ User logs a single-use coffee cup, prompting the system to suggest: *"Next time,
 **4. Progress Motivation:**  
 After a month, the system notifies the user: *“You’ve saved 12 coffee cups from landfill! That’s the equivalent of keeping one garbage bag out of the waste stream.”*  
 
-### **Scenario 4: The Community Organizer**
+## **Scenario 3: The Community Organizer**  
 
 ### **Intent:**
 Wants to host a neighborhood clean-up and track how much waste is collected.
