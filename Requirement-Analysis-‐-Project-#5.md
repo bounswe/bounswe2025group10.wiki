@@ -197,17 +197,38 @@ The system generates a trend report inside the system and via emails, showing a 
 Alex joins the “Plastic-Free July” challenge, competing with others to minimize single-use plastics.  
 
 **4. Rewards & Incentives:**  
-Alex earns 50 points for maintaining a zero-waste week, which can be redeemed for discounts on sustainable products.  
+Alex earns 50 points for maintaining a zero-waste week, which can be redeemed for discounts on sustainable products. 
 
-### **Requirements covered**
+### **Covered Requirements:**
+1. **Waste Tracking:**
+   - ✅ **(7)** Users shall be able to log their waste entries through the dashboard.  
+   - ✅ **(9)** Users shall be able to customize their visualizations by selecting specific time ranges and metrics.  
 
-* 7 . Users shall be able to log their waste entries through the dashboard.
-* 8 . The platform shall provide automated progress visualizations in the form of charts and graphs.
-* 9 . Users shall be able to customize their visualizations by selecting specific time ranges and metrics.
-* 10 . The system shall generate weekly and monthly summary reports on waste entries.
-* 11 . The platform shall send these reports via email notifications.
-* 13 . Personal challenges shall include deadlines, rewards, and reminders.
-* 15 . The dashboard shall feature an achievement panel to encourage user engagement.
+2. **Progress Reports:**
+   - ✅ **(8)** The platform shall provide automated progress visualizations in the form of charts and graphs.  
+   - ✅ **(10)** The system shall generate weekly and monthly summary reports on waste entries.  
+   - ✅ **(11)** The platform shall send these reports via email notifications.  
+
+3. **Community Engagement:**
+   - ✅ **(15)** The platform shall support mass sustainability challenges that all users can contribute to.  
+
+4. **Rewards & Incentives:**
+   - ✅ **(12)** Users shall be able to set personal waste reduction challenges and track their progress.  
+   - ✅ **(13)** Personal challenges shall include deadlines, rewards, and reminders.  
+   - ✅ **(14)** The dashboard shall feature an achievement panel to encourage user engagement.  
+
+---
+
+### **New Suggested Requirements:**
+1. **Gamified Points & Redemption System:**  
+   - 🔹 **(NEW)** Users shall earn points for achieving zero-waste goals, which can be redeemed for discounts on sustainable products.  
+
+2. **Waste Categorization Feature:**  
+   - 🔹 **(NEW)** Users shall be able to categorize their waste into predefined categories (e.g., plastic, food waste, cardboard).  
+
+3. **Challenge Participation Tracking:**  
+   - 🔹 **(NEW)** The platform shall track users’ participation in community challenges and display their contributions.   
+
 ---
 
 ## **Scenario 2: The Competitive Recycler**  
@@ -232,15 +253,41 @@ The system prompts Jordan to share their progress: *"You just reduced 5 lbs of w
 **5. Setting Personal Challenges:**
 Jordan creates some personal challenges for himself and track his progress in these challenges.
 
-### **Requirements covered**
+### **Covered Requirements:**
+1. **Gamified Challenges:**
+   - ✅ **(16)** The platform shall have a leaderboard to rank users based on their contributions.  
+   - ✅ **(17)** The leaderboard shall feature badges for top contributors.  
 
-* 12 . Users shall be able to set personal waste reduction challenges and track their progress.
-* 16 . The platform shall have a leaderboard to rank users based on their contributions.
-* 17 . The leaderboard shall feature badges for top contributors.
-* 18 . Users shall be able to create and share posts containing text, images, or videos.
-* 19 . The platform shall support hashtags in posts to improve content organization.
-* 21 . The platform shall include a comment and like system for user engagement.
-* 22 . The platform shall provide an achievement page where users can view their earned badges.
+2. **Achievements & Rewards:**
+   - ✅ **(22)** The platform shall provide an achievement page where users can view their earned badges.  
+
+3. **Community Challenges:**
+   - ✅ **(15)** The platform shall support mass sustainability challenges that all users can contribute to.  
+   - ✅ **(18)** Users shall be able to create and share posts containing text, images, or videos.  
+   - ✅ **(19)** The platform shall support hashtags in posts to improve content organization.  
+   - ✅ **(21)** The platform shall include a comment and like system for user engagement.  
+
+4. **Social Sharing & Engagement:**
+   - ✅ **(20)** Users shall have personal profiles displaying bios and waste reduction statistics.  
+
+5. **Setting Personal Challenges:**
+   - ✅ **(12)** Users shall be able to set personal waste reduction challenges and track their progress.  
+   - ✅ **(13)** Personal challenges shall include deadlines, rewards, and reminders.  
+
+---
+
+### **New Suggested Requirements:**
+1. **Photo Verification System for Challenges:**  
+   - 🔹 **(NEW)** The platform shall allow users to upload photos for challenge verification, ensuring correct recycling practices.  
+
+2. **Challenge Contribution Display & Interaction:**  
+   - 🔹 **(NEW)** Users shall be able to view other challenge participants' contributions and interact with them via likes and comments.  
+
+3. **Social Sharing Encouragement:**  
+   - 🔹 **(NEW)** The platform shall prompt users to share their waste reduction progress with their network.  
+
+4. **Custom Personal Challenge System:**  
+   - 🔹 **(NEW)** Users shall be able to define specific rules and goals for their personal challenges beyond pre-set options.  
 
 ---
 
@@ -266,9 +313,40 @@ Chris logs a single-use coffee cup, prompting the system to suggest: *"Next time
 **4. Progress Motivation:**  
 After a month, the system notifies the user: *“You’ve saved 12 coffee cups from landfill! That’s the equivalent of keeping one garbage bag out of the waste stream.”*  
 
-### **Requirements covered**
-* 7 . Users shall be able to log their waste entries through the dashboard.
-* 20 . Users shall have personal profiles displaying bios and waste reduction statistics.
+### **Covered Requirements:**
+1. **Profile Creation:**
+   - ✅ **(20)** Users shall have personal profiles displaying bios and waste reduction statistics.  
+
+2. **Beginner Challenges:**
+   - ✅ **(12)** Users shall be able to set personal waste reduction challenges and track their progress.  
+   - ✅ **(13)** Personal challenges shall include deadlines, rewards, and reminders.  
+
+3. **Guided Learning:**
+   - ✅ **(23)** The platform shall maintain a database of eco-friendly habits.  
+   - ✅ **(24)** Users shall be able to submit and vote on sustainability tips.  
+
+4. **Low-Stakes Tracking:**
+   - ✅ **(7)** Users shall be able to log their waste entries through the dashboard.  
+
+5. **Progress Motivation:**
+   - ✅ **(8)** The platform shall provide automated progress visualizations in the form of charts and graphs.  
+   - ✅ **(10)** The system shall generate weekly and monthly summary reports on waste entries.  
+   - ✅ **(11)** The platform shall send these reports via email notifications.  
+
+---
+
+### **New Suggested Requirements:**
+1. **Beginner-Friendly Guided Challenges:**  
+   - 🔹 **(NEW)** The platform shall offer structured beginner challenges to introduce sustainability habits.  
+
+2. **Personalized Sustainability Tips:**  
+   - 🔹 **(NEW)** The system shall provide contextual sustainability tips based on users’ logged waste entries.  
+
+3. **Gamified Educational Content:**  
+   - 🔹 **(NEW)** The platform shall include an interactive “Getting Started” guide with quizzes or progress tracking.  
+
+4. **Milestone Celebrations & Encouragement:**  
+   - 🔹 **(NEW)** The system shall notify users of key sustainability milestones and provide motivational messages.  
 
 ## **Scenario 4: The Community Organizer**  
 
@@ -292,13 +370,44 @@ The platform automatically posts updates to the event feed: “Great job! We’v
 **5.Celebratory Wrap-Up:**
 At the end of the challenge, the system sends out badges, discount codes from local eco-friendly businesses, and a final summary of the total impact.
 
-### **Requirements covered**
+### **Covered Requirements:**
+1. **Create Group Challenge:**
+   - ✅ **(15)** The platform shall support mass sustainability challenges that all users can contribute to.  
+   - ✅ **(27)** Administrators shall be able to create and manage mass sustainability challenges.  
 
-* 15 . The platform shall support mass sustainability challenges that all users can contribute to.
-* 17 . The leaderboard shall feature badges for top contributors.
-* 18 . Users shall be able to create and share posts containing text, images, or videos.
-* 21 . The platform shall include a comment and like system for user engagement.
-* 22 . The platform shall provide an achievement page where users can view their earned badges.
+2. **Invitations:**
+   - ✅ **(18)** Users shall be able to create and share posts containing text, images, or videos.  
+   - ✅ **(19)** The platform shall support hashtags in posts to improve content organization.  
+
+3. **Real-Time Tracking:**
+   - ✅ **(7)** Users shall be able to log their waste entries through the dashboard.  
+   - ✅ **(9)** Users shall be able to customize their visualizations by selecting specific time ranges and metrics.  
+
+4. **Milestone Updates:**
+   - ✅ **(8)** The platform shall provide automated progress visualizations in the form of charts and graphs.  
+   - ✅ **(10)** The system shall generate weekly and monthly summary reports on waste entries.  
+
+5. **Celebratory Wrap-Up:**
+   - ✅ **(22)** The platform shall provide an achievement page where users can view their earned badges.  
+   - ✅ **(14)** The dashboard shall feature an achievement panel to encourage user engagement.  
+
+---
+
+### **New Suggested Requirements:**
+1. **Custom Group Challenge Creation:**  
+   - 🔹 **(NEW)** Users shall be able to create and manage their own group sustainability challenges with custom goals and durations.  
+
+2. **Invite & Referral System for Challenges:**  
+   - 🔹 **(NEW)** The platform shall generate shareable links for challenge invitations via social media or email.  
+
+3. **Real-Time Leaderboard for Challenges:**  
+   - 🔹 **(NEW)** Each challenge shall have a live leaderboard showing top contributors and collective impact.  
+
+4. **Automated Milestone Announcements:**  
+   - 🔹 **(NEW)** The system shall automatically post milestone updates to challenge participants.  
+
+5. **Eco-Friendly Rewards Integration:**  
+   - 🔹 **(NEW)** The platform shall integrate with eco-friendly businesses to provide rewards such as discount codes for sustainable products.  
 
 
 
