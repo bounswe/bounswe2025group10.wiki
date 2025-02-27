@@ -1,6 +1,9 @@
-# Welcome to the bounswe2025group10 Wiki!
+# ♻️ Welcome to the bounswe2025group10 Wiki! 🌴 
 
-## Members:
+![4ABB0159-C2FD-41EB-AF01-A98C9DD1BCDC_1_201_a](https://github.com/user-attachments/assets/fed88d89-81b9-4202-a2b0-15748fa016cc)
+
+
+## ⚡️ Meet Our Team ⚡️
 
 <!--  -->
 
