@@ -5,60 +5,186 @@ The Zero Waste Challenge is a gamified platform designed to help individuals and
 
 ---
 
-## 2. Functional Requirements
+# Glossary
 
-### 2.1 Landing Page & User Registration
-1. The platform shall have a landing page that provides an overview of the Zero Waste Challenge.  
-2. The landing page shall include testimonials, success stories, and a call to action such as **"Let's make the world a better place."**  
-3. Users shall be able to register and log in through the platform.  
+- **waste**  
+  All materials or items that are no longer needed or wanted, such as bottles, paper trash, or other disposable items that are quantifiable by number.
 
-### 2.2 Authentication System
-4. The authentication system shall allow users to create accounts and log in.  
-5. The authentication system shall support third-party authentication via **Google, Facebook, and Apple.**  
-6. The authentication system shall support **role-based access**, including regular users, moderators, and administrators.  
+- **"role-based access"**  
+  An access control mechanism where user permissions are determined by assigned roles (e.g., regular user, moderator, administrator).
+
+- **"automated progress visualizations"**  
+  System-generated graphical representations that show a user's waste reduction or sustainability progress over time.
+
+- **"charts and graphs."**  
+  Visual elements (bar charts, line graphs, pie charts, etc.) used to illustrate data in a clear and easily interpretable manner.
+
+- **"weekly and monthly summary reports on waste entries."**  
+  Periodic recaps that detail a user's logged waste (e.g., amount and type) over a specified timeframe.
+
+- **"send these reports via email notifications."**  
+  The platform’s capability to automatically dispatch summary reports to users’ email addresses.
+
+- **"set personal waste reduction challenges"**  
+  A feature that allows users to define individual goals or targets for minimizing their waste within a certain period.
+
+- **"achievement panel"**  
+  A section of the user interface displaying badges and other recognitions earned by the user.
+
+- **"mass sustainability challenges"**  
+  Large-scale events or initiatives in which multiple users collaborate or compete to achieve shared environmental objectives.
+
+- **"leaderboard"**  
+  A ranking system that displays and compares user performance or contributions (e.g., top waste reducers).
+
+- **"badges and rewards"**  
+  Visual tokens that are granted to users for completing certain tasks or reaching milestones.
+
+- **"create and share posts"**  
+  The functionality allowing users to publish content (e.g., updates, achievements, or questions) on the platform.
+
+- **"hashtags"**  
+  Keywords prefixed with a ‘#’ symbol, used to categorize content and facilitate discovery of related posts.
+
+- **"personal profiles"**  
+  Dedicated pages for each user, displaying personal details, achievements, and other relevant information.
+
+- **"bios and waste reduction statistics."**  
+  Profile elements that show a short user description (bio) alongside data reflecting the user’s impact or progress in reducing waste.
+
+- **"achievement page"**  
+  A dedicated section where users can view their accumulated badges, rewards, or progress milestones in a more detailed format.
+
+- **"database of eco-friendly habits."**  
+  A curated collection of sustainable practices that users can adopt or learn from.
+
+- **"submit and vote on sustainability tips."**  
+  A feature allowing users to contribute new eco-friendly ideas and endorse tips suggested by others.
+
+- **"moderation system"**  
+  A set of tools and processes for overseeing user-generated content, ensuring it adheres to community guidelines.
 
 ---
 
-## 3. Core Features
+# 2. Functional Requirements
 
-### 3.1 Personal Dashboard
-7. Users shall be able to log their waste entries through the dashboard.  
-8. The platform shall provide **automated progress visualizations** in the form of **charts and graphs.**  
-9. Users shall be able to **customize their visualizations** by selecting specific time ranges and metrics.  
-10. The system shall generate **weekly and monthly summary reports on waste entries.**  
-11. The platform shall **send these reports via email notifications.**  
-12. Users shall be able to **set personal waste reduction challenges** and track their progress.  
-13. Personal challenges shall include **deadlines, rewards, and reminders.**  
-14. The dashboard shall feature an **achievement panel** to encourage user engagement.  
+## 2.1 Landing Page & User Registration
 
-### 3.2 Community Engagement
-15. The platform shall support **mass sustainability challenges** that all users can contribute to.  
-16. The platform shall have a **leaderboard** to rank users based on their contributions.  
-17. The leaderboard shall feature **badges and rewards** for top contributors.  
+### 2.1.1  
+The platform shall have a landing page that provides an overview of the Zero Waste Challenge.
 
-### 3.3 Social & Sharing
-18. Users shall be able to **create and share posts** containing **text, images, or videos.**  
-19. The platform shall support **hashtags** in posts to improve content organization.  
-20. Users shall have **personal profiles** displaying **bios and waste reduction statistics.**  
-21. The platform shall include a **comment and like system** for user engagement.  
+### 2.1.2  
+The landing page shall include testimonials, success stories, and a call to action such as **"Let's make the world a better place."**
+
+### 2.1.3  
+Users shall be able to register and log in through the platform.
 
 ---
 
-## 4. Additional Features & Functionalities
+## 2.2 Authentication System
 
-### 4.1 Achievement System
-22. The platform shall provide an **achievement page** where users can view their earned badges.  
+### 2.2.1  
+The authentication system shall allow users to create accounts and log in.
 
-### 4.2 Sustainability Tips Integration
-23. The platform shall maintain a **database of eco-friendly habits.**  
-24. Users shall be able to **submit and vote on sustainability tips.**  
+### 2.2.2  
+The authentication system shall support third-party authentication via **Google, Facebook, and Apple.**
 
-### 4.3 Moderation System
-25. The platform shall have a **moderation system** that allows administrators to manage content and user interactions.  
-26. The content moderation system shall include one or more of the following mechanisms: **manual review, automated flagging, and a reporting system.**  
-27. Administrators shall be able to **create and manage mass sustainability challenges.**  
-28. Administrators shall be able to **assign and manage user roles.**  
+### 2.2.3  
+The authentication system shall support **role-based access**, including regular users, moderators, and administrators.
 
+---
+
+# 3. Core Features
+
+## 3.1 Personal Dashboard
+
+### 3.1.1  
+Users shall be able to log their waste entries through the dashboard.
+
+### 3.1.2  
+The platform shall provide **automated progress visualizations** in the form of **charts and graphs.**
+
+### 3.1.3  
+Users shall be able to **customize their visualizations** by selecting specific time ranges and metrics.
+
+### 3.1.4  
+The system shall generate **weekly and monthly summary reports on waste entries.**
+
+### 3.1.5  
+The platform shall **send these reports via email notifications.**
+
+### 3.1.6  
+Users shall be able to **set personal waste reduction challenges** and track their progress.
+
+### 3.1.7  
+Personal challenges shall include **deadlines, rewards, and reminders.**
+
+### 3.1.8  
+The dashboard shall feature an **achievement panel** to encourage user engagement.
+
+---
+
+## 3.2 Community Engagement
+
+### 3.2.1  
+The platform shall support **mass sustainability challenges** that all users can contribute to.
+
+### 3.2.2  
+The platform shall have a **leaderboard** to rank users based on their contributions.
+
+### 3.2.3  
+The leaderboard shall feature **badges and rewards** for top contributors.
+
+---
+
+## 3.3 Social & Sharing
+
+### 3.3.1  
+Users shall be able to **create and share posts** containing **text, images, or videos.**
+
+### 3.3.2  
+The platform shall support **hashtags** in posts to improve content organization.
+
+### 3.3.3  
+Users shall have **personal profiles** displaying **bios and waste reduction statistics.**
+
+### 3.3.4  
+The platform shall include a **comment and like system** for user engagement.
+
+---
+
+# 4. Additional Features & Functionalities
+
+## 4.1 Achievement System
+
+### 4.1.1  
+The platform shall provide an **achievement page** where users can view their earned badges.
+
+---
+
+## 4.2 Sustainability Tips Integration
+
+### 4.2.1  
+The platform shall maintain a **database of eco-friendly habits.**
+
+### 4.2.2  
+Users shall be able to **submit and vote on sustainability tips.**
+
+---
+
+## 4.3 Moderation System
+
+### 4.3.1  
+The platform shall have a **moderation system** that allows administrators to manage content and user interactions.
+
+### 4.3.2  
+The content moderation system shall include one or more of the following mechanisms: **manual review, automated flagging, and a reporting system.**
+
+### 4.3.3  
+Administrators shall be able to **create and manage mass sustainability challenges.**
+
+### 4.3.4  
+Administrators shall be able to **assign and manage user roles.**
 ## Technical Requirements(will defined later)
 * Frontend: React
 * Backend: Java Spring
