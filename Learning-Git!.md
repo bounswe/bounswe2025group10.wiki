@@ -183,3 +183,31 @@ I learned Git and GitHub by taking a course in BTK Akademi. The course link is h
 4) **Create a pull request on GitHub.**
 
 
+## Berkay Ak
+
+I learned Git through a mix of online courses, hands-on practice, and real-world projects. Additionally, my experience in my summer internship helped reinforce my understanding of Git's core concepts.
+
+One of the most useful Git commands I frequently use is `git stash`. This command allows you to temporarily save changes without committing them, which is especially helpful when switching between tasks without losing progress.
+
+### Example:
+1. Stash your current changes:
+   ```sh
+   git stash
+   ```
+2. View the list of stashed changes:
+   ```sh
+   git stash list
+   ```
+3. Apply the latest stashed changes:
+   ```sh
+   git stash apply
+   ```
+
+Another interesting aspect of Git that I find useful is **rebasing**, which helps maintain a cleaner commit history by integrating changes more linearly. Instead of merging, you can use:
+
+```sh
+git rebase main
+```
+to move your branch on top of the latest `main` branch commits.
+
+
