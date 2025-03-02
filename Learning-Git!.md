@@ -211,3 +211,47 @@ git rebase main
 to move your branch on top of the latest `main` branch commits.
 
 
+## Mert Kirman
+I learned Git primarily through YouTube tutorials—one particularly helpful example is [this video](https://www.youtube.com/watch?v=tRZGeaHPoaw), which does an excellent job of explaining Git's fundamental commands. In addition to online tutorials, I gained practical experience with Git through our previous CMPE courses, personal projects, and my summer internship. I also frequently consult the [Git documentation](https://git-scm.com/docs) on git-scm.com for learning new commands and reviewing the details of ones I already know.
+
+One Git command that I find especially useful is `git bisect`. This command can be a lifesaver when tracking down a bug introduced in your code, as it uses a binary search approach to quickly pinpoint the problematic commit. Below, I will explain how to use it:
+
+### Git Bisect Usage
+1. Begin by telling Git you want to start bisecting:
+
+```sh
+git bisect start
+```
+
+2. If the bug is present in your current commit, mark it as bad:
+
+```sh
+git bisect bad
+```
+
+3. Choose a commit where the bug was not present and mark it as good:
+
+```sh
+git bisect good <commit-id>
+```
+
+4. Test intermediate commits: Git will now checkout a commit roughly halfway between the known good and bad commits. Test your code and if the bug exists, mark it as bad:
+
+```sh
+git bisect bad
+```
+
+otherwise if the bug is absent, mark it as good:
+
+
+```sh
+git bisect good
+```
+
+5. Repeat 4th step until Git pinpoints the exact commit that introduced the bug
+
+6. Once you’ve identified the problematic commit, reset bisect mode:
+
+```sh
+git bisect reset
+```
