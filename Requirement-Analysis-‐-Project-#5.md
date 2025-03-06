@@ -102,7 +102,7 @@ The authentication system shall support **role-based access**, including regular
 Users shall be able to log their waste entries through the dashboard.
 
 ### 3.1.2  
-The platform shall provide **automated progress visualizations** in the form of **charts and graphs.**
+The platform shall provide **automated progress visualizations** in the form of **charts.**
 
 ### 3.1.3  
 Users shall be able to **customize their visualizations** by selecting specific time ranges and metrics.
