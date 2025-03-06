@@ -133,7 +133,7 @@ The platform shall support **mass sustainability challenges** that all users can
 The platform shall have a **leaderboard** to rank users based on their contributions.
 
 ### 3.2.3  
-The leaderboard shall feature **badges and rewards** for top contributors.
+The leaderboard shall feature **badges and streak freeze reward** for contributors.
 
 ---
 
