@@ -165,6 +165,39 @@ Following functionality should be used for user recommendations.
 
 ---
 
+## 3.4 Challenge Creation & Moderation
+
+### 3.4.1  
+Users shall be able to create custom challenges.
+
+### 3.4.2  
+No prior approval shall be required; challenges shall be automatically published.
+
+### 3.4.3  
+A reporting system shall be in place for inappropriate challenges.
+
+---
+
+## 3.5 Notifications and Engagement
+
+### 3.5.1  
+Users shall have the option to receive email or in-app notifications.
+
+### 3.5.2  
+The system shall trigger emails or notifications encouraging inactive users to return and contribute.
+
+---
+
+## 3.6 User Profile Picture and Title
+
+### 3.6.1  
+Users shall be able to upload profile pictures, but avatars shall not be required.
+
+### 3.6.2  
+Users should be able to earn titles that are displayed in discussion forums.
+
+---
+
 # 4. Additional Features & Functionalities
 
 ## 4.1 Achievement System
@@ -197,6 +230,23 @@ Administrators shall be able to **create and manage mass sustainability challeng
 
 ### 4.3.4  
 Administrators shall be able to **assign and manage user roles.**
+
+---
+
+## 4.4 Cross-Platform Compatibility
+
+### 4.4.1 
+The application shall be available on multiple platforms.
+
+---
+
+## 4.5 Accessibility
+
+### 4.5.1 
+Accessibility features should be provided as an optional feature.
+
+---
+
 ## Technical Requirements(will defined later)
 * Frontend: React
 * Backend: Java Spring
