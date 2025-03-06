@@ -140,7 +140,7 @@ The leaderboard shall feature **badges and streak freeze reward** for contributo
 ## 3.3 Social & Sharing
 
 ### 3.3.1  
-Users shall be able to **create and share posts** containing **text, images, or videos.**
+Users shall be able to **create and share posts** containing **text, images.**
 
 ### 3.3.2  
 The platform shall support **hashtags** in posts to improve content organization.
@@ -149,7 +149,19 @@ The platform shall support **hashtags** in posts to improve content organization
 Users shall have **personal profiles** displaying **bios and waste reduction statistics.**
 
 ### 3.3.4  
-The platform shall include a **comment and like system** for user engagement.
+Users shall be able to like, comment on, and save posts.
+
+### 3.3.5  
+A discussion section shall be available for user interactions.
+
+### 3.3.6  
+Users shall be able to follow each other.
+
+### 3.3.7  
+Users shall be able to view other users’ profiles.
+
+### 3.3.8  
+Following functionality should be used for user recommendations.
 
 ---
 
