@@ -24,6 +24,7 @@
 - [Meeting With Assistant](https://github.com/bounswe/bounswe2025group10/wiki/Meeting-With-Assistant)
 - [Meeting 4](https://github.com/bounswe/bounswe2025group10/wiki/Meeting-4-Notes)
 - [Meeting Agenda](https://github.com/bounswe/bounswe2025group10/wiki/Meeting-Agenda)
+- [Meeting 5](https://github.com/bounswe/bounswe2025group10/wiki/Meeting-5-Notes)
 
 ## Learning Git
 - [Learning Git](https://github.com/bounswe/bounswe2025group10/wiki/Learning-Git!)
