@@ -176,6 +176,11 @@ No prior approval shall be required; challenges shall be automatically published
 ### 3.4.3  
 A reporting system shall be in place for inappropriate challenges.
 
+### 3.4.4  
+Platform shall recommend challenges for the users based on their level.
+
+
+
 ---
 
 ## 3.5 Notifications and Engagement
@@ -194,7 +199,7 @@ The system shall trigger emails or notifications encouraging inactive users to r
 Users shall be able to upload profile pictures, but avatars shall not be required.
 
 ### 3.6.2  
-Users should be able to earn titles that are displayed in discussion forums.
+Users should be able to earn titles and badges that are displayed in discussion forums.
 
 ---
 
@@ -204,6 +209,9 @@ Users should be able to earn titles that are displayed in discussion forums.
 
 ### 4.1.1  
 The platform shall provide an **achievement page** where users can view their earned badges.
+
+### 4.1.2  
+The platform shall give users badges based on completed challenges and streaks.
 
 ---
 
