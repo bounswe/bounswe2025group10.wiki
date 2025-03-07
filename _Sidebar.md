@@ -1,6 +1,7 @@
 ## Table of Contents
 - [Members](https://github.com/bounswe/bounswe2025group10/wiki#-Members)
 - [Requirement Analysis for Chosen Project](https://github.com/bounswe/bounswe2025group10/wiki/Requirement-Analysis-%E2%80%90-Project-%235)
+- [Teams](https://github.com/bounswe/bounswe2025group10/wiki/teams)
 
 ## Members
 - [Bora Toprak Temir](https://github.com/bounswe/bounswe2025group10/wiki/Toprak-Temir)
