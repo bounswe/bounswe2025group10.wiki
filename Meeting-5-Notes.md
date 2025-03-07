@@ -26,4 +26,4 @@
 
 ## Assignments
 - **Team-1:** Başar, Samed, Eren, Mustafa
-- **Team-2:** Umut, Ceyda, Ömer Faruk, Toprak
+- **Team-2:** Umut, Ceyda, Ömer Faruk, Toprak, Mert
