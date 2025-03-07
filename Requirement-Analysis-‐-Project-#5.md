@@ -8,7 +8,7 @@ The Zero Waste Challenge is a gamified platform designed to help individuals and
 # Glossary
 
 - **waste**  
-  All materials or items that are no longer needed or wanted, such as bottles, paper trash, or other disposable items that are quantifiable by number.
+  All materials or items that are no longer needed or wanted, such as bottles, paper trash, food waste or other disposable items that are quantifiable by number.
 
 - **"role-based access"**  
   An access control mechanism where user permissions are determined by assigned roles (e.g., regular user, moderator, administrator).
