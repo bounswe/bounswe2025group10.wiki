@@ -228,7 +228,7 @@ Users shall be able to **submit and vote on sustainability tips.**
 ## 4.3 Moderation System
 
 ### 4.3.1  
-The platform shall have a **moderation system** that allows administrators to manage content and user interactions.
+The system shall provide a post moderation feature that enables system administrators to moderate posts, including the ability to delete comments and delete posts.
 
 ### 4.3.2  
 The content moderation system shall include one or more of the following mechanisms: **manual review, automated flagging, and a reporting system.**
