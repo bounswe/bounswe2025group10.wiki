@@ -58,7 +58,7 @@ The Zero Waste Challenge is a gamified platform designed to help individuals and
 - **"database of eco-friendly habits."**  
   A curated collection of sustainable practices that users can adopt or learn from.
 
-- **"submit and vote on sustainability tips."**  
+- **"submit, like and vote on sustainability tips."**  
   A feature allowing users to contribute new eco-friendly ideas and endorse tips suggested by others.
 
 - **"moderation system"**  
@@ -161,7 +161,7 @@ Users shall be able to follow each other.
 Users shall be able to view other users’ profiles.
 
 ### 3.3.8  
-Following functionality should be used for user recommendations.
+Following functionality shall be used for user recommendations.
 
 ---
 
@@ -177,8 +177,7 @@ No prior approval shall be required; challenges shall be automatically published
 A reporting system shall be in place for inappropriate challenges.
 
 ### 3.4.4  
-Platform shall recommend challenges for the users based on their level.
-
+Platform shall recommend challenges for the users based on their streak and badge count
 
 
 ---
@@ -199,7 +198,7 @@ The system shall trigger emails or notifications encouraging inactive users to r
 Users shall be able to upload profile pictures, but avatars shall not be required.
 
 ### 3.6.2  
-Users should be able to earn titles and badges that are displayed in discussion forums.
+Users shall be able to earn titles and badges that are displayed in discussion forums.
 
 ---
 
@@ -221,7 +220,7 @@ The platform shall give users badges based on completed challenges and streaks.
 The platform shall maintain a **database of eco-friendly habits.**
 
 ### 4.2.2  
-Users shall be able to **submit and vote on sustainability tips.**
+Users shall be able to **submit, like and comment on sustainability tips.**
 
 ---
 
@@ -573,7 +572,7 @@ After a month, the system notifies the user: *“You’ve saved 12 coffee cups f
 
 3. **Guided Learning:**
    - ✅ **(23)** The platform shall maintain a database of eco-friendly habits.  
-   - ✅ **(24)** Users shall be able to submit and vote on sustainability tips.  
+   - ✅ **(24)** Users shall be able to submit, like and comment on sustainability tips.  
 
 4. **Low-Stakes Tracking:**
    - ✅ **(7)** Users shall be able to log their waste entries through the dashboard.  
