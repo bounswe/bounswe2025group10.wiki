@@ -177,7 +177,7 @@ No prior approval shall be required; challenges shall be automatically published
 A reporting system shall be in place for inappropriate challenges.
 
 ### 3.4.4  
-Platform shall recommend challenges for the users based on their streak and badge count
+Platform shall recommend challenges for the users based on their streak and badge count.
 
 
 ---
