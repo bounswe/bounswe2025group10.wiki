@@ -1,5 +1,7 @@
 # **Başar Temiz**
 
+<img src="https://github.com/bounswe/bounswe2025group10/blob/main/Images/basar.jpg" width="200" height="200"><br>
+
 **Computer Engineering Intern**  
 Istanbul, Turkey  
 +90 535 745 09 33  
