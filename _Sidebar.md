@@ -18,12 +18,12 @@
 
 
 ## Meeting Reports
+- [Meeting Agenda](https://github.com/bounswe/bounswe2025group10/wiki/Meeting-Agenda)
 - [Meeting 1](https://github.com/bounswe/bounswe2025group10/wiki/Meeting-1-Notes)
 - [Meeting 2](https://github.com/bounswe/bounswe2025group10/wiki/Meeting-2-Notes)
 - [Meeting 3](https://github.com/bounswe/bounswe2025group10/wiki/Meeting-3-Notes)
 - [Meeting With Assistant](https://github.com/bounswe/bounswe2025group10/wiki/Meeting-With-Assistant)
 - [Meeting 4](https://github.com/bounswe/bounswe2025group10/wiki/Meeting-4-Notes)
-- [Meeting Agenda](https://github.com/bounswe/bounswe2025group10/wiki/Meeting-Agenda)
 - [Meeting 5](https://github.com/bounswe/bounswe2025group10/wiki/Meeting-5-Notes)
 
 ## Learning Git
