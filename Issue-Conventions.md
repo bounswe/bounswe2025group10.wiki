@@ -1,5 +1,3 @@
-# GitHub Issue Convention
-
 ## Overview
 This document defines the conventions for creating and managing issues in our GitHub repository to ensure consistency, clarity, and efficient collaboration.
 
