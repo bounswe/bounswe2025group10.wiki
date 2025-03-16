@@ -1,4 +1,5 @@
-## 🏷️ Basic Information  
+## 🏷️ Basic Information 
+<img src="https://github.com/bounswe/bounswe2025group10/blob/main/Images/mustafaprofil.png" width="200" height="200"><br> 
 - **Full Name:** Mustafa Ocak
 - **Profession:** User  
 - **Location:** Istanbul, TR
