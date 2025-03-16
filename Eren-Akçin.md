@@ -1,5 +1,7 @@
 # About Me
 
+<img src="https://github.com/bounswe/bounswe2025group10/blob/main/Images/eren.jpeg" width="200" height="200"><br>
+
 ## 👨‍💻 Eren Akcin  
 📍 Istanbul, Turkey  
 📧 [erenakcin2002@gmail.com](mailto:erenakcin2002@gmail.com)  
