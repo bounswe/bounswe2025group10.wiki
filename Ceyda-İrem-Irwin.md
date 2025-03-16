@@ -1,4 +1,5 @@
 # About Me  
+<img src="https://github.com/bounswe/bounswe2025group10/blob/main/Images/ceyda.png" width="200" height="200"><br>
 👩‍💻 **Ceyda Irem Irwin**  
 📍 Istanbul, Turkey  
 📧 [ceyda.irwin@std.bogazici.edu.tr](mailto:ceyda.irwin@std.bogazici.edu.tr)  
