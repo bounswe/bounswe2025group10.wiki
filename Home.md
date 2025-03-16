@@ -6,7 +6,7 @@
 
 - [👥 Team members](#-team-members)
 - [📅 Meetings and Communication](#weekly-meetings)
-- [📚 Resources](#
+- [📚 Resources](#-resources)
 - [🔧 Contribution Guidelines](#contribution-guide)
 
 ## 👥 Team Members
