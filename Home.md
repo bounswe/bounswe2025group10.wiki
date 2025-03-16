@@ -8,7 +8,6 @@
 <!--  -->
 
 <div align="center">
-  <img src="https://github.com/bounswe/bounswe2025group10/blob/main/Images/eren.jpeg" width="200" height="200"><br>
   <a href="https://github.com/bounswe/bounswe2025group10/wiki/Eren-Akçin"><strong>Eren Akçin</strong></a>
 </div>
 <br></br>
