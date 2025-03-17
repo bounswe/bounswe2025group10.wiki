@@ -13,7 +13,7 @@
 - [Cenk Yılmaz](https://github.com/bounswe/bounswe2025group10/wiki/Cenk-Yilmaz)
 - [Mert Kirman](https://github.com/bounswe/bounswe2025group10/wiki/Mert-Kirman)
 - [Samed Kızılhan](https://github.com/bounswe/bounswe2025group10/wiki/Samed-Kızılhan)
-- [Başar Temiz](https://github.com/bounswe/bounswe2025group10/wiki/Başar-Temir)
+- [Başar Temiz](https://github.com/bounswe/bounswe2025group10/wiki/Başar-Temiz)
 - [Mustafa Ocak](https://github.com/bounswe/bounswe2025group10/wiki/Mustafa-Ocak)
 
 
