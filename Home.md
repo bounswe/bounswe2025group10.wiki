@@ -7,7 +7,7 @@
 - [👥 Team members](#-team-members)
 - [📅 Meetings and Communication](#weekly-meetings)
 - [📚 Resources](#-resources)
-- [🔀 Class Diagram]()
+- [🔀 Class Diagram](https://github.com/bounswe/bounswe2025group10/wiki/Project-Class-Diagram)
 - [🔧 Contribution Guidelines](#contribution-guide)
 
 ## 👥 Team Members
