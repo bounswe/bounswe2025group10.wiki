@@ -26,6 +26,7 @@
 - [Meeting 4](https://github.com/bounswe/bounswe2025group10/wiki/Meeting-4-Notes)
 - [Meeting 5](https://github.com/bounswe/bounswe2025group10/wiki/Meeting-5-Notes)
 - [Meeting 6](https://github.com/bounswe/bounswe2025group10/wiki/Meeting-6-Notes)
+- [Meeting 7](https://github.com/bounswe/bounswe2025group10/wiki/Meeting-7-Notes)
 
 ## Learning Git
 - [Learning Git](https://github.com/bounswe/bounswe2025group10/wiki/Learning-Git!)
