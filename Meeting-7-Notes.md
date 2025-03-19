@@ -45,4 +45,5 @@
 ## To-Do:
 - Change titles in the **Requirement Analysis**.  
 - Review the **Use Case Diagram**.  
+- Members will create sequence diagrams for the created use case diagrams.
 
