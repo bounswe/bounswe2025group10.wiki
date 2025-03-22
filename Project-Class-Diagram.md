@@ -1,7 +1,6 @@
 Here's the completed class diagram for our project, finalised in [Meeting 7](https://github.com/bounswe/bounswe2025group10/wiki/Meeting-7-Notes)
 
-![final_class_diagram](https://github.com/user-attachments/assets/0fc4cb15-ef2f-47a6-b3cb-4b64d0225c44)
-
+![our_final_class_diagram](https://github.com/user-attachments/assets/41cdc746-298e-47bd-9228-6463a039612a)
 
 And the code for the diagram:
 
@@ -101,17 +100,17 @@ sendQuery(query: String): QueryReturn
 class Post {
 
 id: int
-comments: List<Tip>
+comments: List<Comment>
 creator: User
 editText(newText: String): void
 reportPost(reportDescription: String): void
+getCommentById(commentId: int): Comment
 }
 class Comment {
 
 id: int
 content: String
 author: User
-getCommentById(id: int): Comment
 editComment(newContent: String): void
 }
 class Challenge {
