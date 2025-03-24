@@ -1,6 +1,6 @@
 ## Table of Contents
 - [Members](https://github.com/bounswe/bounswe2025group10/wiki#-Members)
-- [Requirement Analysis for Chosen Project](https://github.com/bounswe/bounswe2025group10/wiki/Requirement-Analysis-%E2%80%90-Project-%235)
+- [Project #5 : ZERO WASTE CHALLENGE](https://github.com/bounswe/bounswe2025group10/wiki/Project-%235-:-ZERO-WASTE-CHALLENGE)
 - [Teams](https://github.com/bounswe/bounswe2025group10/wiki/teams)
 
 ## Members
