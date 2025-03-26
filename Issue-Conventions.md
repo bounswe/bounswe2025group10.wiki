@@ -56,18 +56,25 @@ Provide any suggested fixes or improvements.
 ### Priority
 Label the issue with `pr:low`, `pr:high`, or `pr:urgent`.
 
+### Deadline
+Determine the appropriate date for the deadline.  
+The deadline should give enough time to let the assigned  
+member finish the issue, but also ideally should be earlier  
+than the latest possible time to allow for reviews and extensions.
+
 ### Additional Context (If required)
 Add any other context, logs, or screenshots related to the issue.
 ```
 
 ## Issue Workflow
 1. **Create Issue:** Follow the naming convention and issue description format.
-2. **Label Issue:** Assign appropriate labels for priority and type.
-3. **Assign Issue:** The issue should be assigned to a responsible team member.
-4. **Discussion & Review:** Team members can discuss possible solutions.
-5. **Implementation:** The issue is worked on and linked to a corresponding PR.
-6. **Testing & Verification:** Ensure the issue is resolved before closing.
-7. **Close Issue:** Close the issue once it's verified.
+2. **Label Issue:** Assign appropriate labels type, expected time and priority.
+3. **Determine Deadline:** Set an appropriate deadline, as detailed in the issue description template.
+4. **Assign Issue:** The issue should be assigned to a responsible team member.
+5. **Discussion & Review:** Team members can discuss possible solutions.
+6. **Implementation:** The issue is worked on and linked to a corresponding PR.
+7. **Testing & Verification:** Ensure the issue is resolved before closing.
+8. **Close Issue:** Close the issue once it's verified.
 
 ## Closing Issues Automatically
 To automatically close issues when a related PR (pull request) is merged, use one of the following keywords in the PR description:
