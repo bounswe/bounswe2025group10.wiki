@@ -1,6 +1,7 @@
 Here's the completed class diagram for our project, finalised in [Meeting 7](https://github.com/bounswe/bounswe2025group10/wiki/Meeting-7-Notes)
 
-![our_final_class_diagram](https://github.com/user-attachments/assets/41cdc746-298e-47bd-9228-6463a039612a)
+![NewClassDiagram](https://github.com/user-attachments/assets/d3ca46d0-98f3-4e6e-bef2-5c314107b883)
+
 
 And the code for the diagram:
 
@@ -8,166 +9,173 @@ And the code for the diagram:
 @startuml
 top to bottom direction
 
-' =========================
-' Management Systems on Top
-' =========================
 
 class ManagementSystem {
-
-userManagementSystem: UserManagementSystem
-postManagementSystem: PostManagementSystem
-challengeManagementSystem: ChallengeManagementSystem
-loadData(): void
-saveData(): void
+  userManagementSystem: UserManagementSystem
+  postManagementSystem: PostManagementSystem
+  challengeManagementSystem: ChallengeManagementSystem
+  loadData(): boolean
+  saveData(): boolean
 }
+
 class UserManagementSystem {
-
-users: List<User>
-deleteUser(user: User): void
-addAchievement(user: User, achievement: Achievement): void
-deleteAchievement(user: User, achievement: Achievement): void
-loadUsers(): void
-getUserById(id: int): User
-maxUsers: int
-listAllUsers(): List<User>
+  users: List<User>
+  maxUsers: int
+  deleteUser(user: User): boolean
+  addAchievement(user: User, achievement: Achievement): boolean
+  deleteAchievement(user: User, achievement: Achievement): boolean
+  loadUsers(): boolean
+  getUserById(id: int): User
+  listAllUsers(): List<User>
 }
+
 class PostManagementSystem {
-
-posts: List<Post>
-deletePost(post: Post): void
-deleteComment(post: Post, comment: Comment): void
-getPostCreator(post: Post): User
-loadPosts(): void
-getPostById(id: int): Post
-listAllPosts(): List<Post>
+  posts: List<Post>
+  deletePost(post: Post): boolean
+  deleteComment(post: Post, comment: Comment): boolean
+  getPostCreator(post: Post): User
+  loadPosts(): boolean
+  getPostById(id: int): Post
+  listAllPosts(): List<Post>
 }
+
 class ChallengeManagementSystem {
-
-challenges: List<Challenge>
-createChallenge(challenge: Challenge): void
-deleteChallenge(challenge: Challenge): void
-changeChallengeReward(challenge: Challenge, reward: Achievement): void
-loadChallenges(): void
-getChallengeById(id: int): Challenge
-maxChallenges: int
+  challenges: List<Challenge>
+  maxChallenges: int
+  createChallenge(challenge: Challenge): boolean
+  deleteChallenge(challenge: Challenge): boolean
+  changeChallengeReward(challenge: Challenge, reward: Achievement): boolean
+  loadChallenges(): boolean
+  getChallengeById(id: int): Challenge
 }
-' ================================
-' SystemAdministrator as a User
-' ================================
+
 class SystemAdministrator {
-
-id: int
-username: String
-password: String
-managementSystem: ManagementSystem
-getInstance(): SystemAdministrator
-queryDatabase(query: String): Result
-resetUserPassword(user: User): void
+  id: int
+  username: String
+  password: String
+  managementSystem: ManagementSystem
+  queryDatabase(query: String): Result
+  resetUserPassword(user: User): boolean
 }
+
 class User {
-
-id: int
-profile: Profile
-login(username: String, password: String): boolean
+  id: int
+  profile: Profile
+  login(username: String, password: String): boolean
 }
+
 class Profile {
+  id: int
+  achievements: List<Achievement>
+  profileImage: String
+  updateBio(newBio: String): boolean
+  logWaste(recycledWaste: Waste): boolean
+}
 
-id: int
-achievements: List<Achievement>
-profileImage: String
-updateBio(newBio: String): void
-logWaste(recycledWaste: Waste): void
+class Waste {
+  type: String
+  possibleTypes: List<String>
 }
-class Waste{
-type: String
-possibleTypes: List<String>
-}
+
 class Achievement {
-
-id: int
-title: String
-description: String
-getAchievementById(id: int): Achievement
-setTitle(newTitle: String): void
+  id: int
+  title: String
+  description: String
+  getAchievementById(id: int): Achievement
+  setTitle(newTitle: String): boolean
 }
-static class DatabaseHandler {
-instance: DatabaseHandler
 
-DatabaseHandler()
-getInstance(): DatabaseHandler
-sendQuery(query: String): QueryReturn
+' DatabaseHandler as a singleton
+class DatabaseHandler <<singleton>> {
+  instance: DatabaseHandler
+  DatabaseHandler()
+  {static} getInstance(): DatabaseHandler
+  sendQuery(query: String): QueryReturn
 }
+
 class Post {
-
-id: int
-comments: List<Comment>
-creator: User
-editText(newText: String): void
-reportPost(reportDescription: String): void
-getCommentById(commentId: int): Comment
+  id: int
+  comments: List<Comment>
+  creator: User
+  editText(newText: String): boolean
+  reportPost(reportDescription: String): boolean
+  getCommentById(commentId: int): Comment
 }
+
 class Comment {
-
-id: int
-content: String
-author: User
-editComment(newContent: String): void
+  id: int
+  content: String
+  author: User
+  editComment(newContent: String): boolean
 }
+
 class Challenge {
-
-id: int
-title: String
-description: String
-targetAmount: int
-currentProgress: float
-reward: Achievement
-setDescription(newDesc: String): void
-updateProgress(newRecycle: Waste): void
-reportChallenge(reportDescription: String): void
+  id: int
+  title: String
+  description: String
+  targetAmount: int
+  currentProgress: float
+  reward: Achievement
+  setDescription(newDesc: String): boolean
+  updateProgress(newRecycle: Waste): boolean
+  reportChallenge(reportDescription: String): boolean
 }
-' ===========================
-' Tips and Tip (unchanged)
-' ===========================
+
 class Tips {
-
-tips: List<Tip>
-refreshTips(): void
-listTips(): List<Tip>
-addTip(tip: Tip): void
-removeTip(tip: Tip): void
+  tips: List<Tip>
+  refreshTips(): boolean
+  listTips(): List<Tip>
+  addTip(tip: Tip): boolean
+  removeTip(tip: Tip): boolean
 }
+
 class Tip {
-
-textTip: String
-likeCount: int
-dislikeCount: int
+  textTip: String
+  likeCount: int
+  dislikeCount: int
 }
-' ==================
-' Relationships
-' ==================
 
-' Management relationships remain the same
-ManagementSystem --> UserManagementSystem : has a
-ManagementSystem --> PostManagementSystem : has a
-ManagementSystem --> ChallengeManagementSystem : has a
+
+ManagementSystem "1" --> "1" UserManagementSystem : has a
+ManagementSystem "1" --> "1" PostManagementSystem : has a
+ManagementSystem "1" --> "1" ChallengeManagementSystem : has a
+
 SystemAdministrator --|> User : extends
 
-User --> Profile : has >
-Profile --> Achievement : contains >
+User "1" --> "1" Profile : has >
+Profile "1" --> "0..*" Achievement : contains >
 
-Post --> Comment : contains >
+Post "1" --> "0..*" Comment : contains >
 
-Tips --> Tip : contains >
+Tips "1" --> "0..*" Tip : contains >
 
-UserManagementSystem --> User : "controls"
+UserManagementSystem "1" --> "0..*" User : controls
 
-User --> Post : "creates/edits/deletes"
-User --> Comment : "writes"
-User --> Challenge : "initiates"
+User "1" --> "0..*" Post : creates/edits/deletes
+User "1" --> "0..*" Comment : writes
+User "1" --> "0..*" Challenge : initiates
 
-Post --> PostManagementSystem : "requests management"
-Comment --> PostManagementSystem : "requests comment storage"
-Challenge --> ChallengeManagementSystem : "requests processing"
-Profile --> Challenge : "Update Challenge Progress"
+Post "0..*" --> "1" PostManagementSystem : requests management
+Comment "0..*" --> "1" PostManagementSystem : requests comment storage
+Challenge "0..*" --> "1" ChallengeManagementSystem : requests processing
+Profile "1" --> "0..*" Challenge : updates progress
 @enduml
 ```
+
+## Reevaluation after feedback:
+### Feedback:
+- Purpose of parameter-less "getInstance" method unclear
+- Inappropriate void return types
+- Cardinality in "has a" relationships not specified
+
+### Changes for point 1:
+- Database handler class was envisioned as static class that is accessed by any class when database access or querying is needed, and getInstance accesses that global single handler instance. To make this more obvious, the class is labeled as static
+- The getInstance function of SystemAdministrator is a mistake and should not exist, because we decided that SystemAdministrators are any admin profile that accesses the app, not a static class. It has now been removed.
+
+### Changes for point 2:
+- The output type for functions that update some system internally and doesn't output the results is now boolean, indicating whether the operation was successful or not.
+
+### Changes for point 3:
+- All relations specify the appropriate cardinality now.
+
+
