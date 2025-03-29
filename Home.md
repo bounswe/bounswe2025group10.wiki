@@ -3,12 +3,26 @@
 ![4ABB0159-C2FD-41EB-AF01-A98C9DD1BCDC_1_201_a](https://github.com/user-attachments/assets/fed88d89-81b9-4202-a2b0-15748fa016cc)
 
 ## 📌 Table of Contents
-
+- [🛠️ Project #5 : ZERO WASTE CHALLENGE](a)
 - [👥 Team members](#-team-members)
-- [📅 Meetings and Communication](#weekly-meetings)
-- [📚 Resources](#-resources)
+- [📅 Weekly Meetings](#weekly-meetings)
+- [📚 Resources&Diagrams](#-resources&diagrams)
 - [🔀 Class Diagram](https://github.com/bounswe/bounswe2025group10/wiki/Project-Class-Diagram)
 - [🔧 Contribution Guidelines](#contribution-guide)
+
+## 🛠️ Project #5 : ZERO WASTE CHALLENGE
+The Zero Waste Challenge is an engaging, gamified platform created to empower individuals and communities in their journey toward sustainability. Through personalized goal-setting, friendly competitions, and collaborative efforts, users can actively track, reduce, and manage their waste. The platform fosters a sense of shared responsibility and motivation, making sustainable living both achievable and rewarding.
+
+### 🔧 Software Requirements
+To effectively support our goals, the development of the Zero Waste Challenge platform requires a well-defined set of software requirements. In the 
+[Software Requirement Specification](https://github.com/bounswe/bounswe2025group10/wiki/Project-%235-:-ZERO-WASTE-CHALLENGE#software-requirements-specification) section, we outline the functional,non-functional and other requirements.
+
+### ❓ Elicitaiton Questions
+To better understand the needs of users and stakeholders, a set of targeted questions was developed. The questions in the [Elicitation Questions](https://github.com/bounswe/bounswe2025group10/wiki/Project-%235-:-ZERO-WASTE-CHALLENGE#elicitation-questions) part guide the requirement-gathering process and help ensure that the platform aligns with user expectations and goals.
+
+### 👤 Definition of Users / Audience
+The [Definition of Users / Audience](https://github.com/bounswe/bounswe2025group10/wiki/Project-%235-:-ZERO-WASTE-CHALLENGE#definition-of-users--audience) section outlines the primary user groups targeted by the Zero Waste Challenge platform. By understanding their goals, behaviors, and needs, the system can be tailored to deliver a more effective and engaging experience for each type of user.
+
 
 ## 👥 Team Members
 
@@ -50,13 +64,20 @@ Our team holds **weekly meetings** to discuss progress, address challenges, and 
 - Keep discussions concise and relevant to the agenda items.  
 - If you cannot attend, please inform the team in advance and provide updates asynchronously.  
 
-## 📚 Resources  
+## 📚 Resources&Diagrams  
 
+### Resources
 This section contains useful materials to help team members improve their skills and collaborate effectively. Currently, you can find a **Git learning guide** here:  
 
 ➡️ [Learning Git!](https://github.com/bounswe/bounswe2025group10/wiki/Learning-Git!)  
 
-More resources will be added in the future as **resource issues** are opened and addressed. Stay tuned for updates! 🚀  
+More resources will be added in the future as **resource issues** are opened and addressed. Stay tuned for updates! 🚀
+
+# 📦 Project Class Diagram
+The [Project Class Diagram](https://github.com/bounswe/bounswe2025group10/wiki/Project-Class-Diagram) section provides an overview of the system’s structure using a class diagram. It visualizes the main components, their attributes, methods, and relationships, offering a clear view of the platform’s object-oriented design.
+
+# 🧾 Project Use Case Diagram
+In the [Project Use Case Diagram](https://github.com/bounswe/bounswe2025group10/wiki/Use-Case-Diagram) part, the use case diagram illustrates how users interact with the system. It defines the primary actors and outlines key functionalities based on user goals and system behavior.
 
 
 ## Contribution Guide
