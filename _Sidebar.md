@@ -15,7 +15,6 @@
 ## 📚 Resources & Diagrams
 - [Learning Git](https://github.com/bounswe/bounswe2025group10/wiki/Learning-Git!)
 - [Project Class Diagram](https://github.com/bounswe/bounswe2025group10/wiki/Project-Class-Diagram)
-- [Project Requirement Analysis](https://github.com/bounswe/bounswe2025group10/wiki/Requirement-Analysis-%E2%80%90-Project-%235)
 - [Project Use Case Diagram](https://github.com/bounswe/bounswe2025group10/wiki/Use-Case-Diagram)
 
 ## 👥 Members & Teams
