@@ -8,8 +8,6 @@
 ## 🛠️ Project #5 : ZERO WASTE CHALLENGE
 - [Software Requirement Specification](https://github.com/bounswe/bounswe2025group10/wiki/Project-%235-:-ZERO-WASTE-CHALLENGE#software-requirements-specification)
 - [Elicitation Questions](https://github.com/bounswe/bounswe2025group10/wiki/Project-%235-:-ZERO-WASTE-CHALLENGE#elicitation-questions)
-- [Specifics of the App](https://github.com/bounswe/bounswe2025group10/wiki/Project-%235-:-ZERO-WASTE-CHALLENGE#specifics-of-the-app)
-- [Boundaries of the App](https://github.com/bounswe/bounswe2025group10/wiki/Project-%235-:-ZERO-WASTE-CHALLENGE#boundaries-of-the-app)
 - [Definitions of Users/Audience](https://github.com/bounswe/bounswe2025group10/wiki/Project-%235-:-ZERO-WASTE-CHALLENGE#definition-of-users--audience)
 
 ## 👥 Members & Teams
