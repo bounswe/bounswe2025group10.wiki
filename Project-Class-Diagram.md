@@ -1,11 +1,12 @@
 Here's the completed class diagram for our project, finalised in [Meeting 7](https://github.com/bounswe/bounswe2025group10/wiki/Meeting-7-Notes)
 
-![NewClassDiagram](https://github.com/user-attachments/assets/d3ca46d0-98f3-4e6e-bef2-5c314107b883)
+![diagram](https://github.com/user-attachments/assets/75dd20a8-2d0f-44e0-9240-4a0cb6097588)
 
 
 And the code for the diagram:
 
 ```
+@startuml
 @startuml
 top to bottom direction
 
@@ -158,6 +159,8 @@ User "1" --> "0..*" Challenge : initiates
 Post "0..*" --> "1" PostManagementSystem : requests management
 Comment "0..*" --> "1" PostManagementSystem : requests comment storage
 Challenge "0..*" --> "1" ChallengeManagementSystem : requests processing
+Challenge "1" --> "0..*" Waste : evaluates
+Profile "1" --> "0..*" Waste : logs
 Profile "1" --> "0..*" Challenge : updates progress
 @enduml
 ```
