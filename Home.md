@@ -3,7 +3,7 @@
 ![4ABB0159-C2FD-41EB-AF01-A98C9DD1BCDC_1_201_a](https://github.com/user-attachments/assets/fed88d89-81b9-4202-a2b0-15748fa016cc)
 
 ## 📌 Table of Contents
-- [🛠️ Project #5 : ZERO WASTE CHALLENGE](a)
+- [🛠️ Project #5 : ZERO WASTE CHALLENGE](https://github.com/bounswe/bounswe2025group10/wiki#%EF%B8%8F-project-5--zero-waste-challenge)
 - [👥 Team members](#-team-members)
 - [📅 Weekly Meetings](#weekly-meetings)
 - [📚 Resources&Diagrams](#-resources&diagrams)
