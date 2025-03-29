@@ -12,11 +12,6 @@
 - [Boundaries of the App](https://github.com/bounswe/bounswe2025group10/wiki/Project-%235-:-ZERO-WASTE-CHALLENGE#boundaries-of-the-app)
 - [Definitions of Users/Audience](https://github.com/bounswe/bounswe2025group10/wiki/Project-%235-:-ZERO-WASTE-CHALLENGE#definition-of-users--audience)
 
-## 📚 Resources & Diagrams
-- [Learning Git](https://github.com/bounswe/bounswe2025group10/wiki/Learning-Git!)
-- [Project Class Diagram](https://github.com/bounswe/bounswe2025group10/wiki/Project-Class-Diagram)
-- [Project Use Case Diagram](https://github.com/bounswe/bounswe2025group10/wiki/Use-Case-Diagram)
-
 ## 👥 Members & Teams
 - [Bora Toprak Temir](https://github.com/bounswe/bounswe2025group10/wiki/Toprak-Temir)
 - [Eren Akçin](https://github.com/bounswe/bounswe2025group10/wiki/Eren-Akçin)
@@ -31,6 +26,10 @@
 - [Mustafa Ocak](https://github.com/bounswe/bounswe2025group10/wiki/Mustafa-Ocak)
 - [Teams](https://github.com/bounswe/bounswe2025group10/wiki/teams)
 
+## 📚 Resources & Diagrams
+- [Learning Git](https://github.com/bounswe/bounswe2025group10/wiki/Learning-Git!)
+- [Project Class Diagram](https://github.com/bounswe/bounswe2025group10/wiki/Project-Class-Diagram)
+- [Project Use Case Diagram](https://github.com/bounswe/bounswe2025group10/wiki/Use-Case-Diagram)
 
 ## 📆  Meeting Reports
 - [Meeting Agenda](https://github.com/bounswe/bounswe2025group10/wiki/Meeting-Agenda)
