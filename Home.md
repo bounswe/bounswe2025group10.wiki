@@ -5,9 +5,8 @@
 ## 📌 Table of Contents
 - [🛠️ Project #5 : ZERO WASTE CHALLENGE](https://github.com/bounswe/bounswe2025group10/wiki#%EF%B8%8F-project-5--zero-waste-challenge)
 - [👥 Team members](#-team-members)
-- [📅 Weekly Meetings](#weekly-meetings)
-- [📚 Resources&Diagrams](#-resources&diagrams)
-- [🔀 Class Diagram](https://github.com/bounswe/bounswe2025group10/wiki/Project-Class-Diagram)
+- [📅 Weekly Meetings](https://github.com/bounswe/bounswe2025group10/wiki#-weekly-meetings)
+- [📚 Resources&Diagrams](https://github.com/bounswe/bounswe2025group10/wiki#-resourcesdiagrams)
 - [🔧 Contribution Guidelines](#contribution-guide)
 
 ## 🛠️ Project #5 : ZERO WASTE CHALLENGE
@@ -73,10 +72,10 @@ This section contains useful materials to help team members improve their skills
 
 More resources will be added in the future as **resource issues** are opened and addressed. Stay tuned for updates! 🚀
 
-# 📦 Project Class Diagram
+### 📦 Project Class Diagram
 The [Project Class Diagram](https://github.com/bounswe/bounswe2025group10/wiki/Project-Class-Diagram) section provides an overview of the system’s structure using a class diagram. It visualizes the main components, their attributes, methods, and relationships, offering a clear view of the platform’s object-oriented design.
 
-# 🧾 Project Use Case Diagram
+### 🧾 Project Use Case Diagram
 In the [Project Use Case Diagram](https://github.com/bounswe/bounswe2025group10/wiki/Use-Case-Diagram) part, the use case diagram illustrates how users interact with the system. It defines the primary actors and outlines key functionalities based on user goals and system behavior.
 
 
