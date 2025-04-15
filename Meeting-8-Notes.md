@@ -1,9 +1,25 @@
 # Agenda
 * Sequence diagrams are not done yet
 * Action & changes on feedbacks
+* Discuss and plan a milestone roadmap
+
+**Date:**  
+14 Apr 2025  
 
 ## Participants
-Başar Temiz, Samed Kızılhan, Eren Akçin, Mustafa Ocak, Umut Şendağ, Berkay Ak, Mert Kirman
+- [X] Başar Temiz  
+- [X] Eren Akçin  
+- [X] Samed Kızılhan  
+- [X] Umut Şendağ  
+- [ ] Ceyda Irwin  
+- [X] Mert Kirman  
+- [ ] Ömer Faruk Çelik  
+- [X] Berkay Ak  
+- [X] Bora Toprak Temir  
+- [X] Mustafa Ocak  
+- [ ] Cenk Yılmaz  
+
+# Meeting Notes
 
 ## Discussion Items
 * What to do on sequence diagrams
@@ -17,7 +33,7 @@ Başar Temiz, Samed Kızılhan, Eren Akçin, Mustafa Ocak, Umut Şendağ, Berkay
 * Başar Temiz and Berkay Ak will implement further use case diagrams
 * Başar Temiz will assign everyone to specific tasks required in the mail
 * Samed will initiate the below meeting:
-* Berkay Ak, Toprak Temir will do the requirement analysis – URGENT
+* Berkay Ak and Toprak Temir will do the requirement analysis – URGENT
 * Toprak Temir and his review team will handle the feedbacks about the class diagrams and Umut Şendağ will apply the necessary changes
 
 ## Summary
