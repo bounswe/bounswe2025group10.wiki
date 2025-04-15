@@ -5,7 +5,10 @@
 - [Resources](https://github.com/bounswe/bounswe2025group10/wiki#-resources)
 - [Contribution Guide](https://github.com/bounswe/bounswe2025group10/wiki#contribution-guide)
 
-## 🛠️ Project #5 : ZERO WASTE CHALLENGE
+## 📚 Resources & Diagrams
+- [Learning Git](https://github.com/bounswe/bounswe2025group10/wiki/Learning-Git!)
+- [Project Class Diagram](https://github.com/bounswe/bounswe2025group10/wiki/Project-Class-Diagram)
+- [Project Use Case Diagram](https://github.com/bounswe/bounswe2025group10/wiki/Use-Case-Diagram)
 - [Software Requirement Specification](https://github.com/bounswe/bounswe2025group10/wiki/Project-%235-:-ZERO-WASTE-CHALLENGE#software-requirements-specification)
 - [Elicitation Questions](https://github.com/bounswe/bounswe2025group10/wiki/Project-%235-:-ZERO-WASTE-CHALLENGE#elicitation-questions)
 - [Definitions of Users/Audience](https://github.com/bounswe/bounswe2025group10/wiki/Project-%235-:-ZERO-WASTE-CHALLENGE#definition-of-users--audience)
@@ -23,11 +26,6 @@
 - [Başar Temiz](https://github.com/bounswe/bounswe2025group10/wiki/Başar-Temiz)
 - [Mustafa Ocak](https://github.com/bounswe/bounswe2025group10/wiki/Mustafa-Ocak)
 - [Teams](https://github.com/bounswe/bounswe2025group10/wiki/teams)
-
-## 📚 Resources & Diagrams
-- [Learning Git](https://github.com/bounswe/bounswe2025group10/wiki/Learning-Git!)
-- [Project Class Diagram](https://github.com/bounswe/bounswe2025group10/wiki/Project-Class-Diagram)
-- [Project Use Case Diagram](https://github.com/bounswe/bounswe2025group10/wiki/Use-Case-Diagram)
 
 ## 📆  Meeting Reports
 - [Meeting Agenda](https://github.com/bounswe/bounswe2025group10/wiki/Meeting-Agenda)
