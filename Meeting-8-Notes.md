@@ -33,7 +33,7 @@
 * Başar Temiz and Berkay Ak will implement further use case diagrams
 * Başar Temiz will assign everyone to specific tasks required in the mail
 * Samed will initiate the below meeting:
-* Berkay Ak and Toprak Temir will do the requirement analysis – URGENT
+* Berkay Ak and Toprak Temir will review and restructure the requirement analysis page – URGENT
 * Toprak Temir and his review team will handle the feedbacks about the class diagrams and Umut Şendağ will apply the necessary changes
 
 ## Summary
