@@ -29,8 +29,6 @@ The Zero Waste Challenge is a gamified platform designed to help individuals and
 
 ## Overall Description
 
-### Boundaries of the App
-*(No additional details were originally provided under this heading. The boundaries are implied throughout the document.)*
 
 ### Definition of Users / Audience
 The users of our platform are individuals who seek to track and reduce their waste. To design an application that effectively supports this audience, we must thoroughly understand their **motivations** and **pain points**. Gaining insight into what drives them and the challenges they face will allow us to shape a platform that aligns with their needs and encourages meaningful engagement.
