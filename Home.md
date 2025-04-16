@@ -17,7 +17,7 @@ To effectively support our goals, the development of the Zero Waste Challenge pl
 [Software Requirement Specification](https://github.com/bounswe/bounswe2025group10/wiki/Project-%235-:-ZERO-WASTE-CHALLENGE) section, we outline the functional,non-functional and other requirements.
 
 ### ❓ Elicitaiton Questions
-To better understand the needs of users and stakeholders, a set of targeted questions was developed. The questions in the [Elicitation Questions](https://github.com/bounswe/bounswe2025group10/wiki/Project-%235-:-ZERO-WASTE-CHALLENGE#elicitation-questions) part guide the requirement-gathering process and help ensure that the platform aligns with user expectations and goals.
+To better understand the needs of users and stakeholders, a set of targeted questions was developed. The questions in the [Elicitation Questions](https://github.com/bounswe/bounswe2025group10/wiki/Elicitation-Questions) part guide the requirement-gathering process and help ensure that the platform aligns with user expectations and goals.
 
 ### 👤 Definition of Users / Audience
 The [Definition of Users / Audience](https://github.com/bounswe/bounswe2025group10/wiki/Project-%235-:-ZERO-WASTE-CHALLENGE#definition-of-users--audience) section outlines the primary user groups targeted by the Zero Waste Challenge platform. By understanding their goals, behaviors, and needs, the system can be tailored to deliver a more effective and engaging experience for each type of user.
