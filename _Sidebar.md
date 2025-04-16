@@ -9,6 +9,7 @@
 - [Learning Git](https://github.com/bounswe/bounswe2025group10/wiki/Learning-Git!)
 - [Project Class Diagram](https://github.com/bounswe/bounswe2025group10/wiki/Project-Class-Diagram)
 - [Project Use Case Diagram](https://github.com/bounswe/bounswe2025group10/wiki/Use-Case-Diagram)
+- [Project Sequence Diagram](https://github.com/bounswe/bounswe2025group10/wiki/Sequence-Diagram)
 - [Software Requirement Specification](https://github.com/bounswe/bounswe2025group10/wiki/Project-%235-:-ZERO-WASTE-CHALLENGE#software-requirements-specification)
 - [Elicitation Questions](https://github.com/bounswe/bounswe2025group10/wiki/Project-%235-:-ZERO-WASTE-CHALLENGE#elicitation-questions)
 - [Definitions of Users/Audience](https://github.com/bounswe/bounswe2025group10/wiki/Project-%235-:-ZERO-WASTE-CHALLENGE#definition-of-users--audience)
