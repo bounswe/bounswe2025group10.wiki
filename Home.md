@@ -14,7 +14,7 @@ The Zero Waste Challenge is an engaging, gamified platform created to empower in
 
 ### 🔧 Software Requirements
 To effectively support our goals, the development of the Zero Waste Challenge platform requires a well-defined set of software requirements. In the 
-[Software Requirement Specification](https://github.com/bounswe/bounswe2025group10/wiki/Project-%235-:-ZERO-WASTE-CHALLENGE#software-requirements-specification) section, we outline the functional,non-functional and other requirements.
+[Software Requirement Specification](https://github.com/bounswe/bounswe2025group10/wiki/Project-%235-:-ZERO-WASTE-CHALLENGE) section, we outline the functional,non-functional and other requirements.
 
 ### ❓ Elicitaiton Questions
 To better understand the needs of users and stakeholders, a set of targeted questions was developed. The questions in the [Elicitation Questions](https://github.com/bounswe/bounswe2025group10/wiki/Project-%235-:-ZERO-WASTE-CHALLENGE#elicitation-questions) part guide the requirement-gathering process and help ensure that the platform aligns with user expectations and goals.
