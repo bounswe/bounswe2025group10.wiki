@@ -77,6 +77,9 @@ The [Project Class Diagram](https://github.com/bounswe/bounswe2025group10/wiki/P
 
 ### 🧾 Project Use Case Diagram
 In the [Project Use Case Diagram](https://github.com/bounswe/bounswe2025group10/wiki/Use-Case-Diagram) part, the use case diagram illustrates how users interact with the system. It defines the primary actors and outlines key functionalities based on user goals and system behavior.
+ 
+### 🧬 Project Sequence Diagram
+The [Project Sequence Diagram](https://github.com/bounswe/bounswe2025group10/wiki/Sequence-Diagram) section illustrates the system’s dynamic behavior over time using a sequence diagram. It visualizes the interactions between components as a series of time-ordered messages, providing a clear understanding of how specific scenarios unfold step by step.
 
 
 ## Contribution Guide
