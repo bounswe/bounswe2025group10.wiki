@@ -28,8 +28,7 @@
 * Not enough use case diagrams
 
 ## Action Items
-* Everyone will assign their sequence diagram task to themselves
-* The sequence diagram will be parallel with the use case diagram designed by one
+* Everyone will assign their sequence diagram task to themselves, the sequence diagrams will be parallel with the corresponding use case diagram.
 * Başar Temiz and Berkay Ak will implement further use case diagrams
 * Başar Temiz will assign everyone to specific tasks required in the mail
 * Samed will initiate the below meeting:
@@ -37,7 +36,7 @@
 * Toprak Temir and his review team will handle the feedbacks about the class diagrams and Umut Şendağ will apply the necessary changes
 
 ## Summary
-1. Samed and his crew meet.
-2. Başar achieves use case scenarios.
+1. Samed and his crew will meet.
+2. Başar will achieve use case scenarios.
 3. Everyone will achieve sequence diagrams.
 4. Toprak and Umut will handle the class diagram feedbacks & changes.
