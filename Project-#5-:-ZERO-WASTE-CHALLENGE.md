@@ -40,7 +40,7 @@ The users of our platform are individuals who seek to track and reduce their was
 
 ## Glossary
 
-- **waste**  
+- **"waste"**  
   All recycleable materials or items that are no longer needed or wanted, such as plastic and glass bottles, paper trash etc.
 
 - **"role-based access"**  
@@ -54,10 +54,6 @@ The users of our platform are individuals who seek to track and reduce their was
 
 - **"charts and graphs."**  
   Visual elements (bar charts, line graphs, pie charts, etc.) used to illustrate data in a clear and easily interpretable manner.
-  
-- **"achievement"**
-
-
 
 - **"weekly and monthly summary reports on waste entries."**  
   Periodic recaps that detail a user's logged waste (e.g., amount and type) over a specified timeframe.
