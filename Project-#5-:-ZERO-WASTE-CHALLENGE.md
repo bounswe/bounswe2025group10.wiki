@@ -14,7 +14,8 @@
 ## Revision History
 | Version | Date       | Description                   |
 |---------|-----------|-------------------------------|
-|         |           |                               |
+|    1.0     |  16.04.2024         |       Created the first draft.                        |
+|    1.1     |  18.04.2024   |  Organised and reviewed some requirements. (Not finished yet)
 
 ---
 
