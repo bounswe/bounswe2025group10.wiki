@@ -39,7 +39,7 @@
 - [Meeting 6](https://github.com/bounswe/bounswe2025group10/wiki/Meeting-6-Notes)
 - [Meeting 7](https://github.com/bounswe/bounswe2025group10/wiki/Meeting-7-Notes)
 - [Meeting 8](https://github.com/bounswe/bounswe2025group10/wiki/Meeting-8-Notes)
-- [Meeting 8.5: Requirements Clarification](https://github.com/bounswe/bounswe2025group10/wiki/Meeting-8.5-Notes)
+- [Meeting 8.5: Requirements Clarification](https://github.com/bounswe/bounswe2025group10/wiki/Requirements-Page-Review-Meeting)
 
 ## Contribution Guide
 - [Guide](https://github.com/bounswe/bounswe2025group10/wiki#contribution-guide)
