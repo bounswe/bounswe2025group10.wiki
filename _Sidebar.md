@@ -15,6 +15,7 @@
 - [Definitions of Users/Audience](https://github.com/bounswe/bounswe2025group10/wiki/Project-%235-:-ZERO-WASTE-CHALLENGE#definition-of-users--audience)
 
 ## 👥 Members & Teams
+- [TEAMS](https://github.com/bounswe/bounswe2025group10/wiki/teams)
 - [Bora Toprak Temir](https://github.com/bounswe/bounswe2025group10/wiki/Toprak-Temir)
 - [Eren Akçin](https://github.com/bounswe/bounswe2025group10/wiki/Eren-Akçin)
 - [Umut Şendağ](https://github.com/bounswe/bounswe2025group10/wiki/Umut-Şendağ)
@@ -26,7 +27,6 @@
 - [Samed Kızılhan](https://github.com/bounswe/bounswe2025group10/wiki/Samed-Kızılhan)
 - [Başar Temiz](https://github.com/bounswe/bounswe2025group10/wiki/Başar-Temiz)
 - [Mustafa Ocak](https://github.com/bounswe/bounswe2025group10/wiki/Mustafa-Ocak)
-- [Teams](https://github.com/bounswe/bounswe2025group10/wiki/teams)
 
 ## 📆  Meeting Reports
 - [Meeting Agenda](https://github.com/bounswe/bounswe2025group10/wiki/Meeting-Agenda)
