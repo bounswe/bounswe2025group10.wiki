@@ -1,5 +1,4 @@
-# 📝 Meeting Notes — Zero Waste Challenge Requirements Review  
-**Date:** 18.04.2024  
+ **Date:** 18.04.2024  
 **Attendees:** [Toprak](https://github.com/bounswe/bounswe2025group10/wiki/Toprak-Temir), [Samed](https://github.com/bounswe/bounswe2025group10/wiki/Samed-Kızılhan), [Umut](https://github.com/bounswe/bounswe2025group10/wiki/Umut-Şendağ)  
 **Duration:** 2 hours
 
