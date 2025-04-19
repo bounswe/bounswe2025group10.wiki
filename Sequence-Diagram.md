@@ -59,8 +59,6 @@ This page collects all the **sequence diagrams** for the core functionalities of
 - `Evaluate Progress`
 - `Customize Visualization by Time/Metric`
 - `Create challenge`
-- `Define challenge parameters`
-- `Save challenge`
 - `Edit challenge`
 - `Delete challenge`
 - `Track challenge`
