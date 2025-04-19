@@ -1,5 +1,4 @@
-# 📘 Software Engineering Project – Sequence Diagrams
-
+# Sequence Diagrams
 This page collects all the **sequence diagrams** for the core functionalities of the system. Each sequence diagram represents the timeline of an interaction between actors (users/admins) and the system.
 
 ---
