@@ -108,7 +108,7 @@ A specific token that users acquired through leaderboard rewards that allows use
 
 ---
 
-## 1 Functional Requirements
+## 1. Functional Requirements
 
 ### 1.1 Registration and Login System
 **1.1.1** 
