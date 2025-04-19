@@ -1,3 +1,299 @@
-# To be completed
+# 📘 Software Engineering Project – Sequence Diagrams
 
-This page is planned to be completed between 14-21 april by everyone designing the sequence diagram for their respective parts of use case diagram.
+This page collects all the **sequence diagrams** for the core functionalities of the system. Each sequence diagram represents the timeline of an interaction between actors (users/admins) and the system.
+
+---
+
+## 📎 Index of Sequence Diagrams
+
+- [Authentication](#-authentication)
+- [Forum & Posts](#-forum--posts)
+- [Profile Management](#-profile-management)
+- [Tips System](#-tips-system)
+- [Achievements & Reports](#-achievements--reports)
+- [Challenge System](#-challenge-system)
+- [Waste Tracking](#-waste-tracking)
+- [Admin Moderation](#-admin-use-cases)
+- [Challenge Management](#-admin-use-cases)
+
+---
+
+## 👤 Actors
+
+- **Regular User**
+- **Admin**
+
+---
+
+## 📌 User Use Cases
+
+### 🔐 Authentication
+- `Create Account`
+- `Login`
+
+### 🌱 Forum & Posts
+- `Enter into forum`
+- `Open a profile`
+- `Enter into own profile`
+- `Follow a user`
+- `Create post`
+- `Open a post`
+- `Save post`
+- `Like post`
+- `Like & comment`
+- `Share post`
+
+### 📄 Profile Management
+- `Upload profile picture`
+- `Upload new profile picture`
+
+### 🧠 Tips System
+- `Enter into tips section`
+- `Submit a tip`
+- `Comment on a tip`
+- `Like a tip`
+
+### 🏆 Achievements & Reports
+- `Enter into the achievement page`
+- `Open discussion section`
+- `Create summary reports`
+
+### 🗓️ Challenge System
+- `Evaluate Progress`
+- `Customize Visualization by Time/Metric`
+- `Create challenge`
+- `Define challenge parameters`
+- `Save challenge`
+- `Edit challenge`
+- `Delete challenge`
+- `Track challenge`
+
+### 📘 Waste Tracking
+- `Log waste entry`
+
+---
+
+## 🛠️ Admin Use Cases
+
+### Authorization
+#### `Admin Login`
+![admin_login_sequence](https://github.com/user-attachments/assets/4d8ad7be-2963-4947-8b40-949302ed25b3)
+```
+
+@startuml Admin_Login
+title Admin logs in through shared Auth service
+actor Admin
+participant "Admin UI" as UI
+participant "Auth Service" as Auth
+database "User DB" as DB
+
+Admin -> UI : enter credentials
+UI -> Auth : POST /login {username, password}
+Auth -> DB : verifyUser()
+alt success
+    DB --> Auth : user, hashedPw, roles
+    Auth --> UI : 200 OK {JWT / session}
+    UI --> Admin : show dashboard
+else invalid‑creds
+    DB --> Auth : not‑found / pw‑mismatch
+    Auth --> UI : 401 Unauthorized
+    UI --> Admin : show error ("Invalid credentials")
+end
+@enduml
+```
+
+### 🔧 Moderation
+
+#### `Change user role`
+![admin_change_user_role_sequence](https://github.com/user-attachments/assets/9796f2ea-5615-46e6-bead-1768b14cc00c)
+```
+
+      @startuml Admin_Change_User_Role
+      title Admin changes a user's role (e.g., promote to moderator)
+      actor Admin
+      participant "Admin UI" as UI
+      participant "User Svc" as User
+      participant "Notification Svc" as Notify
+      database "User DB" as UDB
+
+      Admin -> UI : select user, newRole
+      UI -> User : PATCH /users/{id} {role=newRole}
+      User -> UDB : UPDATE user.role = newRole
+      alt success
+          UDB --> User : OK
+          User -> Notify : POST /notify(user, "Your role was changed to {newRole}")
+          Notify --> Notify : push/email
+          Notify --> User : 202
+          User --> UI : 200 OK
+          UI --> Admin : toast "Role updated"
+      else invalidRole / dbError
+          UDB --> User : error
+          User --> UI : error
+          UI --> Admin : show error msg
+      end
+      @enduml
+```
+#### `Delete post`:
+![admin_post_delete_sequence](https://github.com/user-attachments/assets/8af1f3fb-6abd-4344-adde-7fe8b277c83d)
+```
+      @startuml Admin_Delete_Post
+      title Admin deletes a post (hard delete, notify author, pin strike)
+      actor Admin
+      participant "Admin UI" as UI
+      participant "Post Svc" as Post
+      participant "Notification Svc" as Notify
+      participant "User Svc" as User
+      database "Post DB" as PDB
+      database "User DB" as UDB
+
+      Admin -> UI : click "Delete Post"
+      UI -> Post : DELETE /posts/{postId}
+      Post -> PDB : DELETE post(row)
+      alt not found / db error
+          PDB --> Post : 404 / error
+          Post --> UI : error
+          UI --> Admin : show failure msg
+      else deleted
+          PDB --> Post : 204
+          Post -> User : GET /users/{authorId}
+          User -> UDB : SELECT user
+          UDB --> User : userRow
+          User --> Post : userData
+          Post -> Notify : POST /notify(author, "Your post was removed by Admin")
+          Notify --> Notify : send email/push
+          Notify --> Post : 202
+          Post -> User : PATCH /users/{authorId} {moderationStrike +=1}
+          User -> UDB : UPDATE strikes
+          UDB --> User : OK
+          User --> Post : OK
+          Post --> UI : 204
+          UI --> Admin : toast "Post deleted & author notified"
+      end
+      @enduml
+```
+#### `Delete comment`
+![admin_comment_delete_sequence](https://github.com/user-attachments/assets/447561b2-944c-4a92-a091-5da8caa49368)
+```
+
+      @startuml Admin_Delete_Comment
+      title Admin deletes a comment (hard delete, notify author, pin strike)
+      actor Admin
+      participant "Admin UI" as UI
+      participant "Comment Svc" as Comment
+      participant "Notification Svc" as Notify
+      participant "User Svc" as User
+      database "Comment DB" as CDB
+      database "User DB" as UDB
+
+      Admin -> UI : click "Delete Comment"
+      UI -> Comment : DELETE /comments/{id}
+      Comment -> CDB : DELETE comment(row)
+      alt error
+          CDB --> Comment : 404 / error
+          Comment --> UI : error
+          UI --> Admin : failure msg
+      else deleted
+          CDB --> Comment : 204
+          Comment -> User : GET /users/{authorId}
+          User -> UDB : SELECT user
+          UDB --> User : userRow
+          User --> Comment : userData
+          Comment -> Notify : POST /notify(author, "Your comment was removed by Admin")
+          Notify --> Notify : push/email
+          Notify --> Comment : 202
+          Comment -> User : PATCH /users/{authorId} {moderationStrike +=1}
+          User -> UDB : UPDATE strikes
+          UDB --> User : OK
+          User --> Comment : OK
+          Comment --> UI : 204
+          UI --> Admin : toast "Comment deleted & author notified"
+      end
+      @enduml
+```
+
+### ⚙️ Challenge Management
+
+#### `Change challenge reward`
+![admin_change_challenge_reward](https://github.com/user-attachments/assets/e33a5ee2-24fa-41f3-abb8-dfa82baae88d)
+```
+      @startuml Admin_Change_Challenge_Reward
+      title Admin changes the reward of a challenge
+      actor Admin
+      participant "Admin UI" as UI
+      participant "Challenge Svc" as Challenge
+      participant "Notification Svc" as Notify
+      database "Challenge DB" as CDB
+
+      Admin -> UI : set new reward value
+      UI -> Challenge : PATCH /challenges/{id} {reward=…}
+      Challenge -> CDB : UPDATE reward
+      alt success
+          CDB --> Challenge : 200 OK
+          Challenge -> Notify : POST /bulkNotify(affectedUsers, "Challenge reward updated")
+          Notify --> Notify : push/email
+          Notify --> Challenge : 202 Accepted
+          Challenge --> UI : 200 OK
+          UI --> Admin : toast "Reward updated"
+      else validation / db error
+          CDB --> Challenge : 400|409|500
+          Challenge --> UI : error payload
+          UI --> Admin : show error msg
+      end
+      @enduml
+```
+
+#### `Delete challenge`
+![admin_challenge_delete_sequence](https://github.com/user-attachments/assets/667312c8-3172-4a48-b91f-75e8ae6b777d)
+```
+      @startuml Admin_Delete_Challenge
+      title Admin deletes a sustainability challenge (cascade → progress, notify users)
+      actor Admin
+      participant "Admin UI" as UI
+      participant "Challenge Svc" as Challenge
+      participant "Progress Svc" as Progress
+      participant "Notification Svc" as Notify
+      database "Challenge DB" as CDB
+      database "Progress DB" as PDB
+
+      Admin -> UI : click "Delete Challenge"
+      UI -> Challenge : DELETE /challenges/{id}
+      Challenge -> CDB : DELETE challenge(id)
+      alt DB error
+          CDB --> Challenge : SQLException
+          Challenge --> UI : 500 Error
+          UI --> Admin : show "Delete failed"
+      else Deleted
+          CDB --> Challenge : 204 No Content
+          Challenge -> Progress : DELETE /progress?challengeId={id}
+          Progress -> PDB : deleteAllRows(challengeId)
+          alt cascade error
+              PDB --> Progress : error
+              Progress --> Challenge : 500
+              Challenge --> UI : 500 (partial failure)
+              UI --> Admin : show "Progress cleanup failed"
+          else Progress cleared
+              PDB --> Progress : 204
+              Progress --> Challenge : OK
+              Challenge -> Notify : POST /bulkNotify(affectedUsers, "Challenge deleted")
+              Notify --> Notify : send push / email
+              Notify --> Challenge : 202 Accepted
+              Challenge --> UI : 204
+              UI --> Admin : toast "Challenge deleted"
+          end
+      end
+      @enduml
+```
+---
+
+## 🗂️ Sequence Diagram Organization
+
+Each sequence diagram below corresponds to one of the use cases above and demonstrates the interactions between the actor(s) and the system components.
+
+> ✅ **Note**: All diagrams should be placed in a folder named `/diagrams/sequence/` with filenames matching their use case names in kebab-case format. For example:  
+> `create-account.md`, `submit-a-tip.md`, `delete-comment.md`
+
+---
+
+## 🔄 Update Policy
+
+This page is maintained by the development team. If new features are introduced or existing use cases evolve, corresponding sequence diagrams must be added or updated.
