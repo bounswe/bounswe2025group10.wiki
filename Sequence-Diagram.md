@@ -30,10 +30,10 @@ This page collects all the **sequence diagrams** for the core functionalities of
 - `Login`
 
 ### 🌱 Forum & Posts
-- `Enter into forum`
-- `Open a profile`
+- `Open another users profile`
 - `Enter into own profile`
 - `Follow a user`
+- `Enter into forum`
 - `Create post`
 - `Open a post`
 - `Save post`
