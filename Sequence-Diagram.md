@@ -283,15 +283,6 @@ end
 ```
 ---
 
-## 🗂️ Sequence Diagram Organization
-
-Each sequence diagram below corresponds to one of the use cases above and demonstrates the interactions between the actor(s) and the system components.
-
-> ✅ **Note**: All diagrams should be placed in a folder named `/diagrams/sequence/` with filenames matching their use case names in kebab-case format. For example:  
-> `create-account.md`, `submit-a-tip.md`, `delete-comment.md`
-
----
-
 ## 🔄 Update Policy
 
 This page is maintained by the development team. If new features are introduced or existing use cases evolve, corresponding sequence diagrams must be added or updated.
