@@ -38,8 +38,7 @@ This page collects all the **sequence diagrams** for the core functionalities of
 - `Open a post`
 - `Save post`
 - `Like post`
-- `Like & comment`
-- `Share post`
+- `Comment to post`
 
 ### 📄 Profile Management
 - `Upload profile picture`
