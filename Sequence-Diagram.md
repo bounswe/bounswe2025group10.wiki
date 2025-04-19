@@ -208,7 +208,59 @@ end
       end
       @enduml
 ```
+#### `Delete post` and `Delete comment`:
+![image](https://github.com/user-attachments/assets/e7ac7b9f-f0c1-496e-95d3-cbfe239d5f11)
+```
+@startuml
+title System Administrator Moderates Posts (with Success & Error Handling)
 
+actor SystemAdministrator
+participant ManagementSystem
+participant PostManagementSystem as PMS
+participant Post
+participant Comment
+
+SystemAdministrator -> ManagementSystem : getPostManagementSystem()
+ManagementSystem --> SystemAdministrator : PMS
+
+SystemAdministrator -> PMS : getPostById(postId)
+
+loop for each post in posts
+    PMS -> PMS : check post.id == postId
+end
+
+alt Post Found
+    PMS --> SystemAdministrator : Post
+    
+    alt Delete Post
+        SystemAdministrator -> PMS : deletePost(post)
+        PMS --> SystemAdministrator : void
+        note over PMS : Post successfully deleted.
+    else Delete Comment
+        SystemAdministrator -> PMS : getCommentById(commentId)
+
+        loop for each comment in post.comments
+            PMS -> PMS : check comment.id == commentId
+        end
+
+        alt Comment Found
+            PMS --> SystemAdministrator : Comment
+            SystemAdministrator -> PMS : deleteComment(post, comment)
+            PMS --> SystemAdministrator : void
+            note over PMS : Comment successfully deleted.
+        else Comment Not Found
+            PMS --> SystemAdministrator : null
+            note over PMS : Comment not found. Cannot delete.
+        end
+    end
+
+else Post Not Found
+    PMS --> SystemAdministrator : null
+    note over PMS : Post not found. Cannot proceed.
+end
+
+@enduml
+```
 ### ⚙️ Challenge Management
 
 #### `Change challenge reward`
