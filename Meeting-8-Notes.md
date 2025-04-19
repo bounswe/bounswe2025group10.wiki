@@ -2,6 +2,8 @@
 * Sequence diagrams are not done yet
 * Action & changes on feedbacks
 * Discuss and plan a milestone roadmap
+* Implement gitignore file
+* discuss pull request and how to handle them as a team
 
 **Date:**  
 14 Apr 2025  
