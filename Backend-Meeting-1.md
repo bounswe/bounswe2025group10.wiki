@@ -1,4 +1,4 @@
-**📅 Date:** 20/04/2025
+**📅 Date:** 20/04/2025  
 **🎯 Milestone Goal (Due in 5 days):** Prepare the login screen and after-login UI (without full functionality)
 
 ## 📋 Agenda
