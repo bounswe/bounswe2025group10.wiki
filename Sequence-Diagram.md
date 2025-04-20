@@ -69,8 +69,12 @@ This page collects all the **sequence diagrams** for the core functionalities of
 ---
 ## User Use Cases
 
-### Post Operations (e.g save,like)
-![userSavePost](https://github.com/user-attachments/assets/ea9fed92-b576-4e4f-b3e6-baab62ddcad2)
+### Post Operations (e.g save,like,comment)
+
+#### User saves Post
+![userSavePost2](https://github.com/user-attachments/assets/3b4ac329-836a-4f44-b61d-a2ffdfb4fea1)
+
+
  @startuml User_Save_Post
       title User saves a post 
       actor User
@@ -83,11 +87,54 @@ This page collects all the **sequence diagrams** for the core functionalities of
           UserDB --> userClass : databaseError
           userClass --> User : "Post could not be saved"
   
-      else deleted
+      else saved
           UserDB-->userClass: DatabaseSuccess
           userClass-->User:"Post saved"
       end
       @enduml
+
+#### User likes a post
+![user_like](https://github.com/user-attachments/assets/9d80ff7a-2a22-4858-846b-bcf16d3d32f9)
+
+ @startuml User_Likes_Post
+      title User likes a post 
+      actor User
+      participant "Post Class" as post
+      database PostDB as db
+
+      User -> post : incrementLike()
+      post -> db : addLike(user_id,post_id)
+      alt not found / db error
+          db --> post : databaseError
+          post --> User : "Like couldn't saved"
+  
+      else saved
+          db-->post: DatabaseSuccess
+          post-->User:"Like saved"
+      end
+      @enduml
+
+#### User comments on a post
+![comment](https://github.com/user-attachments/assets/a310933c-4582-4c0b-93cc-951bc19ffec7)
+
+ @startuml User_Comment_Post
+      title User comments a post 
+      actor User
+      participant "Post Class" as post
+      database PostDB as db
+
+      User -> post : commentPost(comment,user)
+      post -> db : addComment(post_id,comment,user)
+      alt not found / db error
+          db --> post : databaseError
+          post --> User : "Comment couldn't saved"
+  
+      else saved
+          db-->post: DatabaseSuccess
+          post-->User:"Comment saved"
+      end
+      @enduml
+
 
 ## 🛠️ Admin Use Cases
 
