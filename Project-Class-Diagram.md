@@ -1,6 +1,6 @@
 Here's the completed class diagram for our project, finalised in [Meeting 7](https://github.com/bounswe/bounswe2025group10/wiki/Meeting-7-Notes)
 
-![diagram](https://github.com/user-attachments/assets/75dd20a8-2d0f-44e0-9240-4a0cb6097588)
+![Class Diagram](https://github.com/user-attachments/assets/614adc3a-b53d-4424-8aea-01b53fecb7da)
 
 
 And the code for the diagram:
@@ -98,6 +98,7 @@ class Post {
   id: int
   comments: List<Comment>
   creator: User
+  date: String
   editText(newText: String): boolean
   reportPost(reportDescription: String): boolean
   getCommentById(commentId: int): Comment
@@ -107,6 +108,7 @@ class Comment {
   id: int
   content: String
   author: User
+  date: String
   editComment(newContent: String): boolean
 }
 
