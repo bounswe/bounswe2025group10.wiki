@@ -1,11 +1,11 @@
 Here's the completed class diagram for our project, finalised in [Meeting 7](https://github.com/bounswe/bounswe2025group10/wiki/Meeting-7-Notes)
 
-![Class Diagram](https://github.com/user-attachments/assets/614adc3a-b53d-4424-8aea-01b53fecb7da)
-
+![diagram](https://github.com/user-attachments/assets/0842a4b4-f049-4b2c-8f65-13467debe121)
 
 And the code for the diagram:
 
 ```
+@startuml
 @startuml
 @startuml
 top to bottom direction
@@ -37,6 +37,7 @@ class PostManagementSystem {
   getPostCreator(post: Post): User
   loadPosts(): boolean
   getPostById(id: int): Post
+  getPostsByDate(start: String, end: String): List<Post>
   listAllPosts(): List<Post>
 }
 
