@@ -67,6 +67,27 @@ This page collects all the **sequence diagrams** for the core functionalities of
 - `Log waste entry`
 
 ---
+## User Use Cases
+
+### Post Operations (e.g save,like)
+![userSavePost](https://github.com/user-attachments/assets/ea9fed92-b576-4e4f-b3e6-baab62ddcad2)
+ @startuml User_Save_Post
+      title User saves a post 
+      actor User
+      participant "User Class" as userClass
+      database UserDB as UserDB
+
+      User -> userClass : savePost(Post)
+      userClass -> UserDB : addToSavedPost(Post)
+      alt not found / db error
+          UserDB --> userClass : databaseError
+          userClass --> User : "Post could not be saved"
+  
+      else deleted
+          UserDB-->userClass: DatabaseSuccess
+          userClass-->User:"Post saved"
+      end
+      @enduml
 
 ## 🛠️ Admin Use Cases
 
