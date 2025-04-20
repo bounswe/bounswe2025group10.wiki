@@ -52,8 +52,163 @@ This page collects all the **sequence diagrams** for the core functionalities of
 
 ### 🏆 Achievements & Reports
 - `Enter into the achievement page`
+
+![achievement page](https://github.com/user-attachments/assets/51429096-71ed-4ad6-ab88-9d4ad0bea00e)
+```plantuml
+@startuml
+    title Enter into the achievement page (using getAchievementById)
+
+    actor User
+    participant "AchievementPage (UI)" as UI
+    participant "ManagementSystem (MS)" as MS
+    participant "UserManagementSystem (UMS)" as UMS
+    participant "DatabaseHandler (DBH)" as DBH
+    participant Achievement as Ach
+
+    User -> UI : click "View Achievements"
+    UI -> MS : userManagementSystem.getUserById(userId)
+    MS -> UMS : getUserById(userId)
+    UMS -> DBH : sendQuery("SELECT id\n FROM Achievements\n WHERE userId = ?")
+
+    alt [DB query succeeds]
+        DBH --> UMS : QueryReturn(idRows)
+
+        alt [rows not empty]
+            loop for each idRow in idRows
+                UMS -> Ach : getAchievementById(idRow.id)
+                Ach -> DBH : sendQuery("SELECT *\n FROM Achievements\n WHERE id = ?")
+                DBH --> Ach : QueryReturn(fullRow)
+                Ach -> Ach : set fields from fullRow
+                Ach --> UMS : Achievement instance
+            end
+            UMS --> MS : return User (with populated achievements)
+            MS --> UI : User
+            UI -> UI : render User.profile.achievements
+            UI --> User : display achievements page
+
+        else [no achievements]
+            UMS --> MS : return User (with empty achievements)
+            MS --> UI : User
+            UI -> UI : render "No achievements yet"
+            UI --> User : display empty state
+        end
+
+    else [DB error]
+        DBH --> UMS : error (e.g. SQL exception)
+        UMS --> MS : propagate error
+        MS --> UI : 500 Internal Server Error
+        UI --> User : show error message
+    end
+@enduml
+```
 - `Open discussion section`
+![image](https://github.com/user-attachments/assets/195aa2f5-01cd-4560-8ef5-d73d42027a05)
+
+```plantuml
+@startuml
+title Open discussion section
+
+actor User
+participant "DiscussionPage (UI)" as UI
+participant "ManagementSystem (MS)" as MS
+participant "PostManagementSystem (PMS)" as PMS
+participant "DatabaseHandler (DBH)" as DBH
+database "Post DB" as DB
+participant Post
+participant Comment
+
+User -> UI : click "Open Discussion"
+UI -> MS : postManagementSystem.loadPosts()
+MS -> PMS : loadPosts()
+
+PMS -> DBH : getPosts()
+DBH -> DB : executeQuery("SELECT *\nFROM Posts")
+DB --> DBH : resultSet(postRows)
+
+alt [posts loaded]
+    DBH --> PMS : List<Post>(postRows)
+    loop for each postRow in postRows
+        PMS -> Post : new Post(postRow)
+        PMS -> DBH : getCommentsByPostId(postRow.id)
+        DBH -> DB : executeQuery("SELECT *\nFROM Comments\nWHERE postId = ?")
+        DB --> DBH : resultSet(commentRows)
+        DBH --> PMS : List<Comment>(commentRows)
+        loop for each commentRow in commentRows
+            PMS -> Comment : new Comment(commentRow)
+            PMS -> Post : addComment(Comment)
+        end
+    end
+    PMS --> MS : return List<Post>
+    MS --> UI : posts
+    UI -> UI : render posts with nested comments
+    UI --> User : display discussion section
+
+else [no posts]
+    DBH --> PMS : List<Post>(empty)
+    PMS --> MS : return empty List<Post>
+    MS --> UI : posts (empty)
+    UI -> UI : render "No posts yet"
+    UI --> User : display empty state
+
+else [DB error]
+    DB -> DBH : error (e.g. SQL exception)
+    DBH --> PMS : propagate error
+    PMS --> MS : propagate error
+    MS --> UI : 500 Internal Server Error
+    UI --> User : show error message
+end
+@enduml
+
+```
 - `Create summary reports`
+
+![image](https://github.com/user-attachments/assets/f14dfb8f-87ae-40e0-a450-092a5d545fab)
+
+```plantuml
+@startuml
+title Create Summary Report
+
+actor User
+participant "App UI" as UI
+participant "ManagementSystem (MS)" as MS
+participant "PostManagementSystem (PMS)" as PMS
+participant "DatabaseHandler (DBH)" as DBH
+database "Post DB" as DB
+
+User -> UI : click "Generate Summary"\n(interval: startDate, endDate)
+UI -> MS : postManagementSystem.loadPosts()
+MS -> PMS : loadPosts()
+PMS -> DBH : sendQuery("SELECT *\n" + "FROM Posts\n" + "WHERE date >= ? AND date <= ?")
+DBH -> DB : executeQuery(query)
+DB --> DBH : resultSet(postRows)
+
+alt [query succeeds]
+  DBH --> PMS : QueryReturn(postRows)
+  PMS -> PMS : instantiate Post objects
+  PMS --> MS : true
+  MS --> UI : 200 OK
+
+  UI -> PMS : listAllPosts()
+  PMS --> UI : List<Post>
+
+  alt [posts in interval]
+    UI -> UI : filter posts by date interval
+    UI -> UI : compute summary metrics\n(total posts, comments, likes, ...)
+    UI --> User : display summary report
+  else [no posts]
+    UI --> User : display "No posts in interval"
+  end
+
+else [DB error]
+  DB --> DBH : error
+  DBH --> PMS : propagate error
+  PMS --> MS : false / error
+  MS --> UI : 500 Internal Server Error
+  UI --> User : show error message
+end
+@enduml
+
+```
 
 ### 🗓️ Challenge System
 - `Evaluate Progress`
@@ -67,7 +222,7 @@ This page collects all the **sequence diagrams** for the core functionalities of
 - `Log waste entry`
 
 ---
-## User Use Cases
+## Post Use Cases
 
 ### Post Operations (e.g save,like,comment)
 
