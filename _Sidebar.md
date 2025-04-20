@@ -29,6 +29,7 @@
 - [Mustafa Ocak](https://github.com/bounswe/bounswe2025group10/wiki/Mustafa-Ocak)
 
 ## 📆  Meeting Reports
+### General Meetings
 - [Meeting Agenda](https://github.com/bounswe/bounswe2025group10/wiki/Meeting-Agenda)
 - [Meeting 1](https://github.com/bounswe/bounswe2025group10/wiki/Meeting-1-Notes)
 - [Meeting 2](https://github.com/bounswe/bounswe2025group10/wiki/Meeting-2-Notes)
@@ -41,6 +42,8 @@
 - [Meeting 8](https://github.com/bounswe/bounswe2025group10/wiki/Meeting-8-Notes)
 - [Meeting 8.5: Requirements Clarification](https://github.com/bounswe/bounswe2025group10/wiki/Requirements-Page-Review-Meeting)
 - [Meeting 9](https://github.com/bounswe/bounswe2025group10/wiki/Meeting-9-Notes)
+### Backend Meetings
+- [Backend Meeting 1](https://github.com/bounswe/bounswe2025group10/wiki/Backend-Meeting-1)
 
 ## Contribution Guide
 - [Guide](https://github.com/bounswe/bounswe2025group10/wiki#contribution-guide)
