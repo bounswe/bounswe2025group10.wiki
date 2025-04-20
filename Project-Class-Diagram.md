@@ -6,8 +6,6 @@ And the code for the diagram:
 
 ```
 @startuml
-@startuml
-@startuml
 top to bottom direction
 
 
