@@ -229,8 +229,8 @@ end
 #### User saves Post
 ![userSavePost2](https://github.com/user-attachments/assets/3b4ac329-836a-4f44-b61d-a2ffdfb4fea1)
 
-
- @startuml User_Save_Post
+```plantuml
+ @startuml
       title User saves a post 
       actor User
       participant "User Class" as userClass
@@ -247,10 +247,12 @@ end
           userClass-->User:"Post saved"
       end
       @enduml
+```
 
 #### User likes a post
 ![user_like](https://github.com/user-attachments/assets/9d80ff7a-2a22-4858-846b-bcf16d3d32f9)
 
+```plantuml
  @startuml User_Likes_Post
       title User likes a post 
       actor User
@@ -268,10 +270,11 @@ end
           post-->User:"Like saved"
       end
       @enduml
-
+```
 #### User comments on a post
 ![comment](https://github.com/user-attachments/assets/a310933c-4582-4c0b-93cc-951bc19ffec7)
 
+```plantuml
  @startuml User_Comment_Post
       title User comments a post 
       actor User
@@ -289,15 +292,14 @@ end
           post-->User:"Comment saved"
       end
       @enduml
-
+```
 
 ## 🛠️ Admin Use Cases
 
 ### Authorization
 #### `Admin Login`
 ![admin_login_sequence](https://github.com/user-attachments/assets/4d8ad7be-2963-4947-8b40-949302ed25b3)
-```
-
+```plantuml
 @startuml Admin_Login
 title Admin logs in through shared Auth service
 actor Admin
@@ -324,7 +326,7 @@ end
 
 #### `Change user role`
 ![admin_change_user_role_sequence](https://github.com/user-attachments/assets/9796f2ea-5615-46e6-bead-1768b14cc00c)
-```
+```plantuml
 
       @startuml Admin_Change_User_Role
       title Admin changes a user's role (e.g., promote to moderator)
@@ -353,7 +355,7 @@ end
 ```
 #### `Delete post`:
 ![admin_post_delete_sequence](https://github.com/user-attachments/assets/8af1f3fb-6abd-4344-adde-7fe8b277c83d)
-```
+```plantuml
       @startuml Admin_Delete_Post
       title Admin deletes a post (hard delete, notify author, pin strike)
       actor Admin
@@ -391,7 +393,7 @@ end
 ```
 #### `Delete comment`
 ![admin_comment_delete_sequence](https://github.com/user-attachments/assets/447561b2-944c-4a92-a091-5da8caa49368)
-```
+```plantuml
 
       @startuml Admin_Delete_Comment
       title Admin deletes a comment (hard delete, notify author, pin strike)
@@ -430,7 +432,7 @@ end
 ```
 #### `Delete post` and `Delete comment`:
 ![image](https://github.com/user-attachments/assets/e7ac7b9f-f0c1-496e-95d3-cbfe239d5f11)
-```
+```plantuml
 @startuml
 title System Administrator Moderates Posts (with Success & Error Handling)
 
@@ -485,7 +487,7 @@ end
 
 #### `Change challenge reward`
 ![admin_change_challenge_reward](https://github.com/user-attachments/assets/e33a5ee2-24fa-41f3-abb8-dfa82baae88d)
-```
+```plantuml
       @startuml Admin_Change_Challenge_Reward
       title Admin changes the reward of a challenge
       actor Admin
@@ -514,7 +516,7 @@ end
 
 #### `Delete challenge`
 ![admin_challenge_delete_sequence](https://github.com/user-attachments/assets/667312c8-3172-4a48-b91f-75e8ae6b777d)
-```
+```plantuml
       @startuml Admin_Delete_Challenge
       title Admin deletes a sustainability challenge (cascade → progress, notify users)
       actor Admin
