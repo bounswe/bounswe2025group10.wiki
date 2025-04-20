@@ -1,4 +1,4 @@
-# Requirements
+# Software Requirements Specification
 
 ## Table of Contents
 - [Revision History](#revision-history)
@@ -20,8 +20,6 @@
 ---
 
 ## Introduction
-
-### Software Requirements Specification
 
 #### Summary
 The Zero Waste Challenge is a gamified platform designed to help individuals and communities track and reduce waste through goal-setting, friendly competition, and shared sustainability efforts.
