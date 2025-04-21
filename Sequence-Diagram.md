@@ -106,6 +106,83 @@ deactivate UI
 
 - `Upload new profile picture`
 
+![upload_new_profile_picture](https://github.com/user-attachments/assets/4d855d1a-5041-4989-9029-96f518f39148)
+```plantuml
+@startuml
+title Upload New Profile Picture
+
+actor User
+participant "Web UI" as UI
+participant UserManagementSystem as UMS
+participant Profile
+participant StorageService as SS
+participant DatabaseHandler as DB
+
+User -> UI : Click "Change Profile Picture"
+activate UI
+
+UI -> UMS : uploadNewProfilePicture(newFile)
+activate UMS
+
+alt valid file
+    UMS -> Profile : getProfileImage()
+    activate Profile
+    Profile --> UMS : oldImageURL
+    deactivate Profile
+
+    UMS -> Profile : removeOldImage(oldImageURL)
+    activate Profile
+    Profile -> SS : deleteImage(oldImageURL)
+    activate SS
+
+    alt deletion succeeds
+        SS --> Profile : deletionSuccess
+        deactivate SS
+        Profile --> UMS : deletionSuccess
+        deactivate Profile
+    else deletion fails
+        SS --> Profile : deletionError
+        deactivate SS
+        Profile --> UMS : deletionError("Could not remove old image")
+        deactivate Profile
+        UMS --> UI : showWarning("Old image not found or already deleted")
+    end
+
+    UMS -> Profile : setProfileImage(newFile)
+    activate Profile
+
+    Profile -> SS : storeImage(newFile)
+    activate SS
+    SS --> Profile : newImageURL
+    deactivate SS
+
+    Profile -> DB : sendQuery("UPDATE Profile\nSET profileImage = newImageURL\nWHERE id = …")
+    activate DB
+
+    alt update succeeds
+        DB --> Profile : success
+        deactivate DB
+        Profile --> UMS : updateSuccess
+        deactivate Profile
+        UMS --> UI : showSuccess("Profile picture updated")
+    else update fails
+        DB --> Profile : error
+        deactivate DB
+        Profile --> UMS : updateError("DB error")
+        deactivate Profile
+        UMS --> UI : showError("Could not update profile picture")
+    end
+
+else invalid file
+    UMS --> UI : showError("Invalid file format or size")
+end
+
+deactivate UMS
+UI --> User : Display result
+deactivate UI
+@enduml
+```
+
 ### 🧠 Tips System
 - `Enter into tips section`
 - `Submit a tip`
