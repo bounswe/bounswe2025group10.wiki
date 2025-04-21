@@ -9,9 +9,9 @@ This page collects all the **sequence diagrams** for the core functionalities of
 - [Profile Management](#-profile-management)
 - [Tips System](#-tips-system)
 - [Achievements & Reports](#-achievements--reports)
-- [Challenge System](#-challenge-system)
+- [Challenge System](#%EF%B8%8F-challenge-system)
 - [Waste Tracking](#-waste-tracking)
-- [Admin Moderation](#-admin-use-cases)
+- [Admin Moderation](#%EF%B8%8F-admin-use-cases)
 - [Admin Challenge Management](#%EF%B8%8F-admin-challenge-management)
 - [User Challenge Management](#-user-challenge-management)
 
@@ -560,16 +560,17 @@ end
 ### 📘 User Challenge Management
 
 #### `Create a Challenge`
-(![create_challenge_seq](https://github.com/user-attachments/assets/e8230e77-5dd3-405b-9230-6d41c50375a1))
+![create_challenge_seq](https://github.com/user-attachments/assets/3e3bd8a9-a195-43ad-983a-74482a665925)
+
 ```plantuml
-     @startuml Create_Challenge_User
+ @startuml Create_Challenge_User
      title User Creates a Challenge
 
      actor User as user
      participant "Challenge" as challenge
      participant "ChallengeManagementSystem" as challengeMgr
      participant "Profile" as profile
-     database "DatabaseHandler" as db
+     database "Challenge DB" as db
 
      user -> challenge : new Challenge(title, targetAmount, ...)
 
