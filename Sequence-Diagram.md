@@ -12,8 +12,8 @@ This page collects all the **sequence diagrams** for the core functionalities of
 - [Challenge System](#-challenge-system)
 - [Waste Tracking](#-waste-tracking)
 - [Admin Moderation](#-admin-use-cases)
-- [Admin Challenge Management](#admin-challenge-management)
-- [User Challenge Management](#user-challenge-management)
+- [Admin Challenge Management](#%EF%B8%8F-admin-challenge-management)
+- [User Challenge Management](#-user-challenge-management)
 
 ---
 
@@ -557,7 +557,7 @@ end
       @enduml
 ```
 
-### ⚙️ User Challenge Management
+### 📘 User Challenge Management
 
 #### `Create a Challenge`
 (![create_challenge_seq](https://github.com/user-attachments/assets/e8230e77-5dd3-405b-9230-6d41c50375a1))
