@@ -43,6 +43,67 @@ This page collects all the **sequence diagrams** for the core functionalities of
 
 ### 📄 Profile Management
 - `Upload profile picture`
+
+![update_profile_picture](https://github.com/user-attachments/assets/06de233a-3389-4f4f-af58-87c8fe97f5b1)
+```plantuml
+@startuml
+title Upload Profile Picture
+
+actor User
+participant "Web UI" as UI
+participant UserManagementSystem as UMS
+participant Profile
+participant StorageService as SS
+participant DatabaseHandler as DB
+
+User -> UI : Click "Upload Profile Picture"
+activate UI
+
+UI -> UMS : uploadProfilePicture(file)
+activate UMS
+
+alt valid file
+    UMS -> Profile : setProfileImage(file)
+    activate Profile
+
+    Profile -> SS : storeImage(file)
+    activate SS
+    SS --> Profile : imageURL
+    deactivate SS
+
+    Profile -> DB : sendQuery("UPDATE Profile\nSET profileImage = imageURL\nWHERE id = …")
+    activate DB
+
+    alt update succeeds
+        DB --> Profile : success
+        deactivate DB
+
+        Profile --> UMS : updateSuccess
+        deactivate Profile
+
+        UMS --> UI : showSuccess("Profile picture uploaded")
+    else update fails
+        DB --> Profile : error
+        deactivate DB
+
+        Profile --> UMS : updateError("DB error")
+        deactivate Profile
+
+        UMS --> UI : showError("Could not save profile picture")
+    end
+
+else invalid file
+    UMS --> UI : showError("Invalid file format or size")
+end
+
+deactivate UMS
+UI --> User : Display result
+deactivate UI
+
+@enduml
+
+```
+
 - `Upload new profile picture`
 
 ### 🧠 Tips System
