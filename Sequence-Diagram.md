@@ -12,8 +12,8 @@ This page collects all the **sequence diagrams** for the core functionalities of
 - [Challenge System](#-challenge-system)
 - [Waste Tracking](#-waste-tracking)
 - [Admin Moderation](#-admin-use-cases)
-- [Admin Challenge Management](#-challenge-management-admin)
-- [User Challenge Management](#-challenge-management-user)
+- [Admin Challenge Management](#admin-challenge-management)
+- [User Challenge Management](#user-challenge-management)
 
 ---
 
