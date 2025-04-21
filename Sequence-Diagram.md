@@ -12,7 +12,8 @@ This page collects all the **sequence diagrams** for the core functionalities of
 - [Challenge System](#-challenge-system)
 - [Waste Tracking](#-waste-tracking)
 - [Admin Moderation](#-admin-use-cases)
-- [Challenge Management](#-admin-use-cases)
+- [Admin Challenge Management](#-challenge-management-admin)
+- [User Challenge Management](#-challenge-management-user)
 
 ---
 
@@ -483,7 +484,7 @@ end
 
 @enduml
 ```
-### ⚙️ Challenge Management
+### ⚙️ Admin Challenge Management
 
 #### `Change challenge reward`
 ![admin_change_challenge_reward](https://github.com/user-attachments/assets/e33a5ee2-24fa-41f3-abb8-dfa82baae88d)
@@ -554,6 +555,102 @@ end
           end
       end
       @enduml
+```
+
+### ⚙️ User Challenge Management
+
+#### `Create a Challenge`
+(![create_challenge_seq](https://github.com/user-attachments/assets/e8230e77-5dd3-405b-9230-6d41c50375a1))
+```plantuml
+     @startuml Create_Challenge_User
+     title User Creates a Challenge
+
+     actor User as user
+     participant "Challenge" as challenge
+     participant "ChallengeManagementSystem" as challengeMgr
+     participant "Profile" as profile
+     database "DatabaseHandler" as db
+
+     user -> challenge : new Challenge(title, targetAmount, ...)
+
+     challenge -> challengeMgr : createChallenge(challenge)
+
+     challengeMgr -> db : insertChallenge(challenge)
+
+     alt DB error
+         db --> challengeMgr : SQLException
+         challengeMgr --> user : "Challenge creation failed"
+     else Success
+         db --> challengeMgr : 204 No Content
+         challengeMgr --> user : "Challenge successfully created"
+
+         ' update progress in user's profile
+         user -> profile : updateProgress(challenge)
+
+         alt progress update fails
+             profile --> user : error
+             note right of user
+                  Challenge created, but progress not initialized.
+                  Consider retrying or logging the issue.
+             end note
+        else progress updated
+             profile --> user : OK
+             note right of user : Challenge and progress successfully created
+        end
+     end
+
+@enduml
+
+```
+
+#### `Delete challenge`
+![delete_challenge_seq](https://github.com/user-attachments/assets/92a958fc-d25c-4097-84a9-59228996dfa2)
+
+```plantuml
+@startuml User_Delete_Challenge
+title User deletes a challenge (cascade → progress, update profile)
+
+actor User
+participant "Challenge Service" as Challenge
+participant "Progress Service" as Progress
+participant "Profile Service" as Profile
+database "Challenge DB" as CDB
+database "Progress DB" as PDB
+
+User -> Challenge : getChallenge(id)
+Challenge -> CDB : deleteChallenge(id)
+
+alt DB error
+    CDB --> Challenge : SQLException
+    Challenge --> User : "Challenge deletion failed"
+else Challenge deleted
+    CDB --> Challenge : 204 No Content
+    Challenge --> User : "Challenge deleted"
+
+    Challenge -> Progress : deleteProgress(challengeId)
+    Progress -> PDB : deleteAllRows(challengeId)
+
+    alt Progress deletion error
+        PDB --> Progress : error
+        Progress --> Challenge : error
+        Challenge --> User : "Progress cleanup failed"
+    else Progress deleted
+        PDB --> Progress : 204 No Content
+        Progress --> Challenge : OK
+
+        Challenge -> Profile : removeChallenge(challengeId)
+        alt Profile update error
+            Profile --> Challenge : error
+            Challenge --> User : "Challenge and progress deleted, but profile update failed"
+        else Profile updated
+            Profile --> Challenge : OK
+            Challenge --> User : "Challenge, progress, and profile successfully deleted"
+        end
+    end
+end
+
+@enduml
+
 ```
 ---
 
