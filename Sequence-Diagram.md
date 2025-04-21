@@ -185,6 +185,49 @@ deactivate UI
 
 ### 🧠 Tips System
 - `Enter into tips section`
+
+![enter_into_tips_section](https://github.com/user-attachments/assets/fe7b049a-f90f-4282-9fcd-32f88e27d00e)
+```plantuml
+@startuml
+title Enter Into Tips Section
+
+actor User
+participant "Web UI" as UI
+participant Tips
+participant DatabaseHandler as DB
+
+User -> UI : Click "Tips" menu
+activate UI
+
+UI -> Tips : listTips()
+activate Tips
+
+Tips -> DB : sendQuery("SELECT * FROM Tips")
+activate DB
+
+alt query succeeds
+    DB --> Tips : tipsList
+    deactivate DB
+
+    Tips --> UI : tipsList
+    deactivate Tips
+
+    UI --> User : Render tips list
+else query fails
+    DB --> Tips : error
+    deactivate DB
+
+    Tips --> UI : showError("Could not load tips")
+    deactivate Tips
+
+    UI --> User : Display error message
+end
+
+deactivate UI
+@enduml
+
+```
+
 - `Submit a tip`
 - `Comment on a tip`
 - `Like a tip`
