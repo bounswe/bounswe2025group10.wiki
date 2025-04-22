@@ -113,97 +113,97 @@ A specific token that users acquired through leaderboard rewards that allows use
 ## 1 Functional Requirements
 
 ### 1.1 Registration and Login System
-**1.1.1** 
+**1.1.1**
 Users shall be able to register to the platform via selecting an email, username and a password.
 
 **1.1.2**
 Users shall be able to login to the platform with either his/her email or username and his/her password.
 
-**1.1.3**  
+**1.1.3**
 The authentication system shall support **role-based access**, including regular user and administrators.
 
 ---
 ### 1.2 Personal Dashboard
 
-**1.2.1**  
+**1.2.1**
 Users shall be able to log their waste entries with waste types and appropriate quantities through the dashboard.
 
-**1.2.2**  
+**1.2.2**
 The platform shall provide **automated progress visualizations** in the form of **charts** to compare their progress in points for different time periods.
 
-**1.2.3**  
+**1.2.3**
 Users shall be able to **customize their visualizations** by selecting specific time ranges and waste types.
 
-**1.2.4**  
+**1.2.4**
 The system shall generate **weekly and monthly summary reports on waste entries.**
 
-**1.2.5**  
+**1.2.5**
 The platform shall **send these reports via e-mail notifications.**
 
-**1.2.6**  
+**1.2.6**
 Users shall be able to **set personal waste reduction challenges** for waste types and goal quantities, then track their progress in the dashboard.
 
-**1.2.7**  
+**1.2.7**
 Personal challenges shall include **deadlines, rewards, and reminders through app notifications.**
 
-**1.2.8**  
+**1.2.8**
 The dashboard shall feature an **achievement panel** to encourage user engagement.
 
 ---
 
 ## 1.3 Community Engagement
 
-**1.3.1**  
+**1.3.1**
 The platform shall support **mass sustainability challenges** created by administrators that all users can contribute to.
 
-**1.3.2**  
+**1.3.2**
 The platform shall have a **leaderboard** that displays total points of users to rank them based on their contributions.
 
-**1.3.3**  
+**1.3.3**
 The leaderboard shall feature **badges and streak freeze reward** for contributors.
 
 ---
 
 ## 1.4 Social & Sharing
 
-**1.4.1**  
+**1.4.1**
 Users shall be able to **create and share posts** containing **text, images.**
 
-**1.4.2**  
+**1.4.2** 
 The platform shall support **hashtags** in posts to improve content organization.
 
-**1.4.3**  
+**1.4.3**
 Users shall have **public profiles** displaying **bios and waste reduction statistics.**
 
-**1.4.4**  
+**1.4.4**
 Users shall be able to like, comment on, and save posts.
 
-**1.4.5**  
+**1.4.5**
 A discussion section shall be available for user interactions.
 
-**1.4.6**  
+**1.4.6**
 Users shall be able to follow each other.
 
-**1.4.7**  
+**1.4.7**
 Users shall be able to view other users’ profiles.
 
-**1.4.8**  
+**1.4.8**
 Following functionality shall be used for user recommendations.
 
 ---
 
 ## 1.5 Challenge Creation & Moderation
 
-**1.5.1**  
+**1.5.1**
 Users shall be able to create custom challenges with a title and a description.
 
-**1.5.2**  
+**1.5.2**
 No prior approval shall be required from administrators; challenges shall be automatically published.
 
-**1.5.3**  
+**1.5.3**
 A reporting system with a description shall be in place for inappropriate challenges.
 
-**1.5.4**  
+**1.5.4**
 Platform shall recommend challenges for the users based on their streak and badge count.
 
 **1.5.5**
@@ -213,20 +213,20 @@ Administrators shall be able to **create and manage mass sustainability challeng
 
 ## 1.6 Notifications and Engagement
 
-**1.6.1**  
+**1.6.1**
 Users shall have the option to receive email or in-app notifications.
 
-**1.6.2**  
+**1.6.2**
 The system shall trigger emails or notifications after a user becomes inactive for a long time(a week, a month), encouraging inactive users to return and contribute.
 
 ---
 
 ## 1.7 User Profile Picture and Title
 
-**1.7.1**  
+**1.7.1**
 Users shall be able to upload profile pictures, but avatars shall not be required.
 
-**1.7.2**  
+**1.7.2**
 Users shall be able to earn badges that are displayed in their user profiles.
 
 ---
@@ -234,23 +234,23 @@ Users shall be able to earn badges that are displayed in their user profiles.
 
 ## 1.8 Sustainability Tips System
 
-**1.8.1**  
+**1.8.1**
 The platform shall maintain a **database of eco-friendly habits** to give as tips.
 
 **1.8.2**
 Tips shall have a **title and a description text**.
 
-**1.8.3**  
+**1.8.3**
 Users shall be able to **submit tips, like and comment on sustainability tips.**
 
 ---
 
 ## 1.9 Moderation System
 
-**1.9.1**  
+**1.9.1**
 The system shall provide a post moderation feature that enables system administrators to moderate posts, including the ability to delete comments and delete posts.
 
-**1.9.2**  
+**1.9.2**
 The content moderation system shall include one or more of the following mechanisms: **manual review, automated flagging, and a reporting system.**
 
 ---
