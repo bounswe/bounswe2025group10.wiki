@@ -13,6 +13,7 @@
 - [Software Requirement Specification](https://github.com/bounswe/bounswe2025group10/wiki/Project-%235-:-ZERO-WASTE-CHALLENGE#software-requirements-specification)
 - [Elicitation Questions](https://github.com/bounswe/bounswe2025group10/wiki/Project-%235-:-ZERO-WASTE-CHALLENGE#elicitation-questions)
 - [Definitions of Users/Audience](https://github.com/bounswe/bounswe2025group10/wiki/Project-%235-:-ZERO-WASTE-CHALLENGE#definition-of-users--audience)
+- [ER Diagram for Database Design](https://github.com/bounswe/bounswe2025group10/wiki/ER-Diagram)
 
 ## 👥 Members & Teams
 - [TEAMS](https://github.com/bounswe/bounswe2025group10/wiki/teams)
