@@ -22,9 +22,6 @@
 
 ## Introduction
 
-### Software Requirements Specification
-
-#### Summary
 The Zero Waste Challenge is a gamified platform designed to help individuals and communities track and reduce waste through goal-setting, friendly competition, and shared sustainability efforts.
 
 ---
@@ -32,7 +29,7 @@ The Zero Waste Challenge is a gamified platform designed to help individuals and
 ## Overall Description
 
 
-### Definition of Users / Audience
+### Definition of Users
 The users of our platform are individuals who seek to track and reduce their waste. To design an application that effectively supports this audience, we must thoroughly understand their **motivations** and **pain points**. Gaining insight into what drives them and the challenges they face will allow us to shape a platform that aligns with their needs and encourages meaningful engagement.
 
 *(See the [Use Cases](#) document for detailed user profiles and scenarios.)*
