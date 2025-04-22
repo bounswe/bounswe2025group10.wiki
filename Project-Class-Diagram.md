@@ -1,6 +1,6 @@
 Here's the completed class diagram for our project, finalised in [Meeting 7](https://github.com/bounswe/bounswe2025group10/wiki/Meeting-7-Notes)
 
-![finalDiagram](https://github.com/user-attachments/assets/6d5c9752-6e56-4e86-9368-f844e3a24aa2) 
+![projectClassDiagram](https://github.com/user-attachments/assets/8d9a19a0-198e-4558-81da-61d8f48e18d1)
 
 And the code for the diagram:
 
@@ -123,21 +123,35 @@ class Challenge {
   reportChallenge(reportDescription: String): boolean
 }
 
-class Tips {
-  tips: List<Tip>
-  refreshTips(): boolean
-  listTips(): List<Tip>
-  addTip(title: String, description: String): boolean
-  removeTip(tip: Tip): boolean
+class TipService {
+  - tips: List<Tip>
+  --
+  + listTips(): List<Tip>
+  + addTip(title: String, description: String): Tip
+  + likeTip(tipId: int, userId: int): Tip
+  + dislikeTip(tipId: int, userId: int): Tip
+  + removeTip(tipId: int): boolean
+  + addTipComment(tipId: int, content: String, userId: int): TipComment
+  + refresh(): void
 }
 
 class Tip {
-  title: String
-  description: String
-  likeCount: int
-  dislikeCount: int
+  - id: int
+  - title: String
+  - description: String
+  - comments: List<TipComment>
+  - likeCount: int
+  - dislikeCount: int
 }
 
+class TipComment {
+  - id: int
+  - content: String
+  - userId: int
+  - createdAt: LocalDateTime
+  --
+  + edit(newContent: String, userId: int): void
+}
 
 ManagementSystem "1" --> "1" UserManagementSystem : has a
 ManagementSystem "1" --> "1" PostManagementSystem : has a
@@ -149,8 +163,6 @@ User "1" --> "1" Profile : has >
 Profile "1" --> "0..*" Achievement : contains >
 
 Post "1" --> "0..*" Comment : contains >
-
-Tips "1" --> "0..*" Tip : contains >
 
 UserManagementSystem "1" --> "0..*" User : controls
 
@@ -164,6 +176,9 @@ Challenge "0..*" --> "1" ChallengeManagementSystem : requests processing
 Challenge "1" --> "0..*" Waste : evaluates
 Profile "1" --> "0..*" Waste : logs
 Profile "1" --> "0..*" Challenge : updates progress
+
+TipService "1" *-- "1..*" Tip
+Tip        "1" *-- "0..*" TipComment
 @enduml
 ```
 
