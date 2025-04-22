@@ -10,10 +10,10 @@
 - [Project Class Diagram](https://github.com/bounswe/bounswe2025group10/wiki/Project-Class-Diagram)
 - [Project Use Case Diagram](https://github.com/bounswe/bounswe2025group10/wiki/Use-Case-Diagram)
 - [Project Sequence Diagram](https://github.com/bounswe/bounswe2025group10/wiki/Sequence-Diagram)
+- [ER Diagram for Database Design](https://github.com/bounswe/bounswe2025group10/wiki/ER-Diagram)
 - [Software Requirement Specification](https://github.com/bounswe/bounswe2025group10/wiki/Project-%235-:-ZERO-WASTE-CHALLENGE#software-requirements-specification)
 - [Elicitation Questions](https://github.com/bounswe/bounswe2025group10/wiki/Project-%235-:-ZERO-WASTE-CHALLENGE#elicitation-questions)
 - [Definitions of Users/Audience](https://github.com/bounswe/bounswe2025group10/wiki/Project-%235-:-ZERO-WASTE-CHALLENGE#definition-of-users--audience)
-- [ER Diagram for Database Design](https://github.com/bounswe/bounswe2025group10/wiki/ER-Diagram)
 
 ## 👥 Members & Teams
 - [TEAMS](https://github.com/bounswe/bounswe2025group10/wiki/teams)
