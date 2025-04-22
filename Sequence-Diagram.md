@@ -229,8 +229,113 @@ deactivate UI
 ```
 
 - `Submit a tip`
+
+![submitTipSeqDiagram1](https://github.com/user-attachments/assets/848fae7c-108c-41b5-97e5-6034ff966bd2)
+```plantuml
+@startuml
+actor User
+boundary "Tip Submit View" as View
+entity   "TipService"       as TipService
+entity   "Tip"              as Tip
+database "TipsTable"        as DB
+
+User        -> View        : enter title & description\nclick "Submit"
+View        -> TipService  : addTip(title, description)
+TipService  -> Tip         : new(title, description)
+Tip         --> TipService
+TipService  -> DB          : INSERT Tip
+
+alt insert succeeded
+    DB          --> TipService : OK
+    TipService  --> View       : success
+    View        --> User       : "Tip added successfully"
+else insert failed
+    DB          --> TipService : error
+    TipService  --> View       : failure
+    View        --> User       : "Failed to add tip"
+end
+@enduml
+```
 - `Comment on a tip`
+
+![commentOnATipSeqDiagram1](https://github.com/user-attachments/assets/dcb4708c-252e-44c0-94a4-7d3b73d30a6e)
+```plantuml
+@startuml
+actor User
+boundary "Tip Detail View" as View
+entity   "TipService"       as TipService
+entity   "TipComment"       as TipComment
+database "TipsTable"        as DB
+
+User       -> View        : enter comment text\nclick "Comment"
+View       -> TipService  : addTipComment(tipId, content, userId)
+TipService -> TipComment  : new(content, userId)
+TipComment --> TipService
+TipService -> DB          : INSERT TipComment
+
+alt insert succeeded
+    DB          --> TipService : OK
+    TipService  --> View       : success
+    View        --> User       : "Comment added successfully"
+else insert failed
+    DB          --> TipService : error
+    TipService  --> View       : failure
+    View        --> User       : "Failed to add comment"
+end
+@enduml
+```
+
 - `Like a tip`
+
+![likeATipSeqDiagram1](https://github.com/user-attachments/assets/161b9666-725b-4170-abb7-f6a51632edc3)
+```plantuml
+@startuml
+actor User
+boundary "Tip List View" as View
+entity   "TipService"    as TipService
+database "TipsTable"     as DB
+
+User       -> View        : click "Like"
+View       -> TipService  : likeTip(tipId, userId)
+TipService -> DB          : UPDATE Tip SET likeCount = likeCount + 1\nWHERE id = tipId
+
+alt update succeeded
+    DB          --> TipService : OK
+    TipService  --> View       : success
+    View        --> User       : "Like registered"
+else update failed
+    DB          --> TipService : error
+    TipService  --> View       : failure
+    View        --> User       : "Failed to like tip"
+end
+@enduml
+```
+
+- `Dislike a tip`
+
+![dislikeATipSeqDiagram1](https://github.com/user-attachments/assets/fdbac928-518f-47fa-a803-7275df0dd221)
+```plantuml
+@startuml
+actor User
+boundary "Tip List View" as View
+entity   "TipService"    as TipService
+database "TipsTable"     as DB
+
+User       -> View        : click "Dislike"
+View       -> TipService  : dislikeTip(tipId, userId)
+TipService -> DB          : UPDATE Tip SET dislikeCount = dislikeCount + 1\nWHERE id = tipId
+
+alt update succeeded
+    DB          --> TipService : OK
+    TipService  --> View       : success
+    View        --> User       : "Dislike registered"
+else update failed
+    DB          --> TipService : error
+    TipService  --> View       : failure
+    View        --> User       : "Failed to dislike tip"
+end
+@enduml
+```
 
 ### 🏆 Achievements & Reports
 - `Enter into the achievement page`
