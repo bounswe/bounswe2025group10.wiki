@@ -257,13 +257,59 @@ The content moderation system shall include one or more of the following mechani
 
 # 2 Nonfunctional Requirements
 
-## 2.1  Performance
+## 2 Nonfunctional Requirements
 
+### 2.1 Performance
 
-## 2.2 Security-Privacy
+- **2.1.1**  
+  The system shall support at least **10,000 concurrent users** without significant performance degradation.
 
+- **2.1.2**  
+  The **response time** for 95% of requests (e.g., logging waste, viewing dashboard) shall not exceed **2 seconds** under normal load conditions.
 
-## 2.3 Quality
+- **2.1.3**  
+  The platform shall generate and deliver **weekly/monthly reports** to users' emails within **30 seconds** of the scheduled time.
+
+- **2.1.4**  
+  Mobile and web applications shall load the **dashboard view** in less than **3 seconds** on a standard internet connection (5 Mbps or higher).
+
+---
+
+### 2.2 Security-Privacy
+
+- **2.2.1**  
+  All user authentication and data transmissions shall be secured using **HTTPS and TLS 1.2+** encryption protocols.
+
+- **2.2.2**  
+  Passwords shall be stored using a **secure hashing algorithm** (e.g., bcrypt or Argon2) with appropriate salting.
+
+- **2.2.3**  
+  User data (e.g., waste entries, email addresses) shall not be shared with third parties without explicit user consent.
+
+- **2.2.4**  
+  The system shall support **role-based access control**, ensuring that administrative functions are restricted to authorized users only.
+
+- **2.2.5**  
+  The platform shall comply with **data protection regulations** such as **GDPR**, including providing users the ability to **delete their account and data** upon request.
+
+---
+
+### 2.3 Quality
+
+- **2.3.1**  
+  The system shall maintain **99.5% uptime**, excluding scheduled maintenance windows.
+
+- **2.3.2**  
+  New features and updates shall undergo **unit testing (90% coverage)** and **integration testing** before deployment.
+
+- **2.3.3**  
+  The mobile and web applications shall maintain **functional consistency** across platforms, with responsive design principles applied.
+
+- **2.3.4**  
+  User feedback on bugs or UI issues shall be addressed within **7 business days** after verification.
+
+- **2.3.5**  
+  The system shall provide **multilingual support** (starting with English and Turkish), with all user-facing content easily translatable.
 
 ---
 
