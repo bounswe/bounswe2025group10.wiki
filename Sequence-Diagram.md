@@ -340,27 +340,28 @@ end
 ### 🏆 Achievements & Reports
 - `Enter into the achievement page`
 
-![achievement page](https://github.com/user-attachments/assets/51429096-71ed-4ad6-ab88-9d4ad0bea00e)
-```plantuml
+![swe_13131](https://github.com/user-attachments/assets/5880a7d0-72a6-458e-89cb-45a98b79f5ce)
+
+```
 @startuml
-    title Enter into the achievement page (using getAchievementById)
+title Enter into the achievement page (using getAchievementById)
 
     actor User
     participant "AchievementPage (UI)" as UI
     participant "ManagementSystem (MS)" as MS
     participant "UserManagementSystem (UMS)" as UMS
     participant "DatabaseHandler (DBH)" as DBH
-    participant Achievement as Ach
+    participant AchievementClass as Ach
 
     User -> UI : click "View Achievements"
     UI -> MS : userManagementSystem.getUserById(userId)
     MS -> UMS : getUserById(userId)
-    UMS -> DBH : sendQuery("SELECT id\n FROM Achievements\n WHERE userId = ?")
+    UMS -> DBH : sendQuery("SELECT id\n FROM UserAchievements\n WHERE userId = ?")
 
-    alt [DB query succeeds]
+    alt [DB_query_succeeds]
         DBH --> UMS : QueryReturn(idRows)
 
-        alt [rows not empty]
+        alt [has_achievements]
             loop for each idRow in idRows
                 UMS -> Ach : getAchievementById(idRow.id)
                 Ach -> DBH : sendQuery("SELECT *\n FROM Achievements\n WHERE id = ?")
@@ -373,14 +374,14 @@ end
             UI -> UI : render User.profile.achievements
             UI --> User : display achievements page
 
-        else [no achievements]
+        else [no_achievements]
             UMS --> MS : return User (with empty achievements)
             MS --> UI : User
             UI -> UI : render "No achievements yet"
             UI --> User : display empty state
         end
 
-    else [DB error]
+    else [error]
         DBH --> UMS : error (e.g. SQL exception)
         UMS --> MS : propagate error
         MS --> UI : 500 Internal Server Error
@@ -389,11 +390,11 @@ end
 @enduml
 ```
 - `Open discussion section`
-![image](https://github.com/user-attachments/assets/195aa2f5-01cd-4560-8ef5-d73d42027a05)
+![swe123](https://github.com/user-attachments/assets/546b576c-0c62-4532-9ec3-6fe0166c9a62)
 
-```plantuml
+```
 @startuml
-title Open discussion section
+title Open discussion section with Pagination
 
 actor User
 participant "DiscussionPage (UI)" as UI
@@ -405,11 +406,11 @@ participant Post
 participant Comment
 
 User -> UI : click "Open Discussion"
-UI -> MS : postManagementSystem.loadPosts()
-MS -> PMS : loadPosts()
+UI -> MS : postManagementSystem.loadPosts(pageNumber, postPerPage)
+MS -> PMS : loadPosts(pageNumber, postPerPage)
 
-PMS -> DBH : getPosts()
-DBH -> DB : executeQuery("SELECT *\nFROM Posts")
+PMS -> DBH : getPosts(pageNumber, postPerPage)
+DBH -> DB : executeQuery("SELECT *\nFROM Posts\nLIMIT ? OFFSET ?")
 DB --> DBH : resultSet(postRows)
 
 alt [posts loaded]
@@ -445,7 +446,6 @@ else [DB error]
     UI --> User : show error message
 end
 @enduml
-
 ```
 - `Create summary reports`
 
