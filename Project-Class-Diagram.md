@@ -1,6 +1,6 @@
 Here's the completed class diagram for our project, finalised in [Meeting 7](https://github.com/bounswe/bounswe2025group10/wiki/Meeting-7-Notes)
 
-![diagram](https://github.com/user-attachments/assets/0842a4b4-f049-4b2c-8f65-13467debe121)
+![finalDiagram](https://github.com/user-attachments/assets/6d5c9752-6e56-4e86-9368-f844e3a24aa2) 
 
 And the code for the diagram:
 
@@ -127,12 +127,13 @@ class Tips {
   tips: List<Tip>
   refreshTips(): boolean
   listTips(): List<Tip>
-  addTip(tip: Tip): boolean
+  addTip(title: String, description: String): boolean
   removeTip(tip: Tip): boolean
 }
 
 class Tip {
-  textTip: String
+  title: String
+  description: String
   likeCount: int
   dislikeCount: int
 }
