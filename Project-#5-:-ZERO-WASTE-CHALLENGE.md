@@ -17,6 +17,7 @@
 |    1.0     |  16.04.2024         |       Created the first draft.                        | Samed, Berkay, Eren
 |    1.1     |  18.04.2024   |  Organised and reviewed some requirements. (Not finished yet)| Samed, Toprak, Umut
 |    1.2     |  22.04.2024    | Finalised reviewing Functional Requirements. Only Non-Functional Remains. | Samed, Umut
+|    1.3     |  22.04.2024    | Written the Non-functional requirements. | Toprak
 
 ---
 
