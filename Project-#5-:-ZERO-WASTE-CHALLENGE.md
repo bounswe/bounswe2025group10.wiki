@@ -12,14 +12,17 @@
 ---
 
 ## Revision History
-| Version | Date       | Description                   |
-|---------|-----------|-------------------------------|
-|    1.0     |  16.04.2024         |       Created the first draft.                        |
-|    1.1     |  18.04.2024   |  Organised and reviewed some requirements. (Not finished yet)
+| Version | Date       | Description                   | Author|
+|---------|-----------|-------------------------------|-------------------------|
+|    1.0     |  16.04.2024         |       Created the first draft.                        | Samed, Berkay, Eren
+|    1.1     |  18.04.2024   |  Organised and reviewed some requirements. (Not finished yet)| Samed, Toprak, Umut
+|    1.2     |  22.04.2024    | Finalised reviewing Functional Requirements. Only Non-Functional Remains. | Samed, Umut
 
 ---
 
 ## Introduction
+
+### Software Requirements Specification
 
 #### Summary
 The Zero Waste Challenge is a gamified platform designed to help individuals and communities track and reduce waste through goal-setting, friendly competition, and shared sustainability efforts.
@@ -38,7 +41,7 @@ The users of our platform are individuals who seek to track and reduce their was
 
 ## Glossary
 
-- **"waste"**  
+- **waste**  
   All recycleable materials or items that are no longer needed or wanted, such as plastic and glass bottles, paper trash etc.
 
 - **"role-based access"**  
@@ -52,6 +55,10 @@ The users of our platform are individuals who seek to track and reduce their was
 
 - **"charts and graphs."**  
   Visual elements (bar charts, line graphs, pie charts, etc.) used to illustrate data in a clear and easily interpretable manner.
+  
+- **"achievement"**
+
+
 
 - **"weekly and monthly summary reports on waste entries."**  
   Periodic recaps that detail a user's logged waste (e.g., amount and type) over a specified timeframe.
@@ -106,7 +113,7 @@ A specific token that users acquired through leaderboard rewards that allows use
 
 ---
 
-## 1. Functional Requirements
+## 1 Functional Requirements
 
 ### 1.1 Registration and Login System
 **1.1.1** 
@@ -188,93 +195,85 @@ Following functionality shall be used for user recommendations.
 
 ---
 
-## 3.4 Challenge Creation & Moderation
+## 1.5 Challenge Creation & Moderation
 
-**3.4.1**  
-Users shall be able to create custom challenges.
+**1.5.1**  
+Users shall be able to create custom challenges with a title and a description.
 
-**3.4.2**  
-No prior approval shall be required; challenges shall be automatically published.
+**1.5.2**  
+No prior approval shall be required from administrators; challenges shall be automatically published.
 
-**3.4.3**  
-A reporting system shall be in place for inappropriate challenges.
+**1.5.3**  
+A reporting system with a description shall be in place for inappropriate challenges.
 
-**3.4.4**  
+**1.5.4**  
 Platform shall recommend challenges for the users based on their streak and badge count.
 
----
-
-## 3.5 Notifications and Engagement
-
-**3.5.1**  
-Users shall have the option to receive email or in-app notifications.
-
-**3.5.2**  
-The system shall trigger emails or notifications encouraging inactive users to return and contribute.
-
----
-
-## 3.6 User Profile Picture and Title
-
-**3.6.1**  
-Users shall be able to upload profile pictures, but avatars shall not be required.
-
-**3.6.2**  
-Users shall be able to earn badges that are displayed in discussion forums.
-
----
-
-# 4. Additional Features & Functionalities
----
-
-## 4.2 Sustainability Tips System
-
-**4.2.1**  
-The platform shall maintain a **database of eco-friendly habits** to give as tips.
-
-**4.2.2**  
-Users shall be able to **submit, like and comment on sustainability tips.**
-
----
-
-## 4.3 Moderation System
-
-**4.3.1**  
-The system shall provide a post moderation feature that enables system administrators to moderate posts, including the ability to delete comments and delete posts.
-
-**4.3.2**  
-The content moderation system shall include one or more of the following mechanisms: **manual review, automated flagging, and a reporting system.**
-
-**4.3.3**  
+**1.5.5**
 Administrators shall be able to **create and manage mass sustainability challenges.**
 
-**4.3.4**  
-Administrators shall be able to **assign and manage user roles.**
+---
+
+## 1.6 Notifications and Engagement
+
+**1.6.1**  
+Users shall have the option to receive email or in-app notifications.
+
+**1.6.2**  
+The system shall trigger emails or notifications after a user becomes inactive for a long time(a week, a month), encouraging inactive users to return and contribute.
 
 ---
 
-# Nonfunctional Requirements
+## 1.7 User Profile Picture and Title
 
-## 4.4 Cross-Platform Compatibility
+**1.7.1**  
+Users shall be able to upload profile pictures, but avatars shall not be required.
 
-**4.4.1**
-The application shall be available on multiple platforms.
+**1.7.2**  
+Users shall be able to earn badges that are displayed in their user profiles.
 
 ---
 
-## 4.5 Accessibility
 
-**4.5.1**
-Accessibility features should be provided as an optional feature.
+## 1.8 Sustainability Tips System
+
+**1.8.1**  
+The platform shall maintain a **database of eco-friendly habits** to give as tips.
+
+**1.8.2**
+Tips shall have a **title and a description text**.
+
+**1.8.3**  
+Users shall be able to **submit tips, like and comment on sustainability tips.**
+
+---
+
+## 1.9 Moderation System
+
+**1.9.1**  
+The system shall provide a post moderation feature that enables system administrators to moderate posts, including the ability to delete comments and delete posts.
+
+**1.9.2**  
+The content moderation system shall include one or more of the following mechanisms: **manual review, automated flagging, and a reporting system.**
+
+---
+
+# 2 Nonfunctional Requirements
+
+## 2.1  Performance
+
+
+## 2.2 Security-Privacy
+
+
+## 2.3 Quality
 
 ---
 
 ## Technical Requirements
 
-*(Will be defined later.)*
-
 - **Frontend:** React  
-- **Backend:** Java Spring  
+- **Backend:** Django REST Framework  
 - **Database:** MySQL  
 - **Mobile:** React Native  
 
