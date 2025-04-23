@@ -49,6 +49,7 @@
 ## Contribution Guide
 - [Guide](https://github.com/bounswe/bounswe2025group10/wiki#contribution-guide)
 - [Issue Conventions](https://github.com/bounswe/bounswe2025group10/wiki/Issue-Conventions)
+- [End Points](https://github.com/bounswe/bounswe2025group10/wiki/End-Points)
 
 
 
