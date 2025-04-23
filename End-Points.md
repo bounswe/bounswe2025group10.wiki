@@ -95,4 +95,5 @@ Authorization: Bearer <access_token>
 
 ## Notes
 - All tokens are JWT tokens with a 100-year lifespan
+- User info end point is temporary, it is created only to check whether jwt tokens work.
 - Only `/signup/`, `/login/`, and `/status/` endpoints are publicly accessible
