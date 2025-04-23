@@ -1,0 +1,98 @@
+# API Endpoints Documentation
+
+Base URL: `http://134.209.253.215:8000/`
+
+## Authentication Endpoints
+
+### 1. Sign Up
+- **URL**: `/signup/`
+- **Method**: `POST`
+- **Description**: Register a new user
+- **Request Body**:
+```json
+{
+    "username": "testuser",
+    "password": "testpass123"
+}
+```
+- **Success Response** (201 Created):
+```json
+{
+    "message": "User created successfully.",
+    "data": {
+        "username": "testuser"
+    }
+}
+```
+- **Error Response** (400 Bad Request):
+```json
+{
+    "username": ["A user with that username already exists."]
+}
+```
+
+### 2. Login
+- **URL**: `/login/`
+- **Method**: `POST`
+- **Description**: Authenticate user and get tokens
+- **Request Body**:
+```json
+{
+    "username": "testuser",
+    "password": "testpass123"
+}
+```
+- **Success Response** (200 OK):
+```json
+{
+    "message": "Login successful.",
+    "token": {
+        "access": "your_access_token_here",
+        "refresh": "your_refresh_token_here"
+    }
+}
+```
+- **Error Response** (401 Unauthorized):
+```json
+{
+    "error": "Invalid credentials!"
+}
+```
+
+### 3. Server Status
+- **URL**: `/status/`
+- **Method**: `GET`
+- **Description**: Check if server is running
+- **No Request Body Required**
+- **Success Response** (200 OK):
+```json
+{
+    "status": "Server is running"
+}
+```
+
+### 4. User Info (Protected)
+- **URL**: `/me/`
+- **Method**: `GET`
+- **Description**: Get authenticated user information
+- **Headers Required**: 
+```
+Authorization: Bearer <access_token>
+```
+- **Success Response** (200 OK):
+```json
+{
+    "username": "testuser",
+    "is_authenticated": true
+}
+```
+- **Error Response** (401 Unauthorized):
+```json
+{
+    "detail": "Authentication credentials were not provided."
+}
+```
+
+## Notes
+- All tokens are JWT tokens with a 100-year lifespan
+- Only `/signup/`, `/login/`, and `/status/` endpoints are publicly accessible
