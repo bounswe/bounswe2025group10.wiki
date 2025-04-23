@@ -32,8 +32,65 @@ This page collects all the **sequence diagrams** for the core functionalities of
 
 ### 🌱 Forum & Posts
 - `Open another users profile`
+![openAnotherUser](https://github.com/user-attachments/assets/6ef8401b-5b91-4951-a821-18454064f495)
+```plantuml
+@startuml
+actor User
+participant "UI" as UI
+participant "ProfileController" as Controller
+participant "ProfileService" as Service
+database "User Database" as DB
+
+User -> UI : Clicks on another user's profile
+UI -> Controller : requestViewProfile(userId)
+Controller -> Service : getUserProfile(userId)
+Service -> DB : fetchUserData(userId)
+DB --> Service : userData
+Service --> Controller : userProfile
+Controller --> UI : displayProfile(userProfile)
+@enduml
+```
+
 - `Enter into own profile`
+![enterIntoOwnProfile](https://github.com/user-attachments/assets/984475d2-805d-43a3-9973-f054b48d07fe)
+```plantuml
+@startuml
+actor User
+participant "UI" as UI
+participant "ProfileController" as Controller
+participant "ProfileService" as Service
+database "User Database" as DB
+
+User -> UI : Clicks on "My Profile"
+UI -> Controller : requestOwnProfile()
+Controller -> Service : getOwnProfile(sessionUserId)
+Service -> DB : fetchUserData(sessionUserId)
+DB --> Service : userData
+Service --> Controller : userProfile
+Controller --> UI : displayOwnProfile(userProfile)
+@enduml
+```
+
 - `Follow a user`
+![followUser](https://github.com/user-attachments/assets/e64670ae-b5e3-4d38-9564-985dc9f0f0c6)
+```plantuml
+@startuml
+actor User
+participant "UI" as UI
+participant "FollowController" as Controller
+participant "FollowService" as Service
+database "Follow Database" as FollowDB
+
+User -> UI : Clicks "Follow" on another user's profile
+UI -> Controller : followUser(targetUserId)
+Controller -> Service : followUser(sessionUserId, targetUserId)
+Service -> FollowDB : addFollow(sessionUserId, targetUserId)
+FollowDB --> Service : followConfirmed
+Service --> Controller : followSuccess
+Controller --> UI : showFollowedState()
+@enduml
+```
+
 - `Enter into forum`
 - `Create post`
 - `Open a post`
