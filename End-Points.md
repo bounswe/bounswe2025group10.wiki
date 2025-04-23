@@ -11,25 +11,38 @@ Base URL: `http://134.209.253.215:8000/`
 - **Request Body**:
 ```json
 {
-    "username": "testuser",
-    "password": "testpass123"
+    "email": "test_user@gmail.com",
+    "username": "test",
+    "password": "123456789"
 }
 ```
 - **Success Response** (201 Created):
 ```json
 {
     "message": "User created successfully.",
-    "data": {
-        "username": "testuser"
-    }
+     "data": {
+	"email": "test_user@gmail.com",
+	"username": "test"
+	}
 }
 ```
 - **Error Response** (400 Bad Request):
 ```json
 {
-    "username": ["A user with that username already exists."]
+    "username": ["Email already exists."]
 }
+
 ```
+
+- **Error Response** (400 Bad Request):
+```json
+{
+    "email": ["Username already exists"]
+}
+
+```
+
+
 
 ### 2. Login
 - **URL**: `/login/`
@@ -38,8 +51,8 @@ Base URL: `http://134.209.253.215:8000/`
 - **Request Body**:
 ```json
 {
-    "username": "testuser",
-    "password": "testpass123"
+    "email": "test_user@gmail.com",
+    "password": "123456789"
 }
 ```
 - **Success Response** (200 OK):
