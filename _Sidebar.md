@@ -7,6 +7,7 @@
 
 ## 📚 Resources & Diagrams
 - [Learning Git](https://github.com/bounswe/bounswe2025group10/wiki/Learning-Git!)
+- [Learning Pull Requests](https://github.com/bounswe/bounswe2025group10/wiki/Learning-Pull-Requests!)
 - [Project Class Diagram](https://github.com/bounswe/bounswe2025group10/wiki/Project-Class-Diagram)
 - [Project Use Case Diagram](https://github.com/bounswe/bounswe2025group10/wiki/Use-Case-Diagram)
 - [Project Sequence Diagram](https://github.com/bounswe/bounswe2025group10/wiki/Sequence-Diagram)
