@@ -27,8 +27,64 @@ This page collects all the **sequence diagrams** for the core functionalities of
 ## 📌 User Use Cases
 
 ### 🔐 Authentication
+
 - `Create Account`
+This shows the user registering, the controller delegating to the user‐service, and the database persisting the new record.
+
+```plantuml
+@startuml
+actor User
+participant "Web UI" as UI
+participant "AuthController" as AC
+participant "UserService" as US
+database Database
+
+== User submits registration ==
+User -> UI: fill in signup form\nand click “Sign Up”
+UI -> AC: POST /auth/register\n(formData)
+AC -> US: createUser(formData)
+US -> Database: INSERT INTO users\n(formData)
+Database --> US: success
+US --> AC: userCreatedResult
+AC -> UI: show “Registration Successful”\nor display errors
+@enduml
+```
+<img width="762" alt="create_account" src="https://github.com/user-attachments/assets/e2ef36e9-61b9-4191-9705-59e2677acd02" />
+
 - `Login`
+This captures credential submission, password check, token generation, and response.
+
+```plantuml
+@startuml
+actor User
+participant "Web UI" as UI
+participant "AuthController" as AC
+participant "AuthService" as AS
+participant "TokenService" as TS
+database Database
+
+== User attempts login ==
+User -> UI: enter username/password\nand click “Login”
+UI -> AC: POST /auth/login\n(credentials)
+AC -> AS: authenticate(username, password)
+AS -> Database: SELECT * FROM users\nWHERE username=?
+Database --> AS: userRecord
+AS -> AS: verifyPasswordHash(password, userRecord.hash)
+
+alt credentials valid
+  AS -> TS: generateToken(userRecord.id)
+  TS --> AS: jwtToken
+  AS --> AC: authSuccess(jwtToken)
+  AC -> UI: set auth cookie\nredirect to Dashboard
+else invalid credentials
+  AS --> AC: authFailure
+  AC -> UI: show “Invalid username or password”
+end
+@enduml
+```
+
+<img width="1267" alt="login" src="https://github.com/user-attachments/assets/6917ab96-354a-45de-b0cd-916fa0140526" />
+
 
 ### 🌱 Forum & Posts
 - `Open another users profile`
@@ -40,7 +96,6 @@ participant "UI" as UI
 participant "ProfileController" as Controller
 participant "ProfileService" as Service
 database "User Database" as DB
-
 User -> UI : Clicks on another user's profile
 UI -> Controller : requestViewProfile(userId)
 Controller -> Service : getUserProfile(userId)
