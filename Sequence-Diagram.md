@@ -958,98 +958,128 @@ end
 ### 📘 User Challenge Management
 
 #### `Create a Challenge`
-![create_challenge_seq](https://github.com/user-attachments/assets/3e3bd8a9-a195-43ad-983a-74482a665925)
+![create_challenge](https://github.com/user-attachments/assets/6219d224-3642-4036-8f37-66755aab0b30)
 
 ```plantuml
- @startuml Create_Challenge_User
-     title User Creates a Challenge
+@startuml
+title User Creates a Challenge
 
-     actor User as user
-     participant "Challenge" as challenge
-     participant "ChallengeManagementSystem" as challengeMgr
-     participant "Profile" as profile
-     database "Challenge DB" as db
+actor User
+participant "Web UI" as UI
+participant ChallengeManagementSystem as CMS
+participant Challenge as C
+participant DatabaseHandler as DB
 
-     user -> challenge : new Challenge(title, targetAmount, ...)
+User -> UI : Fill and submit "Create Challenge" form\ntitle, description, target, reward
+activate UI
 
-     challenge -> challengeMgr : createChallenge(challenge)
+UI -> CMS : createChallenge(details)
+activate CMS
 
-     challengeMgr -> db : insertChallenge(challenge)
+alt details valid
+    CMS -> C : new Challenge(details)
+    activate C
+    C --> CMS : challengeObj
+    deactivate C
 
-     alt DB error
-         db --> challengeMgr : SQLException
-         challengeMgr --> user : "Challenge creation failed"
-     else Success
-         db --> challengeMgr : 204 No Content
-         challengeMgr --> user : "Challenge successfully created"
+    CMS -> DB : sendQuery("INSERT INTO Challenges\n(title, description, target_amount, reward_id)\nVALUES (…, …, …, …)")
+    activate DB
 
-         ' update progress in user's profile
-         user -> profile : updateProgress(challenge)
+    alt insert succeeds
+        DB --> CMS : { generatedId }
+        deactivate DB
 
-         alt progress update fails
-             profile --> user : error
-             note right of user
-                  Challenge created, but progress not initialized.
-                  Consider retrying or logging the issue.
-             end note
-        else progress updated
-             profile --> user : OK
-             note right of user : Challenge and progress successfully created
+        CMS -> DB : sendQuery("INSERT INTO UserChallenges\n(user_id, challenge_id)\nVALUES (currentUserId, generatedId)")
+        activate DB
+
+        alt enrollment succeeds
+            DB --> CMS : success
+            deactivate DB
+
+            CMS --> UI : showSuccess("Challenge created and joined")
+        else enrollment fails
+            DB --> CMS : error
+            deactivate DB
+
+            CMS --> UI : showWarning("Challenge created but enrollment failed")
         end
-     end
+
+    else insert fails
+        DB --> CMS : error
+        deactivate DB
+
+        CMS --> UI : showError("Could not create challenge")
+    end
+
+else details invalid
+    CMS --> UI : showError("Invalid challenge data")
+end
+
+deactivate CMS
+UI --> User : Display result
+deactivate UI
 
 @enduml
-
 ```
 
 #### `Delete challenge`
-![delete_challenge_seq](https://github.com/user-attachments/assets/92a958fc-d25c-4097-84a9-59228996dfa2)
+![delete_challenge](https://github.com/user-attachments/assets/c9867c24-f955-4646-833a-20c98e14cf6c)
 
 ```plantuml
-@startuml User_Delete_Challenge
-title User deletes a challenge (cascade → progress, update profile)
+@startuml
+title User Deletes a Challenge
 
 actor User
-participant "Challenge Service" as Challenge
-participant "Progress Service" as Progress
-participant "Profile Service" as Profile
-database "Challenge DB" as CDB
-database "Progress DB" as PDB
+participant "Web UI" as UI
+participant ChallengeManagementSystem as CMS
+participant Challenge as C
+participant DatabaseHandler as DB
 
-User -> Challenge : getChallenge(id)
-Challenge -> CDB : deleteChallenge(id)
+User -> UI : Click "Delete Challenge" button
+activate UI
 
-alt DB error
-    CDB --> Challenge : SQLException
-    Challenge --> User : "Challenge deletion failed"
-else Challenge deleted
-    CDB --> Challenge : 204 No Content
-    Challenge --> User : "Challenge deleted"
+UI -> CMS : deleteChallenge(challengeId)
+activate CMS
 
-    Challenge -> Progress : deleteProgress(challengeId)
-    Progress -> PDB : deleteAllRows(challengeId)
+alt challenge exists
+    CMS -> C : getChallengeById(challengeId)
+    activate C
+    C --> CMS : challengeObj
+    deactivate C
 
-    alt Progress deletion error
-        PDB --> Progress : error
-        Progress --> Challenge : error
-        Challenge --> User : "Progress cleanup failed"
-    else Progress deleted
-        PDB --> Progress : 204 No Content
-        Progress --> Challenge : OK
+    CMS -> C : delete()
+    activate C
 
-        Challenge -> Profile : removeChallenge(challengeId)
-        alt Profile update error
-            Profile --> Challenge : error
-            Challenge --> User : "Challenge and progress deleted, but profile update failed"
-        else Profile updated
-            Profile --> Challenge : OK
-            Challenge --> User : "Challenge, progress, and profile successfully deleted"
-        end
+    C -> DB : sendQuery("DELETE FROM Challenges\nWHERE id = challengeId")
+    activate DB
+
+    alt deletion succeeds
+        DB --> C : success
+        deactivate DB
+
+        C --> CMS : deletionSuccess
+        deactivate C
+
+        CMS --> UI : showSuccess("Challenge deleted")
+    else deletion fails
+        DB --> C : error
+        deactivate DB
+
+        C --> CMS : deletionError("DB error")
+        deactivate C
+
+        CMS --> UI : showError("Could not delete challenge")
     end
+
+else challenge not found
+    CMS --> UI : showError("Challenge not found")
 end
 
-@enduml
+deactivate CMS
+UI --> User : Display result
+deactivate UI
 
+@enduml
 ```
 ---
 
