@@ -1,6 +1,6 @@
 # Agenda:
-- Discuss what have we done until the 1st milestone
-- What will be do from now on.
+- Discuss what have we done until the 1st milestone?
+- What will be doing from now on?
 
 ## Date:
 28 Apr 2025
