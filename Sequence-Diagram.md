@@ -561,52 +561,55 @@ end
 ```
 - `Create summary reports`
 
-![image](https://github.com/user-attachments/assets/f14dfb8f-87ae-40e0-a450-092a5d545fab)
+![image](https://github.com/user-attachments/assets/2c47f30c-f203-4f99-b8d4-06ad7adc9df7)
 
 ```plantuml
 @startuml
-title Create Summary Report
+title Generate Waste Summary Report
 
 actor User
 participant "App UI" as UI
 participant "ManagementSystem (MS)" as MS
 participant "PostManagementSystem (PMS)" as PMS
+participant "Profile" as Profile
+participant "Waste" as Waste
 participant "DatabaseHandler (DBH)" as DBH
-database "Post DB" as DB
+database "Waste DB" as DB
 
-User -> UI : click "Generate Summary"\n(interval: startDate, endDate)
+User -> UI : click "Generate Waste Summary"\n(interval: startDate, endDate, format: "week/month/year")
 UI -> MS : postManagementSystem.loadPosts()
 MS -> PMS : loadPosts()
-PMS -> DBH : sendQuery("SELECT *\n" + "FROM Posts\n" + "WHERE date >= ? AND date <= ?")
+PMS -> Profile : getWasteForSummary(format)
+Profile -> Waste : getWasteForSummary(format)
+Waste -> DBH : sendQuery("SELECT *\n" + "FROM Waste\n" + "WHERE date >= ? AND date <= ? AND type = ?")
 DBH -> DB : executeQuery(query)
-DB --> DBH : resultSet(postRows)
+DB --> DBH : resultSet(wasteRows)
 
 alt [query succeeds]
-  DBH --> PMS : QueryReturn(postRows)
-  PMS -> PMS : instantiate Post objects
-  PMS --> MS : true
+  DBH --> Waste : QueryReturn(wasteRows)
+  Waste -> Profile : instantiate Waste objects
+  Profile --> MS : true
   MS --> UI : 200 OK
 
-  UI -> PMS : listAllPosts()
-  PMS --> UI : List<Post>
+  UI -> Waste : listAllWaste()
+  Waste --> UI : List<Waste>
 
-  alt [posts in interval]
-    UI -> UI : filter posts by date interval
-    UI -> UI : compute summary metrics\n(total posts, comments, likes, ...)
-    UI --> User : display summary report
-  else [no posts]
-    UI --> User : display "No posts in interval"
+  alt [waste in interval]
+    UI -> UI : filter waste by date interval
+    UI -> UI : compute waste summary metrics\n(total waste, recycled, types, etc.)
+    UI --> User : display waste summary report
+  else [no waste]
+    UI --> User : display "No waste in interval"
   end
 
 else [DB error]
   DB --> DBH : error
-  DBH --> PMS : propagate error
-  PMS --> MS : false / error
+  DBH --> Waste : propagate error
+  Waste --> MS : false / error
   MS --> UI : 500 Internal Server Error
   UI --> User : show error message
 end
 @enduml
-
 ```
 
 ### 🗓️ Challenge System
