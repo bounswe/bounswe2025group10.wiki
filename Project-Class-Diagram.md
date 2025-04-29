@@ -1,6 +1,6 @@
 Here's the completed class diagram for our project, finalised in [Meeting 7](https://github.com/bounswe/bounswe2025group10/wiki/Meeting-7-Notes)
 
-![projectClassDiagram](https://github.com/user-attachments/assets/8d9a19a0-198e-4558-81da-61d8f48e18d1)
+![image](https://github.com/user-attachments/assets/cb976428-3df4-44ca-97d3-0b779737f084)
 
 And the code for the diagram:
 
@@ -67,9 +67,11 @@ class User {
 class Profile {
   id: int
   achievements: List<Achievement>
+  loggedWaste: List<Waste, date>
   profileImage: String
   updateBio(newBio: String): boolean
   logWaste(recycledWaste: Waste): boolean
+  getWasteForSummary(String format): List<Waste>
 }
 
 class Waste {
