@@ -622,6 +622,131 @@ end
 
 ### 📘 Waste Tracking
 - `Log waste entry`
+![logWaste](https://github.com/user-attachments/assets/e48b971a-a4b9-449e-86e2-22189a5157b2)
+```plantuml
+@startuml Log_Waste_Entry
+title Log Waste Entry
+
+actor User
+participant "Web UI" as UI
+participant "WasteEntryController" as WEC
+participant "WasteService" as WS
+database "Waste DB" as DB
+
+User -> UI : Click “Log Waste”\nand fill entry form
+activate UI
+
+UI -> WEC : POST /waste-entries {item, qty, category, date}
+activate WEC
+
+WEC -> WS : logWasteEntry(data)
+activate WS
+
+WS -> DB : INSERT INTO waste_entries (…)
+alt success
+    DB --> WS : newEntryId
+    WS --> WEC : entryLogged
+    deactivate WS
+
+    WEC --> UI : 201 Created
+else failure
+    DB --> WS : error
+    WS --> WEC : logError
+    deactivate WS
+
+    WEC --> UI : 500 Internal Server Error
+end
+
+deactivate WEC
+UI --> User : Display success or error message
+deactivate UI
+@enduml
+```
+- `Customize Visualization by Time/Metric`
+![time:metric](https://github.com/user-attachments/assets/03d12d9c-5925-441e-a1ae-fde44f7a1ad8)
+```plantuml
+@startuml Customize_Visualization
+title Customize Visualization by Time/Metric
+
+actor User
+participant "Web UI" as UI
+participant "VisualizationController" as VC
+participant "AnalyticsService" as AS
+database "Waste DB" as WDB
+
+User -> UI : Select start/end dates\nand metric, click “Apply”
+activate UI
+
+UI -> VC : GET /visualizations\n?start=&end=&metric=
+activate VC
+
+VC -> AS : getVisualizationData(start, end, metric)
+activate AS
+
+AS -> WDB : SELECT SUM/AVG(...) FROM waste_entries
+WDB --> AS : dataRows
+
+AS --> VC : chartData (JSON)
+deactivate AS
+
+VC --> UI : 200 OK {chartData}
+deactivate VC
+UI --> User : Render chart
+deactivate UI
+@enduml
+
+```
+
+- `Evaluate Progress`
+![progress](https://github.com/user-attachments/assets/b3d0f123-c453-469d-80c3-e7e91ee6fdfe)
+```plantuml
+@startuml Evaluate_Progress
+title Evaluate Progress
+
+actor User
+participant "Web UI" as UI
+participant "ProgressController" as PC
+participant "ProgressService" as PS
+participant "ReportService" as RS
+participant "NotificationService" as NS
+database "Waste DB" as WDB
+
+User -> UI : Click “View Progress”
+activate UI
+
+UI -> PC : GET /progress
+activate PC
+
+PC -> PS : evaluateProgress()
+activate PS
+
+PS -> WDB : SELECT * FROM waste_entries\nWHERE userId=…
+WDB --> PS : entriesList
+
+PS -> PS : computeTrend(entriesList)
+PS -> RS : generateReport(trendData)
+activate RS
+RS --> PS : reportObject
+deactivate RS
+
+PS --> PC : {trendData, reportObject}
+deactivate PS
+
+alt milestone reached
+    PC -> NS : POST /notify/user/{id} {summary}
+    activate NS
+    NS --> NS : send email/push
+    NS --> PC : 202 Accepted
+    deactivate NS
+end
+
+PC --> UI : 200 OK {progressData, reportLink}
+deactivate PC
+UI --> User : Display trends & link to report
+deactivate UI
+@enduml
+
+```
 
 ---
 ## Post Use Cases
