@@ -622,44 +622,58 @@ end
 
 ### 📘 Waste Tracking
 - `Log waste entry`
-![logWaste](https://github.com/user-attachments/assets/e48b971a-a4b9-449e-86e2-22189a5157b2)
+![log_waste](https://github.com/user-attachments/assets/c5eb09c9-97cb-4a93-8aea-f7d1d84e73b4)
+
+
 ```plantuml
-@startuml Log_Waste_Entry
+@startuml
 title Log Waste Entry
 
 actor User
 participant "Web UI" as UI
-participant "WasteEntryController" as WEC
-participant "WasteService" as WS
-database "Waste DB" as DB
+participant UserManagementSystem as UMS
+participant Profile
+participant DatabaseHandler as DB
 
-User -> UI : Click “Log Waste”\nand fill entry form
+User -> UI : Enter waste type and amount\nClick "Log Waste"
 activate UI
 
-UI -> WEC : POST /waste-entries {item, qty, category, date}
-activate WEC
+UI -> UMS : logWaste(wasteData)
+activate UMS
 
-WEC -> WS : logWasteEntry(data)
-activate WS
+alt wasteData valid
+    UMS -> Profile : logWaste(wasteData)
+    activate Profile
 
-WS -> DB : INSERT INTO waste_entries (…)
-alt success
-    DB --> WS : newEntryId
-    WS --> WEC : entryLogged
-    deactivate WS
+    Profile -> DB : sendQuery("INSERT INTO WasteEntries\n(user_id, challenge_id, type, amount, date)\nVALUES (…, wasteData.type, wasteData.amount, NOW())")
+    activate DB
 
-    WEC --> UI : 201 Created
-else failure
-    DB --> WS : error
-    WS --> WEC : logError
-    deactivate WS
+    alt insert succeeds
+        DB --> Profile : success
+        deactivate DB
 
-    WEC --> UI : 500 Internal Server Error
+        Profile --> UMS : true
+        deactivate Profile
+
+        UMS --> UI : showSuccess("Waste entry logged")
+    else insert fails
+        DB --> Profile : error
+        deactivate DB
+
+        Profile --> UMS : false
+        deactivate Profile
+
+        UMS --> UI : showError("Could not log waste entry")
+    end
+
+else invalid data
+    UMS --> UI : showError("Invalid waste type or amount")
 end
 
-deactivate WEC
-UI --> User : Display success or error message
+deactivate UMS
+UI --> User : Display result
 deactivate UI
+
 @enduml
 ```
 - `Customize Visualization by Time/Metric`
