@@ -1,6 +1,6 @@
 # API Endpoints Documentation
 
-Base URL: `http://134.209.253.215:8000/`
+Base URL: `https://134-209-253-215.sslip.io`
 
 ## Authentication Endpoints
 
