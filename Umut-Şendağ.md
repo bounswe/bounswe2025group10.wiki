@@ -1,5 +1,4 @@
 # About Me
-<img src="https://github.com/bounswe/bounswe2025group10/blob/main/Images/umut.jpg" width="200" height="200"><br>
 
 ## 🙋‍♂️ Umut Şendağ
  🗺️ İstanbul, Türkiye
