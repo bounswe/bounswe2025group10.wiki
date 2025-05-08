@@ -62,6 +62,7 @@ Base URL: `https://134-209-253-215.sslip.io`
     "token": {
         "access": "your_access_token_here",
         "refresh": "your_refresh_token_here"
+        "isAdmin": True or False   // True is user is admin
     }
 }
 ```
