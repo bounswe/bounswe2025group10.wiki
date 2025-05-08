@@ -62,7 +62,7 @@ Base URL: `https://134-209-253-215.sslip.io`
     "token": {
         "access": "your_access_token_here",
         "refresh": "your_refresh_token_here"
-        "isAdmin": True or False   // True is user is admin
+        "isAdmin": "True or False"
     }
 }
 ```
@@ -162,9 +162,8 @@ Authorization: Bearer <access_token>
 		"id": 1,
 		"type": "PLASTIC",
 		"amount": 2,
-		"date": "2025-05-08T15:49:23.366204Z" // Current date should be here
+		"date": "2025-05-08T15:49:23.366204Z"
 	}
-}
 }
 ```
 - **Error Response** (401 Unauthorized):
