@@ -201,6 +201,151 @@ Authorization: Bearer <access_token>
 - **Error Response** (401 Unauthorized):
 - **Error Response** (500 Internal Server Error)
 
+
+## 📋 Admin Panel: Report Moderation API
+
+> **Authentication required:** All endpoints require admin privileges.  
+> Use `Authorization: Bearer <access_token>` in the request headers.
+
+---
+
+### 📍 GET /api/admin/reports/
+
+**Description:**  
+Retrieve a paginated list of all reported media (posts, comments, challenges, tips).
+
+#### 🔸 Query Parameters
+
+| Name          | Type   | Description                                                  |
+|---------------|--------|--------------------------------------------------------------|
+| `type`        | string | Filter by media type: `post`, `comment`, `challenge`, `tip` |
+| `reporter_id` | int    | Filter by the user ID of the reporter                        |
+| `page`        | int    | Page number for pagination                                   |
+| `page_size`   | int    | Number of results per page (max: 100)                        |
+
+#### ✅ Response (200)
+```json
+{
+  "count": 2,
+  "results": [
+    {
+      "id": 1,
+      "reporter": "username1",
+      "reason": "INAPPROPRIATE",
+      "description": "This post is offensive",
+      "date_reported": "2025-05-09T14:23:00Z",
+      "content_type": "posts",
+      "object_id": 42,
+      "content": {
+        "id": 42,
+        "text": "Sample post text",
+        "image": null,
+        "creator_id": 10,
+        "date": "2025-05-08T10:00:00Z"
+      }
+    }
+  ]
+}
+```
+
+---
+
+### 📍 GET /api/admin/reports/<int:pk>/
+I've 
+
+
+
+**Description:**  
+Retrieve a specific report by its ID.
+
+#### 🔸 Path Parameters
+
+| Name | Type | Description         |
+|------|------|---------------------|
+| `pk` | int  | ID of the report    |
+
+#### ✅ Response (200)
+```json
+{
+  "id": 1,
+  "reporter": "username1",
+  "reason": "SPAM",
+  "description": "Looks like spam",
+  "date_reported": "2025-05-09T14:23:00Z",
+  "content_type": "comments",
+  "object_id": 88,
+  "content": {
+    "id": 88,
+    "content": "Click here to win!",
+    "author_id": 13,
+    "post_id": 21,
+    "date": "2025-05-08T12:00:00Z"
+  }
+}
+```
+
+---
+
+### 📍 POST /api/admin/reports/<int:pk>/moderate/
+
+**Description:**  
+Take moderation action on a reported media item or its creator.
+
+#### 🔸 Path Parameters
+
+| Name | Type | Description      |
+|------|------|------------------|
+| `pk` | int  | ID of the report |
+
+#### 🔸 Request Body
+```json
+{
+  "action": "delete_media"  // or "ban_user", or "ignore"
+}
+```
+
+#### 🔸 Available Actions
+
+| Action         | Effect                                                          |
+|----------------|-----------------------------------------------------------------|
+| `delete_media` | Deletes the reported content (post, comment, tip, or challenge)|
+| `ban_user`     | Deactivates the user who created the content                   |
+| `ignore`       | Marks the report as resolved with no action taken             |
+
+#### ✅ Response (200)
+"json
+{
+  "detail": "Media deleted."
+}
+"
+
+or
+
+```json
+{
+  "detail": "User 13 deactivated."
+}
+```
+
+or
+
+```json
+{
+  "detail": "Report marked as resolved – no action taken."
+}
+```
+
+#### ❌ Error Responses
+
+- 400 Bad Request — If the media owner cannot be determined during a `ban_user` action.
+
+```json
+{
+  "detail": "Unable to determine media owner."
+}
+```
+
+
 ## Notes
 - All tokens are JWT tokens with a 100-year lifespan
 - User info end point is temporary, it is created only to check whether jwt tokens work.
