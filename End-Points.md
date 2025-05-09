@@ -313,11 +313,11 @@ Take moderation action on a reported media item or its creator.
 | `ignore`       | Marks the report as resolved with no action taken             |
 
 #### ✅ Response (200)
-"json
+```json
 {
   "detail": "Media deleted."
 }
-"
+```
 
 or
 
