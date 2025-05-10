@@ -345,6 +345,109 @@ or
 }
 ```
 
+## Challenges API Endpoints
+
+The `challenges` API provides CRUD functionality for managing challenges. Details of the available endpoints:
+
+---
+
+### 1. **List and Create Challenges**
+**Endpoint**: `/api/challenges/`  
+**Methods**: `GET`, `POST`
+
+#### GET `/api/challenges/`
+- **Description**: Retrieve a list of challenges.
+- **Permissions**:
+  - Unauthenticated users: Can view only public challenges.
+  - Authenticated users: Can view public challenges and their own private challenges.
+- **Response**:
+  ```json
+  [
+      {
+          "id": 1,
+          "title": "Public Challenge",
+          "description": "This is a public challenge.",
+          "target_amount": null,
+          "current_progress": null,
+          "is_public": true,
+          "reward": null,
+          "creator": 1
+      },
+      {
+          "id": 2,
+          "title": "Private Challenge",
+          "description": "This is a private challenge.",
+          "target_amount": null,
+          "current_progress": null,
+          "is_public": false,
+          "reward": null,
+          "creator": 1
+      }
+  ]
+
+#### POST `/api/challenges/`
+- **Description**: Create a new challenge.
+- **Permissions**:
+  - Only authenticated users can create challenges.
+- **Request Body**:
+  ```json
+  {
+    "title": "New Challenge",
+    "description": "This is a new challenge.",
+    "target_amount": "120.89"
+    "is_public": true
+  }
+
+- **Response**:
+  ```json
+  {
+    "id": 3,
+    "title": "New Challenge",
+    "description": "This is a new challenge.",
+    "target_amount": 120.89,
+    "current_progress": null,
+    "is_public": true,
+    "creator": 1
+  }
+
+### 2. Update a Challenge
+**Endpoint**: `/api/challenges/<id>/update/`  
+**Methods**: `PUT`
+
+#### PUT `/api/challenges/<id>/update/`
+- **Description**: Update an existing challenge.
+- **Permissions**:
+  - Public challenges: Can only be updated by admins.
+  - Private challenges: Can only be updated by their creator.
+- **Request Body**:
+  ```json
+  {
+    "title": "Updated Challenge Title"
+  }
+
+- **Response**:
+  ```json
+  {
+    "id": 1,
+    "title": "Updated Challenge Title",
+    "description": "This is a public challenge.",
+    "target_amount": null,
+    "current_progress": null,
+    "is_public": true,
+    "reward": null,
+    "creator": 1
+  }
+
+### 3. Delete a Challenge
+**Endpoint**: `/api/challenges/<id>/delete/`
+**Methods**: `DELETE`
+
+#### DELETE `/api/challenges/<id>/delete/`
+- **Description**: Delete an existing challenge.
+- **Permissions**:
+  - Public challenges: Can only be deleted by admins.
+  - Private challenges: Can only be deleted by their creator.
+
 
 ## Notes
 - All tokens are JWT tokens with a 100-year lifespan
