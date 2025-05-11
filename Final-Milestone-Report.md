@@ -1,0 +1,117 @@
+# PA-Milestone-Group<X> <!-- ← Replace <X> with your group number, e.g. `PA-Milestone-Group8` -->
+
+---
+
+## 1 . Executive Summary
+### 1 a. Project snapshot & overall status
+<!-- TODO: Concisely describe the project’s purpose, its current maturity, and whether you’re on-track, ahead, or behind schedule. -->
+
+### 1 b. Deliverable status
+| Deliverable | Status (✅/⚠️/❌) | Link / Evidence |
+|-------------|-----------------|-----------------|
+| Repository setup | <!-- ✅ --> | <!-- link --> |
+| Requirements document |  |  |
+| Design diagrams |  |  |
+| Implementation (MVP) |  |  |
+| Test suite & CI |  |  |
+| Documentation / Wiki |  |  |
+
+### 1 c. Key decisions & their assessment
+<!-- List major conventions, tools, or workflow choices (issue labels, branching model, meeting cadence, wiki structure, etc.) and briefly evaluate if they served the team well. -->
+
+### 1 d. Group challenges & mitigations
+<!-- Summarize any obstacles (technical, coordination, resource, etc.) and how the team addressed or plans to address them. -->
+
+---
+
+## 2 . Project Plan
+> **Artifact:** [Roadmap board](https://github.com/<org>/<repo>/projects/<id>) | [Gantt (ProjectLibre)](link)
+
+| Milestone | Start → End | Owner(s) | Status |
+|-----------|-------------|----------|--------|
+| Milestone 1: Requirements freeze | 2025-02-10 → 02-20 | All | ✅ |
+| Milestone 2: Design review | 02-21 → 03-03 | Design subgroup | ✅ |
+| Milestone 3: MVP implementation | 03-04 → 04-20 | Dev team | ⚠️ (80 %) |
+| Milestone 4: Testing & hardening | 04-21 → 05-08 | QA team | 🟡 |
+| **Final Milestone Report** | 05-09 → 05-18 | Documentation lead | ⏳ |
+
+*(Adjust dates / milestones as needed; ensure the board or ProjectLibre file reflects the same tasks and owners.)*
+
+---
+
+## 3 . Team Contributions
+
+| Team Member | Core Contributions* | Evidence (PRs / lines / issues / docs) |
+|-------------|---------------------|----------------------------------------|
+| **Eren Akçin** | <!-- Bullet list: each item = one concrete, verifiable contribution --> | <!-- Links to PRs, commits, files, or issue comments --> |
+| **Mustafa Ocak** |  |  |
+| **Samed Kızılhan** |  |  |
+| **Başar Temiz** |  |  |
+| **Umut Şendağ** |  |  |
+| **Ceyda İrem Irwin** |  |  |
+| **Bora Toprak Temir** |  |  |
+| **Berkay Ak** |  |  |
+| **Cenk Yilmaz** |  |  |
+| **Mert Kirman** |  |  |
+
+\* *Only list contributions that can be verified directly in the repository or project board. Use deep-links to specific lines when citing code.*
+
+---
+
+## 4 . Evaluation of Tools & Processes (Lessons Learned)
+
+### Front-End
+- **Tech Stack & Build:** React + Vite + TypeScript  
+  - *What Worked:* Vite’s hot-reload loop kept iteration ⩽ 1 s.  
+  - *Pain Points:* Divergent `vite.config.ts` settings across branches.  
+  - *Action Items:* Add shared base config & CI lint to prevent drift.  
+- **Testing:** Vitest + React Testing Library  
+  - *What Worked:* Fast unit tests prevented UI regressions.  
+  - *Pain Points:* Snapshot coverage < 50 %.  
+  - *Action Items:* Target ≥ 80 % coverage, introduce mutation testing.  
+- **CI / CD:** GitHub Actions → Vercel Preview Deploys  
+  - *What Worked:* Automatic preview URLs sped up design reviews.  
+  - *Pain Points:* Build time ≈ 8 min.  
+  - *Action Items:* Cache dependencies and split jobs for parallelism.
+
+---
+
+### Back-End
+- **Tech Stack & Frameworks:** Django + Django REST Framework  
+  - *What Worked:* DRF serializers simplified CRUD endpoints.  
+  - *Pain Points:* N + 1 queries discovered late in staging.  
+  - *Action Items:* Add `django-silk` profiling and implement select/prefetch-related.  
+- **Testing:** Pytest + coverage  
+  - *What Worked:* Parametrized tests covered edge cases.  
+  - *Pain Points:* Large fixture files became brittle.  
+  - *Action Items:* Migrate to factory-boy; enforce 90 % coverage gate.  
+- **CI / CD:** GitHub Actions → Docker (multi-stage) → Fly.io  
+  - *What Worked:* Container image < 150 MB; blue–green deploys.  
+  - *Pain Points:* Out-of-sync DB migrations during hot-fixes.  
+  - *Action Items:* Add `django-migrations-checker` and automatic backup-before-deploy.
+
+---
+
+### Mobile
+- **Tech Stack & Frameworks:** Flutter 3.22  
+  - *What Worked:* Single codebase for Android + iOS reduced dev cost.  
+  - *Pain Points:* Mid-semester switch Provider → Riverpod caused refactors.  
+  - *Action Items:* Freeze state-management architecture; document best practices.  
+- **Testing:** Flutter integration + golden snapshot tests  
+  - *What Worked:* Caught layout breaks after theme overhaul.  
+  - *Pain Points:* CI emulator flakiness (timeouts).  
+  - *Action Items:* Move nightly integration tests to Firebase Test Lab.  
+- **CI / CD:** GitHub Actions → Fastlane → TestFlight / Firebase App Distribution  
+  - *What Worked:* One-click beta releases to QA group.  
+  - *Pain Points:* Expired signing profiles halted a release.  
+  - *Action Items:* Automate profile renewal via Fastlane match.
+
+---
+*(Replace entries with your real reflections and concrete next steps.)*
+
+---
+
+> **Note:**  
+> - Keep the report concise (quality > quantity).  
+> - Link, don’t copy, large artifacts (design docs, user stories, code).  
+> - Verify that every claim has an accessible proof in the repository.
