@@ -1,365 +1,363 @@
+
 # API Endpoints Documentation
 
-Base URL: `https://134-209-253-215.sslip.io`
+**Base URL:**  
+```  
+https://134-209-253-215.sslip.io
+```
 
-## Authentication Endpoints
+## 📋 Authentication Endpoints
 
 ### 1. Sign Up
-- **URL**: `/signup/`
-- **Method**: `POST`
-- **Description**: Register a new user
+- **URL**: `/signup/`  
+- **Method**: `POST`  
+- **Description**: Register a new user  
 - **Request Body**:
-```json
-{
-    "email": "test_user@gmail.com",
-    "username": "test",
-    "password": "123456789"
-}
-```
+  ```json
+  {
+      "email": "test_user@gmail.com",
+      "username": "test",
+      "password": "123456789"
+  }
+  ```
 - **Success Response** (201 Created):
-```json
-{
-    "message": "User created successfully.",
-     "data": {
-	"email": "test_user@gmail.com",
-	"username": "test"
-	}
-}
-```
-- **Error Response** (400 Bad Request):
-```json
-{
-    "username": ["Email already exists."]
-}
-
-```
-
-- **Error Response** (400 Bad Request):
-```json
-{
-    "email": ["Username already exists"]
-}
-
-```
-
-
+  ```json
+  {
+      "message": "User created successfully.",
+      "data": {
+          "email": "test_user@gmail.com",
+          "username": "test"
+      }
+  }
+  ```
+- **Error Responses** (400 Bad Request):
+  ```json
+  {
+      "username": ["Email already exists."]
+  }
+  ```
+  ```json
+  {
+      "email": ["Username already exists"]
+  }
+  ```
 
 ### 2. Login
-- **URL**: `/login/`
-- **Method**: `POST`
-- **Description**: Authenticate user and get tokens
+- **URL**: `/login/`  
+- **Method**: `POST`  
+- **Description**: Authenticate user and get tokens  
 - **Request Body**:
-```json
-{
-    "email": "test_user@gmail.com",
-    "password": "123456789"
-}
-```
+  ```json
+  {
+      "email": "test_user@gmail.com",
+      "password": "123456789"
+  }
+  ```
 - **Success Response** (200 OK):
-```json
-{
-    "message": "Login successful.",
-    "token": {
-        "access": "your_access_token_here",
-        "refresh": "your_refresh_token_here"
-        "isAdmin": "True or False"
-    }
-}
-```
+  ```json
+  {
+      "message": "Login successful.",
+      "token": {
+          "access": "your_access_token_here",
+          "refresh": "your_refresh_token_here",
+          "isAdmin": "True or False"
+      }
+  }
+  ```
 - **Error Response** (401 Unauthorized):
-```json
-{
-    "error": "Invalid credentials!"
-}
-```
+  ```json
+  {
+      "error": "Invalid credentials!"
+  }
+  ```
 
 ### 3. Server Status
-- **URL**: `/status/`
-- **Method**: `GET`
-- **Description**: Check if server is running
-- **No Request Body Required**
+- **URL**: `/status/`  
+- **Method**: `GET`  
+- **Description**: Check if server is running  
 - **Success Response** (200 OK):
-```json
-{
-    "status": "Server is running"
-}
-```
+  ```json
+  {
+      "status": "Server is running"
+  }
+  ```
 
 ### 4. User Info (Protected)
-- **URL**: `/me/`
-- **Method**: `GET`
-- **Description**: Get authenticated user information
-- **Headers Required**: 
-```
-Authorization: Bearer <access_token>
-```
+- **URL**: `/me/`  
+- **Method**: `GET`  
+- **Description**: Get authenticated user information  
+- **Headers Required**:
+  ```
+  Authorization: Bearer <access_token>
+  ```
 - **Success Response** (200 OK):
-```json
-{
-    "username": "testuser",
-    "is_authenticated": true
-}
-```
+  ```json
+  {
+      "username": "testuser",
+      "is_authenticated": true
+  }
+  ```
 - **Error Response** (401 Unauthorized):
-```json
-{
-    "detail": "Authentication credentials were not provided."
-}
-```
+  ```json
+  {
+      "detail": "Authentication credentials were not provided."
+  }
+  ```
 
-### 5. Get Most Recent 3 Tips
-- **URL**: `/api/tips`
-- **Method**: `GET`
-- **Description**: Gets the most recent 3 tips from database
+### 5. Upload Profile Picture (Protected)
+- **URL**: `/me/profile-picture/`  
+- **Method**: `POST`  
+- **Description**: Upload or update the authenticated user's profile picture  
+- **Headers Required**:
+  ```
+  Authorization: Bearer <access_token>
+  ```
+- **Request Body**: multipart/form-data with:
+  - `profile_picture`: image file
 - **Success Response** (200 OK):
-```json
-{
-	"message": "Recent tips retrieved successfully",
-	"data": [
-		{
-			"id": 5,
-			"text": "Fix and repair items when possible instead of replacing them.",
-			"like_count": 0,
-			"dislike_count": 0
-		},
-		{
-			"id": 4,
-			"text": "Donate or sell items you no longer need instead of throwing them away.",
-			"like_count": 0,
-			"dislike_count": 0
-		},
-		{
-			"id": 3,
-			"text": "Choose products with minimal packaging or recyclable packaging when shopping.",
-			"like_count": 0,
-			"dislike_count": 0
-		}
-	]
-}
-```
-- **Error Response** (500 Internal Server Error):
+  ```json
+  {
+      "message": "Profile picture uploaded successfully",
+      "data": {
+          "url": "https://134-209-253-215.sslip.io/media/profile_pictures/user1.jpg"
+      }
+  }
+  ```
+- **Error Responses**  
+  - 401 Unauthorized  
+  - 400 Bad Request  
 
-### 6. Create waste
-- **URL**: `/api/waste/`
-- **Method**: `POST`
-- **Description**: Creates a waste entry for the user
-- **Headers Required**: 
-```
-Authorization: Bearer <access_token>
-```
-- **Request Body**:
-```json
-{
-    "waste_type": "PLASTIC",
-    "amount": "2"
-}
-```
+---
+
+## 🔧 Tips & Waste Endpoints
+
+### 6. Get Most Recent 3 Tips
+- **URL**: `/api/tips`  
+- **Method**: `GET`  
+- **Description**: Gets the most recent 3 tips from database  
 - **Success Response** (200 OK):
-```json
-{
-	"message": "Waste recorded successfully",
-	"data": {
-		"id": 1,
-		"type": "PLASTIC",
-		"amount": 2,
-		"date": "2025-05-08T15:49:23.366204Z"
-	}
-}
-```
-- **Error Response** (401 Unauthorized):
-- **Error Response** (500 Internal Server Error):
-
-
-### 7. Get Wastes for chart
-- **URL**: `/api/waste/get`
-- **Method**: `Get`
-- **Description**: Gets the total recycled waste for user
-- **Success Response** (200 OK):
-```json
-{
-	"message": "User wastes retrieved successfully",
-	"data": [
-		{
-			"waste_type": "PLASTIC",
-			"total_amount": 2,
-		},
-		{
-			"waste_type": "PAPER",
-			"total_amount": 0,
-		},
-		{
-			"waste_type": "GLASS",
-			"total_amount": 0,
-		},
-		{
-			"waste_type": "METAL",
-			"total_amount": 0,
-		}
-	]
-}
-```
-- **Error Response** (401 Unauthorized):
+  ```json
+  {
+      "message": "Recent tips retrieved successfully",
+      "data": [
+          {
+              "id": 5,
+              "text": "Fix and repair items when possible instead of replacing them.",
+              "like_count": 0,
+              "dislike_count": 0
+          },
+          {
+              "id": 4,
+              "text": "Donate or sell items you no longer need instead of throwing them away.",
+              "like_count": 0,
+              "dislike_count": 0
+          },
+          {
+              "id": 3,
+              "text": "Choose products with minimal packaging or recyclable packaging when shopping.",
+              "like_count": 0,
+              "dislike_count": 0
+          }
+      ]
+  }
+  ```
 - **Error Response** (500 Internal Server Error)
 
+### 7. Create Waste
+- **URL**: `/api/waste/`  
+- **Method**: `POST`  
+- **Description**: Creates a waste entry for the user  
+- **Headers Required**:
+  ```
+  Authorization: Bearer <access_token>
+  ```
+- **Request Body**:
+  ```json
+  {
+      "waste_type": "PLASTIC",
+      "amount": "2"
+  }
+  ```
+- **Success Response** (200 OK):
+  ```json
+  {
+      "message": "Waste recorded successfully",
+      "data": {
+          "id": 1,
+          "type": "PLASTIC",
+          "amount": 2,
+          "date": "2025-05-08T15:49:23.366204Z"
+      }
+  }
+  ```
+- **Error Responses**  
+  - 401 Unauthorized  
+  - 500 Internal Server Error  
 
-## 📋 Admin Panel: Report Moderation API
+### 8. Get Wastes for Chart
+- **URL**: `/api/waste/get`  
+- **Method**: `GET`  
+- **Description**: Gets the total recycled waste for user  
+- **Success Response** (200 OK):
+  ```json
+  {
+      "message": "User wastes retrieved successfully",
+      "data": [
+          {
+              "waste_type": "PLASTIC",
+              "total_amount": 2
+          },
+          {
+              "waste_type": "PAPER",
+              "total_amount": 0
+          },
+          {
+              "waste_type": "GLASS",
+              "total_amount": 0
+          },
+          {
+              "waste_type": "METAL",
+              "total_amount": 0
+          }
+      ]
+  }
+  ```
+- **Error Responses**  
+  - 401 Unauthorized  
+  - 500 Internal Server Error  
+
+### 9. Get Waste Leaderboard
+- **URL**: `/api/waste/leaderboard/`  
+- **Method**: `GET`  
+- **Description**: Retrieve top 10 users with the most points  
+- **Success Response** (200 OK):
+  ```json
+  {
+      "message": "Leaderboard retrieved successfully",
+      "data": [
+          {
+              "username": "user1",
+              "points": 150
+          },
+          {
+              "username": "user2",
+              "points": 140
+          }
+          // … up to 10 users
+      ]
+  }
+  ```
+- **Error Response** (500 Internal Server Error)
+
+---
+
+## 🛠️ Admin Panel: Report Moderation API
 
 > **Authentication required:** All endpoints require admin privileges.  
 > Use `Authorization: Bearer <access_token>` in the request headers.
 
----
+### GET `/api/admin/reports/`
+- **Description:** Retrieve a paginated list of all reported media (posts, comments, challenges, tips).  
+- **Query Parameters**:
+  - `type` (string): Filter by media type: `post`, `comment`, `challenge`, `tip`  
+  - `reporter_id` (int): Filter by the user ID of the reporter  
+  - `page` (int): Page number for pagination  
+  - `page_size` (int): Number of results per page (max: 100)  
+- **Response** (200 OK):
+  ```json
+  {
+      "count": 2,
+      "results": [
+          {
+              "id": 1,
+              "reporter": "username1",
+              "reason": "INAPPROPRIATE",
+              "description": "This post is offensive",
+              "date_reported": "2025-05-09T14:23:00Z",
+              "content_type": "posts",
+              "object_id": 42,
+              "content": {
+                  "id": 42,
+                  "text": "Sample post text",
+                  "image": null,
+                  "creator_id": 10,
+                  "date": "2025-05-08T10:00:00Z"
+              }
+          }
+      ]
+  }
+  ```
 
-### 📍 GET /api/admin/reports/
-
-**Description:**  
-Retrieve a paginated list of all reported media (posts, comments, challenges, tips).
-
-#### 🔸 Query Parameters
-
-| Name          | Type   | Description                                                  |
-|---------------|--------|--------------------------------------------------------------|
-| `type`        | string | Filter by media type: `post`, `comment`, `challenge`, `tip` |
-| `reporter_id` | int    | Filter by the user ID of the reporter                        |
-| `page`        | int    | Page number for pagination                                   |
-| `page_size`   | int    | Number of results per page (max: 100)                        |
-
-#### ✅ Response (200)
-```json
-{
-  "count": 2,
-  "results": [
-    {
+### GET `/api/admin/reports/<int:pk>/`
+- **Description:** Retrieve a specific report by its ID.  
+- **Path Parameters**:
+  - `pk` (int): ID of the report  
+- **Response** (200 OK):
+  ```json
+  {
       "id": 1,
       "reporter": "username1",
-      "reason": "INAPPROPRIATE",
-      "description": "This post is offensive",
+      "reason": "SPAM",
+      "description": "Looks like spam",
       "date_reported": "2025-05-09T14:23:00Z",
-      "content_type": "posts",
-      "object_id": 42,
+      "content_type": "comments",
+      "object_id": 88,
       "content": {
-        "id": 42,
-        "text": "Sample post text",
-        "image": null,
-        "creator_id": 10,
-        "date": "2025-05-08T10:00:00Z"
+          "id": 88,
+          "content": "Click here to win!",
+          "author_id": 13,
+          "post_id": 21,
+          "date": "2025-05-08T12:00:00Z"
       }
-    }
-  ]
-}
-```
-
----
-
-### 📍 GET /api/admin/reports/<int:pk>/
-I've 
-
-
-
-**Description:**  
-Retrieve a specific report by its ID.
-
-#### 🔸 Path Parameters
-
-| Name | Type | Description         |
-|------|------|---------------------|
-| `pk` | int  | ID of the report    |
-
-#### ✅ Response (200)
-```json
-{
-  "id": 1,
-  "reporter": "username1",
-  "reason": "SPAM",
-  "description": "Looks like spam",
-  "date_reported": "2025-05-09T14:23:00Z",
-  "content_type": "comments",
-  "object_id": 88,
-  "content": {
-    "id": 88,
-    "content": "Click here to win!",
-    "author_id": 13,
-    "post_id": 21,
-    "date": "2025-05-08T12:00:00Z"
   }
-}
-```
+  ```
+
+### POST `/api/admin/reports/<int:pk>/moderate/`
+- **Description:** Take moderation action on a reported media item or its creator.  
+- **Path Parameters**:
+  - `pk` (int): ID of the report  
+- **Request Body**:
+  ```json
+  {
+      "action": "delete_media"  // or "ban_user", or "ignore"
+  }
+  ```
+- **Available Actions**:
+  | Action         | Effect                                                           |
+  |----------------|------------------------------------------------------------------|
+  | `delete_media` | Deletes the reported content (post, comment, tip, or challenge)  |
+  | `ban_user`     | Deactivates the user who created the content                     |
+  | `ignore`       | Marks the report as resolved with no action taken                |
+- **Success Responses** (200 OK):
+  ```json
+  { "detail": "Media deleted." }
+  ```
+  ```json
+  { "detail": "User 13 deactivated." }
+  ```
+  ```json
+  { "detail": "Report marked as resolved – no action taken." }
+  ```
+- **Error Response** (400 Bad Request):
+  ```json
+  {
+      "detail": "Unable to determine media owner."
+  }
+  ```
 
 ---
 
-### 📍 POST /api/admin/reports/<int:pk>/moderate/
+## 🚩 Challenges API Endpoints
 
-**Description:**  
-Take moderation action on a reported media item or its creator.
-
-#### 🔸 Path Parameters
-
-| Name | Type | Description      |
-|------|------|------------------|
-| `pk` | int  | ID of the report |
-
-#### 🔸 Request Body
-```json
-{
-  "action": "delete_media"  // or "ban_user", or "ignore"
-}
-```
-
-#### 🔸 Available Actions
-
-| Action         | Effect                                                          |
-|----------------|-----------------------------------------------------------------|
-| `delete_media` | Deletes the reported content (post, comment, tip, or challenge)|
-| `ban_user`     | Deactivates the user who created the content                   |
-| `ignore`       | Marks the report as resolved with no action taken             |
-
-#### ✅ Response (200)
-```json
-{
-  "detail": "Media deleted."
-}
-```
-
-or
-
-```json
-{
-  "detail": "User 13 deactivated."
-}
-```
-
-or
-
-```json
-{
-  "detail": "Report marked as resolved – no action taken."
-}
-```
-
-#### ❌ Error Responses
-
-- 400 Bad Request — If the media owner cannot be determined during a `ban_user` action.
-
-```json
-{
-  "detail": "Unable to determine media owner."
-}
-```
-
-## Challenges API Endpoints
-
-The `challenges` API provides CRUD functionality for managing challenges. Details of the available endpoints:
-
----
-
-### 1. **List and Create Challenges**
-**Endpoint**: `/api/challenges/`  
-**Methods**: `GET`, `POST`
+### 1. List and Create Challenges
+- **Endpoint**: `/api/challenges/`  
+- **Methods**: `GET`, `POST`
 
 #### GET `/api/challenges/`
-- **Description**: Retrieve a list of challenges.
+- **Description**: Retrieve a list of challenges.  
 - **Permissions**:
-  - Unauthenticated users: Can view only public challenges.
-  - Authenticated users: Can view public challenges and their own private challenges.
+  - Unauthenticated users: Can view only public challenges.  
+  - Authenticated users: Can view public challenges and their own private challenges.  
 - **Response**:
   ```json
   [
@@ -384,72 +382,71 @@ The `challenges` API provides CRUD functionality for managing challenges. Detail
           "creator": 1
       }
   ]
+  ```
 
 #### POST `/api/challenges/`
-- **Description**: Create a new challenge.
-- **Permissions**:
-  - Only authenticated users can create challenges.
+- **Description**: Create a new challenge.  
+- **Permissions**: Only authenticated users can create challenges.  
 - **Request Body**:
   ```json
   {
-    "title": "New Challenge",
-    "description": "This is a new challenge.",
-    "target_amount": "120.89"
-    "is_public": true
+      "title": "New Challenge",
+      "description": "This is a new challenge.",
+      "target_amount": "120.89",
+      "is_public": true
   }
-
+  ```
 - **Response**:
   ```json
   {
-    "id": 3,
-    "title": "New Challenge",
-    "description": "This is a new challenge.",
-    "target_amount": 120.89,
-    "current_progress": null,
-    "is_public": true,
-    "creator": 1
+      "id": 3,
+      "title": "New Challenge",
+      "description": "This is a new challenge.",
+      "target_amount": 120.89,
+      "current_progress": null,
+      "is_public": true,
+      "creator": 1
   }
+  ```
 
 ### 2. Update a Challenge
-**Endpoint**: `/api/challenges/<id>/update/`  
-**Methods**: `PUT`
-
-#### PUT `/api/challenges/<id>/update/`
-- **Description**: Update an existing challenge.
+- **Endpoint**: `/api/challenges/<id>/update/`  
+- **Method**: `PUT`  
+- **Description**: Update an existing challenge.  
 - **Permissions**:
-  - Public challenges: Can only be updated by admins.
-  - Private challenges: Can only be updated by their creator.
+  - Public challenges: Can only be updated by admins.  
+  - Private challenges: Can only be updated by their creator.  
 - **Request Body**:
   ```json
   {
-    "title": "Updated Challenge Title"
+      "title": "Updated Challenge Title"
   }
-
+  ```
 - **Response**:
   ```json
   {
-    "id": 1,
-    "title": "Updated Challenge Title",
-    "description": "This is a public challenge.",
-    "target_amount": null,
-    "current_progress": null,
-    "is_public": true,
-    "reward": null,
-    "creator": 1
+      "id": 1,
+      "title": "Updated Challenge Title",
+      "description": "This is a public challenge.",
+      "target_amount": null,
+      "current_progress": null,
+      "is_public": true,
+      "reward": null,
+      "creator": 1
   }
+  ```
 
 ### 3. Delete a Challenge
-**Endpoint**: `/api/challenges/<id>/delete/`
-**Methods**: `DELETE`
-
-#### DELETE `/api/challenges/<id>/delete/`
-- **Description**: Delete an existing challenge.
+- **Endpoint**: `/api/challenges/<id>/delete/`  
+- **Method**: `DELETE`  
+- **Description**: Delete an existing challenge.  
 - **Permissions**:
-  - Public challenges: Can only be deleted by admins.
-  - Private challenges: Can only be deleted by their creator.
+  - Public challenges: Can only be deleted by admins.  
+  - Private challenges: Can only be deleted by their creator.  
 
+---
 
-## Notes
-- All tokens are JWT tokens with a 100-year lifespan
-- User info end point is temporary, it is created only to check whether jwt tokens work.
-- Only `/signup/`, `/login/`, and `/status/` endpoints are publicly accessible
+## 📝 Notes
+- All tokens are JWT tokens with a 100-year lifespan.  
+- The user info endpoint is temporary; it exists only to verify that JWT tokens work.  
+- Only `/signup/`, `/login/`, and `/status/` endpoints are publicly accessible.  
