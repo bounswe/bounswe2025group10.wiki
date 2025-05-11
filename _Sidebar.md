@@ -16,7 +16,7 @@
 - [Elicitation Questions](https://github.com/bounswe/bounswe2025group10/wiki/Project-%235-:-ZERO-WASTE-CHALLENGE#elicitation-questions)
 - [Definitions of Users/Audience](https://github.com/bounswe/bounswe2025group10/wiki/Project-%235-:-ZERO-WASTE-CHALLENGE#definition-of-users--audience)
 - [End Points](https://github.com/bounswe/bounswe2025group10/wiki/End-Points)
--[Final Milestone Report](https://github.com/bounswe/bounswe2025group10/wiki/Final-Milestone-Report)
+- [Final Milestone Report](https://github.com/bounswe/bounswe2025group10/wiki/Final-Milestone-Report)
 
 ## 👥 Members & Teams
 - [TEAMS](https://github.com/bounswe/bounswe2025group10/wiki/teams)
