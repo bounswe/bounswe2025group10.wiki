@@ -16,14 +16,15 @@ Powered by Django 4, Django REST Framework, PostgreSQL, and JWT (SimpleJWT), the
 Implemented in React Native (Expo) with Context-based auth and React Navigation, the mobile app mirrors core web flows across Home, Challenge, Community, Profile, Login, and Signup screens, syncing via the same REST API; focus is on binding live data to Challenge/Community screens.
 
 ### 1 b. Deliverable status
-| Deliverable | Status (✅/⚠️/❌) | Link / Evidence |
-|-------------|-----------------|-----------------|
-| Repository setup | ✅ | <!-- link --> |
-| Requirements document |  |  |
-| Design diagrams |  |  |
-| Implementation (MVP) |  |  |
-| Test suite & CI |  |  |
-| Documentation / Wiki |  |  |
+| Deliverable             | Status (✅/⚠️/❌) | Link / Evidence |
+|-------------------------|------------------|-----------------|
+| Repository setup        | ✅               | [GitHub Repo](https://github.com/bounswe/bounswe2025group10) |
+| Requirements document   | ✅               | [SRS Document](https://github.com/bounswe/bounswe2025group10/wiki/Project-%235-:-ZERO-WASTE-CHALLENGE#software-requirements-specification) |
+| Design diagrams         | ✅               | [Use Case Diagram](https://github.com/bounswe/bounswe2025group10/wiki/Use-Case-Diagram) |
+| Implementation (MVP)    | ✅               | [MVP Link](https://github.com/bounswe/bounswe2025group10/wiki/Project-%235-:-ZERO-WASTE-CHALLENGE#software-requirements-specification) |
+| Test suite & CI         | ⚠️               | - |
+| Documentation / Wiki    | ✅               | [Wiki Page](https://github.com/bounswe/bounswe2025group10/wiki) |
+
 
 ### 1 c. Key decisions & their assessment
 <!-- List major conventions, tools, or workflow choices (issue labels, branching model, meeting cadence, wiki structure, etc.) and briefly evaluate if they served the team well. -->
