@@ -2,8 +2,8 @@
 
 ---
 
-## 1 . Executive Summary
-### 1 a. Project snapshot & overall status
+# 1 . Executive Summary
+## 1 a. Project snapshot & overall status (WILL BE UPDATED)
 
 ### 🚀 Front-end  
 
@@ -15,7 +15,7 @@ Powered by Django 4, Django REST Framework, PostgreSQL, and JWT (SimpleJWT), the
 ### 📱 Mobile  
 Implemented in React Native (Expo) with Context-based auth and React Navigation, the mobile app mirrors core web flows across Home, Challenge, Community, Profile, Login, and Signup screens, syncing via the same REST API; focus is on binding live data to Challenge/Community screens.
 
-### 1 b. Deliverable status
+## 1 b. Deliverable status
 | Deliverable             | Status (✅/⚠️/❌) | Link / Evidence |
 |-------------------------|------------------|-----------------|
 | Repository setup        | ✅               | [GitHub Repo](https://github.com/bounswe/bounswe2025group10) |
@@ -26,15 +26,17 @@ Implemented in React Native (Expo) with Context-based auth and React Navigation,
 | Documentation / Wiki    | ✅               | [Wiki Page](https://github.com/bounswe/bounswe2025group10/wiki) |
 
 
-### 1 c. Key decisions & their assessment
+## 1 c. Key decisions & their assessment
 <!-- List major conventions, tools, or workflow choices (issue labels, branching model, meeting cadence, wiki structure, etc.) and briefly evaluate if they served the team well. -->
 
-### 1 d. Group challenges & mitigations
+
+
+## 1 d. Group challenges & mitigations
 <!-- Summarize any obstacles (technical, coordination, resource, etc.) and how the team addressed or plans to address them. -->
 
 ---
 
-## 2 . Project Plan
+# 2 . Project Plan
 > **Artifact:** [Roadmap board](https://github.com/<org>/<repo>/projects/<id>) | [Gantt (ProjectLibre)](link)
 
 | Milestone | Start → End | Owner(s) | Status |
@@ -49,7 +51,7 @@ Implemented in React Native (Expo) with Context-based auth and React Navigation,
 
 ---
 
-## 3. Team Contributions
+# 3. Team Contributions
 
 | Team Member             | Core Contributions*                                                                                                                                                                                                                                                                                                                                                                       | Evidence (PRs / lines / issues / docs)              |
 |-------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------|
@@ -68,7 +70,7 @@ Implemented in React Native (Expo) with Context-based auth and React Navigation,
 
 ---
 
-## 4 . Evaluation of Tools & Processes (Lessons Learned)
+# 4 . Evaluation of Tools & Processes (Lessons Learned)
 
 ### Front-End
 - **Tech Stack & Build:** React + Vite + TypeScript  
