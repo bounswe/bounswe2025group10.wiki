@@ -18,7 +18,7 @@ Implemented in React Native (Expo) with Context-based auth and React Navigation,
 ### 1 b. Deliverable status
 | Deliverable | Status (✅/⚠️/❌) | Link / Evidence |
 |-------------|-----------------|-----------------|
-| Repository setup | <!-- ✅ --> | <!-- link --> |
+| Repository setup | ✅ | <!-- link --> |
 | Requirements document |  |  |
 | Design diagrams |  |  |
 | Implementation (MVP) |  |  |
