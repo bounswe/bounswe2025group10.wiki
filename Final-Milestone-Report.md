@@ -103,18 +103,22 @@ Implemented in React Native (Expo) with Context-based auth and React Navigation,
 ---
 
 ### Mobile
-- **Tech Stack & Frameworks:** Flutter 3.22  
-  - *What Worked:* Single codebase for Android + iOS reduced dev cost.  
-  - *Pain Points:* Mid-semester switch Provider → Riverpod caused refactors.  
-  - *Action Items:* Freeze state-management architecture; document best practices.  
-- **Testing:** Flutter integration + golden snapshot tests  
-  - *What Worked:* Caught layout breaks after theme overhaul.  
-  - *Pain Points:* CI emulator flakiness (timeouts).  
-  - *Action Items:* Move nightly integration tests to Firebase Test Lab.  
-- **CI / CD:** GitHub Actions → Fastlane → TestFlight / Firebase App Distribution  
-  - *What Worked:* One-click beta releases to QA group.  
-  - *Pain Points:* Expired signing profiles halted a release.  
-  - *Action Items:* Automate profile renewal via Fastlane match.
+
+- **Tech Stack & Frameworks:** *React Native (Expo) with TypeScript*  
+  - **What Worked:** Leveraging Expo and TypeScript significantly accelerated the development cycle, enabling rapid prototyping and easier debugging.  
+  - **Challenges:** Working directly with bare React Native presented numerous configuration issues and led to time-consuming debugging sessions.  
+  - **Lessons Learned:** Modern frameworks like Expo, when paired with TypeScript, greatly enhance developer experience and productivity. Choosing the right abstraction layer can prevent many common pitfalls.
+
+- **Testing:** *TypeScript-based unit and component tests, supported by extensive mocking*  
+  - **What Worked:** Mocking key components and APIs helped isolate functionality and improved test reliability. TypeScript made the testing code more robust and readable.  
+  - **Challenges:** Writing and maintaining component tests was difficult, especially when dealing with CORS issues and complex component interactions.  
+  - **Lessons Learned:** Maintain close collaboration with the backend team to avoid integration surprises. Simpler test setups are often more maintainable and effective, particularly in the early stages of development.
+
+- **CI / CD Workflow:** *Emulator testing → Visual verification → Automated tests → Peer review & merge*  
+  - **What Worked:** Manual testing on emulators was invaluable for catching layout and flow issues early. Visual verification helped ensure usability across devices.  
+  - **Challenges:** Automated tests (especially component-level) often failed to provide meaningful insights during debugging, leading to wasted time.  
+  - **Lessons Learned:** For straightforward features, prioritize emulator testing and manual validation over complex automated tests. Strike a balance between automation and pragmatism to maximize efficiency.
+
 
 ---
 *(Replace entries with your real reflections and concrete next steps.)*
