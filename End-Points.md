@@ -652,7 +652,376 @@ Authorization: Bearer <access_token>
   - `403 Forbidden`: If the user is not authenticated.
 
 
----
+## 📩 Posts and Comments Endpoints
+
+### 1. Create Post
+- **URL**: `/api/posts/create/`  
+- **Method**: `POST`  
+- **Description**: A user creates a post  
+- **Headers Required**:
+    ```
+    Authorization: Bearer <access_token>
+    ```
+- **Request Body**:
+    ```json
+    {
+      "text": "This is my first post about recycling!",
+      "image": "base64_encoded_image_or_url"
+    }
+    ```
+- **Success Response** (200 OK):
+    ```json
+    {
+      "message": "Post created successfully",
+      "data": {
+        "id": 1,
+        "text": "This is my first post about recycling!",
+        "image": "path_to_image.jpg",
+        "date": "2025-05-13T14:22:31.123456Z",
+        "like_count": 0,
+        "dislike_count": 0
+      }
+    }
+    ```
+- **Error Responses**:
+  - 401 Unauthorized  
+  - 400 Bad Request  
+  - 500 Internal Server Error  
+
+### 2. Get All Posts
+- **URL**: `/api/posts/all/`  
+- **Method**: `GET`  
+- **Description**: Retrieve all posts  
+- **Success Response** (200 OK):
+    ```json
+    {
+      "message": "Posts retrieved successfully",
+      "data": [
+        {
+          "id": 3,
+          "text": "Just recycled 5kg of paper today!",
+          "image": null,
+          "date": "2025-05-13T16:30:45.123456Z",
+          "like_count": 5,
+          "dislike_count": 0,
+          "creator": "username2"
+        },
+        {
+          "id": 2,
+          "text": "Check out my recycling project",
+          "image": "path_to_image.jpg",
+          "date": "2025-05-13T15:20:10.123456Z",
+          "like_count": 10,
+          "dislike_count": 2,
+          "creator": "username1"
+        }
+      ]
+    }
+    ```
+- **Error Responses**:
+  - 500 Internal Server Error  
+
+### 3. Get Post Detail
+- **URL**: `/api/posts/<int:post_id>/`  
+- **Method**: `GET`  
+- **Description**: Retrieve all data of a post  
+- **Success Response** (200 OK):
+    ```json
+    {
+      "message": "Post retrieved successfully",
+      "data": {
+        "id": 2,
+        "text": "Check out my recycling project",
+        "image": "path_to_image.jpg",
+        "date": "2025-05-13T15:20:10.123456Z",
+        "like_count": 10,
+        "dislike_count": 2,
+        "creator": "username1",
+        "comments": [
+          {
+            "id": 1,
+            "content": "Great project!",
+            "author": "username3",
+            "date": "2025-05-13T15:25:10.123456Z"
+          }
+        ],
+        "user_reaction": "LIKE"
+      }
+    }
+    ```
+- **Error Responses**:
+  - 500 Internal Server Error  
+
+### 4. Get Current User’s Posts
+- **URL**: `/api/posts/user/`  
+- **Method**: `GET`  
+- **Description**: Retrieve all posts by the current user  
+- **Headers Required**:
+    ```
+    Authorization: Bearer <access_token>
+    ```
+- **Success Response** (200 OK):
+    ```json
+    {
+      "message": "User posts retrieved successfully",
+      "data": [
+        {
+          "id": 2,
+          "text": "Check out my recycling project",
+          "image": "path_to_image.jpg",
+          "date": "2025-05-13T15:20:10.123456Z",
+          "like_count": 10,
+          "dislike_count": 2
+        }
+      ]
+    }
+    ```
+- **Error Responses**:
+  - 401 Unauthorized  
+  - 500 Internal Server Error  
+
+### 5. Like Post
+- **URL**: `/api/posts/<int:post_id>/like/`  
+- **Method**: `POST`  
+- **Description**: A user likes a post  
+- **Headers Required**:
+    ```
+    Authorization: Bearer <access_token>
+    ```
+- **Success Response** (200 OK):
+    ```json
+    {
+      "message": "Post liked successfully",
+      "data": {
+        "post_id": 2,
+        "like_count": 11
+      }
+    }
+    ```
+- **Error Responses**:
+  - 401 Unauthorized  
+  - 500 Internal Server Error  
+
+### 6. Unlike Post
+- **URL**: `/api/posts/<int:post_id>/unlike/`  
+- **Method**: `POST`  
+- **Description**: A user unlikes a post  
+- **Headers Required**:
+    ```
+    Authorization: Bearer <access_token>
+    ```
+- **Success Response** (200 OK):
+    ```json
+    {
+      "message": "Post unliked successfully",
+      "data": {
+        "post_id": 2,
+        "like_count": 10
+      }
+    }
+    ```
+- **Error Responses**:
+  - 401 Unauthorized  
+  - 500 Internal Server Error  
+
+### 7. Dislike Post
+- **URL**: `/api/posts/<int:post_id>/dislike/`  
+- **Method**: `POST`  
+- **Description**: A user dislikes a post  
+- **Headers Required**:
+    ```
+    Authorization: Bearer <access_token>
+    ```
+- **Success Response** (200 OK):
+    ```json
+    {
+      "message": "Post disliked successfully",
+      "data": {
+        "post_id": 2,
+        "dislike_count": 1
+      }
+    }
+    ```
+- **Error Responses**:
+  - 401 Unauthorized  
+  - 500 Internal Server Error  
+
+### 8. Undislike Post
+- **URL**: `/api/posts/<int:post_id>/undislike/`  
+- **Method**: `POST`  
+- **Description**: A user undislikes a post  
+- **Headers Required**:
+    ```
+    Authorization: Bearer <access_token>
+    ```
+- **Success Response** (200 OK):
+    ```json
+    {
+      "message": "Post undisliked successfully",
+      "data": {
+        "post_id": 2,
+        "dislike_count": 0
+      }
+    }
+    ```
+- **Error Responses**:
+  - 401 Unauthorized  
+  - 500 Internal Server Error  
+
+### 9. Get User Reaction
+- **URL**: `/api/posts/<int:post_id>/reaction/`  
+- **Method**: `GET`  
+- **Description**: Get a user's reaction to a post  
+- **Headers Required**:
+    ```
+    Authorization: Bearer <access_token>
+    ```
+- **Success Response** (200 OK):
+    ```json
+    {
+      "message": "User reaction retrieved successfully",
+      "data": {
+        "reaction_type": "LIKE"
+      }
+    }
+    ```
+- **Error Responses**:
+  - 401 Unauthorized  
+  - 500 Internal Server Error  
+
+### 10. Save Post
+- **URL**: `/api/posts/<int:post_id>/save/`  
+- **Method**: `POST`  
+- **Description**: A user saves a post  
+- **Headers Required**:
+    ```
+    Authorization: Bearer <access_token>
+    ```
+- **Success Response** (200 OK):
+    ```json
+    {
+      "message": "Post saved successfully",
+      "data": {
+        "post_id": 2,
+        "date_saved": "2025-05-13T16:45:22.123456Z"
+      }
+    }
+    ```
+- **Error Responses**:
+  - 401 Unauthorized  
+  - 500 Internal Server Error  
+
+### 11. Unsave Post
+- **URL**: `/api/posts/<int:post_id>/unsave/`  
+- **Method**: `POST`  
+- **Description**: A user unsaves a post  
+- **Headers Required**:
+    ```
+    Authorization: Bearer <access_token>
+    ```
+- **Success Response** (200 OK):
+    ```json
+    {
+      "message": "Post removed from saved posts",
+      "data": {
+        "post_id": 2
+      }
+    }
+    ```
+- **Error Responses**:
+  - 401 Unauthorized  
+  - 500 Internal Server Error  
+
+### 12. Get Saved Posts
+- **URL**: `/api/posts/saved/`  
+- **Method**: `GET`  
+- **Description**: Get saved posts of a user  
+- **Headers Required**:
+    ```
+    Authorization: Bearer <access_token>
+    ```
+- **Success Response** (200 OK):
+    ```json
+    {
+      "message": "Saved posts retrieved successfully",
+      "data": [
+        {
+          "id": 3,
+          "text": "Just recycled 5kg of paper today!",
+          "image": null,
+          "date": "2025-05-13T16:30:45.123456Z",
+          "like_count": 5,
+          "dislike_count": 0,
+          "creator": "username2",
+          "date_saved": "2025-05-13T16:35:12.123456Z"
+        }
+      ]
+    }
+    ```
+- **Error Responses**:
+  - 401 Unauthorized  
+  - 500 Internal Server Error  
+
+### 13. Get Post Comments
+- **URL**: `/api/posts/<int:post_id>/comments/`  
+- **Method**: `GET`  
+- **Description**: Get a specific post's comments  
+- **Success Response** (200 OK):
+    ```json
+    {
+      "message": "Comments retrieved successfully",
+      "data": [
+        {
+          "id": 1,
+          "content": "Great project!",
+          "author": "username3",
+          "date": "2025-05-13T15:25:10.123456Z"
+        },
+        {
+          "id": 2,
+          "content": "I'm inspired to start recycling too!",
+          "author": "username4",
+          "date": "2025-05-13T15:30:22.123456Z"
+        }
+      ]
+    }
+    ```
+- **Error Responses**:
+  - 500 Internal Server Error  
+
+### 14. Create Comment
+- **URL**: `/api/posts/<int:post_id>/comments/create/`  
+- **Method**: `POST`  
+- **Description**: A user creates a comment on a post  
+- **Headers Required**:
+    ```
+    Authorization: Bearer <access_token>
+    ```
+- **Request Body**:
+    ```json
+    {
+      "content": "This is my comment on your post!"
+    }
+    ```
+- **Success Response** (200 OK):
+    ```json
+    {
+      "message": "Comment created successfully",
+      "data": {
+        "id": 3,
+        "content": "This is my comment on your post!",
+        "post": 2,
+        "author": "username5",
+        "date": "2025-05-13T17:05:30.123456Z"
+      }
+    }
+    ```
+- **Error Responses**:
+  - 400 Bad Request  
+  - 401 Unauthorized  
+  - 500 Internal Server Error  
+
+
 
 ## 📝 Notes
 - All tokens are JWT tokens with a 100-year lifespan.  
