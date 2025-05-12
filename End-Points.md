@@ -131,7 +131,7 @@ https://134-209-253-215.sslip.io
 
 ## 🔧 Tips & Waste Endpoints
 
-### 6. Get Most Recent 3 Tips
+### 1. Get Most Recent 3 Tips
 - **URL**: `/api/tips`  
 - **Method**: `GET`  
 - **Description**: Gets the most recent 3 tips from database  
@@ -163,7 +163,7 @@ https://134-209-253-215.sslip.io
   ```
 - **Error Response** (500 Internal Server Error)
 
-### 7. Create Waste
+### 2. Create Waste
 - **URL**: `/api/waste/`  
 - **Method**: `POST`  
 - **Description**: Creates a waste entry for the user  
@@ -194,7 +194,7 @@ https://134-209-253-215.sslip.io
   - 401 Unauthorized  
   - 500 Internal Server Error  
 
-### 8. Get Wastes for Chart
+### 3. Get Wastes for Chart
 - **URL**: `/api/waste/get`  
 - **Method**: `GET`  
 - **Description**: Gets the total recycled waste for user  
@@ -226,7 +226,7 @@ https://134-209-253-215.sslip.io
   - 401 Unauthorized  
   - 500 Internal Server Error  
 
-### 9. Get Waste Leaderboard
+### 4. Get Waste Leaderboard
 - **URL**: `/api/waste/leaderboard/`  
 - **Method**: `GET`  
 - **Description**: Retrieve top 10 users with the most points  
@@ -248,6 +248,171 @@ https://134-209-253-215.sslip.io
   }
   ```
 - **Error Response** (500 Internal Server Error)
+
+### 5. Get All Tips
+- **URL**: `api/tips/all/`  
+- **Method**: `GET`  
+- **Description**: Retreive all tips  
+- **Success Response** (200 OK):
+  ```json
+  {
+      'message': 'Tips retrieved successfully',
+      "data": [
+	{
+			"id": 2,
+			"title": "Water Conservation",
+			"description": "Turn off the tap while brushing your teeth. This simple action can save up to 8 gallons of water per day!",
+			"like_count": 38,
+			"dislike_count": 1
+		},
+		{
+			"id": 1,
+			"title": "Reusable Shopping Bags",
+			"description": "Bring your own reusable bags when shopping to reduce plastic waste. Keep them in your car or by the door so you don't forget them!",
+			"like_count": 42,
+			"dislike_count": 2
+		}
+	] 
+  }
+  ```
+
+### 6. Create Tip
+- **URL**: `/api/tips/create/`  
+- **Method**: `POST`  
+- **Description**: A user creates a tip
+- **Headers Required**:
+```
+Authorization: Bearer <access_token>
+```
+- **Request Body**:
+  ```json
+  {
+    "title": "Eco-friendly Transportation",
+    "description": "Use public transportation, bike, or walk whenever possible to reduce carbon emissions."
+}
+  ```
+- **Success Response** (200 OK):
+  ```json
+  {
+    "message": "Tip created successfully",
+    "data": {
+        "id": 6,
+        "title": "Eco-friendly Transportation",
+        "description": "Use public transportation, bike, or walk whenever possible to reduce carbon emissions.",
+        "like_count": 0,
+        "dislike_count": 0
+    }
+}
+  ```
+- **Error Responses**:
+ * 401 Unauthorized
+ * 400 Bad Request
+ * 500 Internal Server Error
+
+### 7. Like Tip
+- **URL**: `api/tips/<int:tip_id>/like/`  
+- **Method**: `POST`  
+- **Description**: A user likes a tip
+- **Headers Required**:
+```
+Authorization: Bearer <access_token>
+```
+- **Success Response** (200 OK):
+  ```json
+  {
+    "message": "Tip liked successfully",
+    "data": {
+        "id": 5,
+        "title": "Repair Items",
+        "description": "Fix and repair items when possible instead of replacing them.",
+        "like_count": 1,
+        "dislike_count": 0
+    }
+}
+  ```
+- **Error Responses**:
+ * 401 Unauthorized
+ * 400 Bad Request
+ * 500 Internal Server Error
+
+### 8. Unlike Tip
+- **URL**: `api/tips/<int:tip_id>/unlike/`  
+- **Method**: `POST`  
+- **Description**: A user unlikes a tip
+- **Headers Required**:
+```
+Authorization: Bearer <access_token>
+```
+- **Success Response** (200 OK):
+  ```json
+  {
+    "message": "Tip unliked successfully",
+    "data": {
+        "id": 5,
+        "title": "Repair Items",
+        "description": "Fix and repair items when possible instead of replacing them.",
+        "like_count": 0,
+        "dislike_count": 0
+    }
+}
+  ```
+- **Error Responses**:
+ * 401 Unauthorized
+ * 400 Bad Request
+ * 500 Internal Server Error
+
+### 9. Dislike Tip
+- **URL**: `api/tips/<int:tip_id>/dislike/`  
+- **Method**: `POST`  
+- **Description**: A user dislikes a tip
+- **Headers Required**:
+```
+Authorization: Bearer <access_token>
+```
+- **Success Response** (200 OK):
+  ```json
+  {
+    "message": "Tip disliked successfully",
+    "data": {
+        "id": 5,
+        "title": "Repair Items",
+        "description": "Fix and repair items when possible instead of replacing them.",
+        "like_count": 0,
+        "dislike_count": 0
+    }
+}
+  ```
+- **Error Responses**:
+ * 401 Unauthorized
+ * 400 Bad Request
+ * 500 Internal Server Error
+
+
+### 10. Undislike Tip
+- **URL**: `api/tips/<int:tip_id>/unlike/`  
+- **Method**: `POST`  
+- **Description**: A user undislikes a tip
+- **Headers Required**:
+```
+Authorization: Bearer <access_token>
+```
+- **Success Response** (200 OK):
+  ```json
+  {
+    "message": "Tip undisliked successfully",
+    "data": {
+        "id": 5,
+        "title": "Repair Items",
+        "description": "Fix and repair items when possible instead of replacing them.",
+        "like_count": 0,
+        "dislike_count": 0
+    }
+}
+  ```
+- **Error Responses**:
+ * 401 Unauthorized
+ * 400 Bad Request
+ * 500 Internal Server Error
 
 ---
 
