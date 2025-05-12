@@ -48,20 +48,20 @@ Implemented in React Native (Expo) with Context-based auth and React Navigation,
 
 ---
 
-## 3 . Team Contributions
+## 3. Team Contributions
 
-| Team Member | Core Contributions* | Evidence (PRs / lines / issues / docs) |
-|-------------|---------------------|----------------------------------------|
-| **Eren Akçin** | <!-- Bullet list: each item = one concrete, verifiable contribution --> | <!-- Links to PRs, commits, files, or issue comments --> |
-| **Mustafa Ocak** |  |  |
-| **Samed Kızılhan** |  |  |
-| **Başar Temiz** |  |  |
-| **Umut Şendağ** |  |  |
-| **Ceyda İrem Irwin** |  |  |
-| **Bora Toprak Temir** |  |  |
-| **Berkay Ak** |  |  |
-| **Cenk Yilmaz** |  |  |
-| **Mert Kirman** |  |  |
+| Team Member             | Core Contributions*                                                                                                                                                                                                                                                                                                                                                                       | Evidence (PRs / lines / issues / docs)              |
+|-------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------|
+| **Eren Akçin**          |                                                                                                                                                                                                                                                                                                                                                                                            |                                                      |
+| **Mustafa Ocak**        |                                                                                                                                                                                                                                                                                                                                                                                            |                                                      |
+| **Samed Kızılhan**      |                                                                                                                                                                                                                                                                                                                                                                                            |                                                      |
+| **Başar Temiz**         | - Developed **Admin Panel**, **User Panel**, and **Comment Panel** for managing system entities.<br>- Implemented **Login and Sign-Up** logic with token-based authentication and form validation.<br>- Acted as **team leader** by organizing meetings, assigning group responsibilities, and delegating tasks to individuals.<br>- Designed and implemented the **One-Second Diagram** and **Use-Case Diagram**. | PRs: #87, #136, #120 <br>Docs for sequence diagrams: `https://github.com/bounswe/bounswe2025group10/issues/92`   |
+| **Umut Şendağ**         |                                                                                                                                                                                                                                                                                                                                                                                            |                                                      |
+| **Ceyda İrem Irwin**    |                                                                                                                                                                                                                                                                                                                                                                                            |                                                      |
+| **Bora Toprak Temir**   |                                                                                                                                                                                                                                                                                                                                                                                            |                                                      |
+| **Berkay Ak**           |                                                                                                                                                                                                                                                                                                                                                                                            |                                                      |
+| **Cenk Yilmaz**         |                                                                                                                                                                                                                                                                                                                                                                                            |                                                      |
+| **Mert Kirman**         |                                                                                                                                                                                                                                                                                                                                                                                            |                                                      |
 
 \* *Only list contributions that can be verified directly in the repository or project board. Use deep-links to specific lines when citing code.*
 
