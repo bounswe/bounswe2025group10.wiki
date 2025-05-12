@@ -444,6 +444,49 @@ https://134-209-253-215.sslip.io
   - Public challenges: Can only be deleted by admins.  
   - Private challenges: Can only be deleted by their creator.  
 
+### 4. Participate in a Challenge
+- **Endpoint**: `/api/challenges/participate/`  
+- **Method**: `POST`  
+- **Description**: Allow a user to participate in a challenge.
+- **Permissions**:
+  - Only authenticated users can participate in challenges.
+  - Users can only join public challenges or their own private challenges.
+- **Request Body**:
+  ```json
+  {
+    "challenge": 1
+  }
+  ```
+- **Response**:
+  ```json
+  {
+    "challenge": 1,
+    "joined_date": "2025-05-12T12:34:56Z"
+  }
+  ```
+- **Error Responses**:
+  - `400 Bad Request`: If the user tries to join a private challenge they don't own or if they are already participating.
+  - `403 Forbidden`: If the user is not authenticated.
+
+### 5. View Enrolled Challenges
+- **Endpoint**: `/api/challenges/enrolled/`  
+- **Method**: `GET`  
+- **Description**: Retrieve a list of challenges the user is currently enrolled in.
+- **Permissions**:
+  - Only authenticated users can view their enrolled challenges.
+- **Response**:
+  ```json
+  [
+    {
+      "challenge": 1,
+      "joined_date": "2025-05-12T12:34:56Z"
+    }
+  ]
+  ```
+- **Error Responses**:
+  - `403 Forbidden`: If the user is not authenticated.
+
+
 ---
 
 ## 📝 Notes
