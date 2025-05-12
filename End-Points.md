@@ -416,10 +416,52 @@ Authorization: Bearer <access_token>
 
 ---
 
-## 🛠️ Admin Panel: Report Moderation API
+## Report System: Posting and Moderation API
 
-> **Authentication required:** All endpoints require admin privileges.  
-> Use `Authorization: Bearer <access_token>` in the request headers.
+> **Authentication required:** All users can post reports, but post moderation endpoints require admin privileges.  
+> Use `Authorization: Bearer <access_token>` in the request headers for admin endpoints.
+
+### POST `/api/<string:content_type>/<int:object_id>/report/`
+
+- **Description:** Submit a report for a specific media item (post, comment, challenge, or tip).  
+- **Authentication required:** No. All users can submit reports.  
+- **Path Parameters**:
+  - `content_type` (string): Type of the content to report. Valid values: `post`, `comment`, `challenge`, `tip`
+  - `object_id` (int): ID of the specific media item to report
+
+- **Request Body**:
+  ```json
+  {
+      "reason": "INAPPROPRIATE",  // or "SPAM", "HARASSMENT", etc.
+      "description": "This content violates community guidelines."
+  }
+  ```
+
+- **Fields**:
+  - `reason` (string, required): Predefined reason for reporting. Allowed values: `SPAM`, `INAPPROPRIATE`, `OTHER`
+  - `description` (string, optional): Additional information or context provided by the user
+
+- **Success Response** (201 Created):
+  ```json
+  {
+      "detail": "Report submitted successfully.",
+      "report_id": 15
+  }
+  ```
+
+- **Error Responses**:
+  - (400 Bad Request):
+    ```json
+    {
+        "detail": "Invalid content type."
+    }
+    ```
+  - (404 Not Found):
+    ```json
+    {
+        "detail": "Content not found."
+    }
+    ```
 
 ### GET `/api/admin/reports/`
 - **Description:** Retrieve a paginated list of all reported media (posts, comments, challenges, tips).  
