@@ -103,31 +103,297 @@ https://134-209-253-215.sslip.io
       "detail": "Authentication credentials were not provided."
   }
   ```
+## Upload Profile Picture
 
-### 5. Upload Profile Picture (Protected)
-- **URL**: `/me/profile-picture/`  
-- **Method**: `POST`  
-- **Description**: Upload or update the authenticated user's profile picture  
-- **Headers Required**:
-  ```
-  Authorization: Bearer <access_token>
-  ```
-- **Request Body**: multipart/form-data with:
-  - `profile_picture`: image file
-- **Success Response** (200 OK):
+**Endpoint**
+
+```
+POST /api/profile/profile-picture/
+```
+
+**Permissions**
+Any authenticated user.
+
+**Headers**
+
+```http
+Authorization: Token <your_token>
+Content-Type: multipart/form-data
+```
+
+**Request**
+
+| Field | Type | Required | Description              |
+| ----- | ---- | -------- | ------------------------ |
+| image | file | yes      | JPEG/PNG image to upload |
+
+**Success Response**
+
+* **Status**: `200 OK`
+* **Body**:
+
   ```json
   {
-      "message": "Profile picture uploaded successfully",
-      "data": {
-          "url": "https://134-209-253-215.sslip.io/media/profile_pictures/user1.jpg"
-      }
+    "message": "Profile picture uploaded successfully.",
+    "url": "/media/users/123/profile.jpg"
   }
   ```
-- **Error Responses**  
-  - 401 Unauthorized  
-  - 400 Bad Request  
+
+**Error Responses**
+
+* `400 Bad Request` – missing file or invalid type
+
+  ```json
+  { "error": "No image file provided" }
+  ```
+
+  ```json
+  { "error": "Invalid file type. Only JPEG and PNG files are allowed." }
+  ```
 
 ---
+
+## Get or Update User Bio
+
+### GET user bio
+
+**Endpoint**
+
+```
+GET /api/profile/<username>/bio/
+```
+
+**Permissions**
+Public.
+
+**Response**
+
+* **Status**: `200 OK`
+
+* **Body**:
+
+  ```json
+  {
+    "username": "johndoe",
+    "bio": "Lifelong learner and backend dev."
+  }
+  ```
+
+* **404 Not Found**
+
+  ```json
+  { "error": "User not found." }
+  ```
+
+---
+
+### PUT update bio
+
+**Endpoint**
+
+```
+PUT /api/profile/<username>/bio/
+```
+
+**Permissions**
+Must be the authenticated owner.
+
+**Headers**
+
+```http
+Authorization: Token <your_token>
+Content-Type: application/json
+```
+
+**Request Body**
+
+```json
+{
+  "bio": "New bio text goes here."
+}
+```
+
+**Success Response**
+
+* **Status**: `200 OK`
+* **Body**:
+
+  ```json
+  {
+    "message": "Bio updated successfully.",
+    "bio": "New bio text goes here."
+  }
+  ```
+
+**Error Responses**
+
+* `401 Unauthorized`
+
+  ```json
+  { "error": "Authentication required." }
+  ```
+* `403 Forbidden`
+
+  ```json
+  { "error": "Permission denied." }
+  ```
+* `400 Bad Request`
+
+  ```json
+  { "error": "No bio provided." }
+  ```
+* `404 Not Found`
+
+  ```json
+  { "error": "User not found." }
+  ```
+
+---
+
+## Download Public Profile Picture
+
+**Endpoint**
+
+```
+GET /api/profile/<username>/picture/
+```
+
+**Permissions**
+Public.
+
+**Response**
+
+* **Status**: `200 OK`
+
+* **Headers**:
+
+  * `Content-Type: image/jpeg` (or determined MIME type)
+  * `Content-Disposition: attachment; filename="profile.jpg"`
+
+* **404 Not Found**
+
+  ```json
+  { "error": "User not found." }
+  ```
+
+  ```json
+  { "error": "No profile picture found." }
+  ```
+
+  ```json
+  { "error": "Profile picture not found on server." }
+  ```
+
+
+## 👤 User Profile Endpoints
+
+### 6. Get or Update User Bio
+- **URL**  
+  - `GET  /api/profile/<username>/bio/`  
+  - `PUT  /api/profile/<username>/bio/`
+- **Permissions**  
+  - `GET`: Public  
+  - `PUT`: Owner only (authenticated user must match `<username>`)
+- **Headers (for PUT only)**  
+```
+
+Authorization: Bearer \<access\_token>
+
+````
+- **Path Parameters**  
+| Name      | Type   | Description                        |
+|-----------|--------|------------------------------------|
+| `username`| string | The username whose bio to fetch or update |
+- **Request Body (PUT)**  
+```json
+{
+    "bio": "Your new bio text here"
+}
+````
+
+* **Success Responses**
+
+  * **GET** (200 OK)
+
+    ```json
+    {
+      "username": "alice",
+      "bio": "Loves hiking and Python."
+    }
+    ```
+  * **PUT** (200 OK)
+
+    ```json
+    {
+      "message": "Bio updated successfully.",
+      "bio": "Loves hiking and Python."
+    }
+    ```
+* **Error Responses**
+
+  * 400 Bad Request
+
+    ```json
+    { "error": "No bio provided." }
+    ```
+  * 401 Unauthorized
+
+    ```json
+    { "error": "Authentication required." }
+    ```
+  * 403 Forbidden
+
+    ```json
+    { "error": "Permission denied." }
+    ```
+  * 404 Not Found
+
+    ```json
+    { "error": "User not found." }
+    ```
+
+---
+
+### 7. Download Public Profile Picture
+
+* **URL**
+  `GET  /api/profile/<username>/picture/`
+* **Permissions**
+  Public
+* **Path Parameters**
+
+  | Name       | Type   | Description                            |
+  | ---------- | ------ | -------------------------------------- |
+  | `username` | string | The username whose picture to download |
+* **Success Response** (200 OK)
+  Streams back the image file with headers:
+
+  ```
+  Content-Type: <image mime-type>
+  Content-Disposition: attachment; filename="<original_filename>"
+  ```
+* **Error Responses**
+
+  * 404 Not Found
+
+    ```json
+    { "error": "User not found." }
+    ```
+
+    ```json
+    { "error": "No profile picture found." }
+    ```
+
+    ```json
+    { "error": "Profile picture not found on server." }
+    ```
+
+```
+
+---
+
+
+
 
 ## 🔧 Tips & Waste Endpoints
 
