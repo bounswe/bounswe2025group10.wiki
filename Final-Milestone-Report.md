@@ -26,8 +26,22 @@ Implemented in React Native (Expo) with Context-based auth and React Navigation,
 | Documentation / Wiki    | ✅               | [Wiki Page](https://github.com/bounswe/bounswe2025group10/wiki) |
 
 
-## 1 c. Key decisions & their assessment
+## 1 c. Key decisions & their assessment (TO BE COMPLETED)
 <!-- List major conventions, tools, or workflow choices (issue labels, branching model, meeting cadence, wiki structure, etc.) and briefly evaluate if they served the team well. -->
+
+### Issue Conventions:
+
+### Meeting Plan:
+
+We considered two primary options for our meeting cadence:
+
+1. **Weekly fixed meetings**: Regular meetings scheduled at a consistent day and time each week.
+2. **Flexible weekly meetings**: Meetings scheduled dynamically based on team availability and immediate project needs, while ensuring at least one meeting occurs per week without exception.
+
+After careful consideration, we chose **flexible weekly meetings**. Our rationale was informed by our experiences in previous terms, where workloads fluctuated significantly—some days requiring intense collaborative focus, while others were comparatively lighter. A flexible schedule would in theory allow us to adapt effectively to these varying demands, mitigating situations where multiple people would be unable to attend because of a tight deadline. To ensure consistency and maintain regular communication, we strictly enforced the rule of having at least one meeting per week, no matter if the week was relatively light or intense.
+
+Overall, we think this decision helped in times of unprecedented events we lived through this semester, and we never had the problem of being unable to find a time slot that was inconvenient for all members. Even though we had attendance problems in some meetings, it is highly unclear if a fixed meeting schedule would help with this problem, since this is a problem that occurs in every group at some point. All things considered, we can say that this was a good decision for the requirements of this semester.
+
 
 
 
