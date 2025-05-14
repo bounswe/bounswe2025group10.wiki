@@ -100,8 +100,9 @@ _06.2024 - 08.2024_
 
 ## Week 12
 
-- Preparing for the demo as one of the demonstrators
-- Reviewed multiple PR's
+- Prepared for the demo with Basar and Murat as one of the demonstrators
+- Reviewed multiple PR's (Exact list will be given in the milestone report. As github doesn't allow filtering PR's by reviewer, I can't give a single link)
 - Dealt with urgent bug fixing of backend features
-- Finalized the backend requirements completely, will help frontend for their remaining missing functionalities until the demo.
+- Helped frontend and mobile teams for using the API through whatsapp team communication channels
+- Finalized the backend requirements completely, some can be seen in [PRs](https://github.com/bounswe/bounswe2025group10/pulls?q=is%3Apr+author%3AToprakTemir+is%3Aclosed) and [issues](https://github.com/bounswe/bounswe2025group10/issues?q=is%3Aissue%20state%3Aclosed%20assignee%3AToprakTemir).
 
