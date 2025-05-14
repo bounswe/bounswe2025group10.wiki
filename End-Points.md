@@ -388,7 +388,6 @@ Authorization: Bearer \<access\_token>
     { "error": "Profile picture not found on server." }
     ```
 
-```
 
 ---
 
