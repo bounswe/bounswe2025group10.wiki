@@ -93,6 +93,7 @@ https://134-209-253-215.sslip.io
 - **Success Response** (200 OK):
   ```json
   {
+	  "id": 2,
       "username": "testuser",
       "is_authenticated": true
   }
@@ -409,19 +410,26 @@ Authorization: Bearer \<access\_token>
               "id": 5,
               "text": "Fix and repair items when possible instead of replacing them.",
               "like_count": 0,
-              "dislike_count": 0
+              "dislike_count": 0,
+              "is_user_liked": false,
+			"is_user_disliked": false
+              
           },
           {
               "id": 4,
               "text": "Donate or sell items you no longer need instead of throwing them away.",
               "like_count": 0,
-              "dislike_count": 0
+              "dislike_count": 0,
+              "is_user_liked": false,
+			"is_user_disliked": false
           },
           {
               "id": 3,
               "text": "Choose products with minimal packaging or recyclable packaging when shopping.",
               "like_count": 0,
-              "dislike_count": 0
+              "dislike_count": 0,
+              "is_user_liked": false,
+			"is_user_disliked": false
           }
       ]
   }
@@ -517,7 +525,7 @@ Authorization: Bearer \<access\_token>
 ### 5. Get All Tips
 - **URL**: `api/tips/all/`  
 - **Method**: `GET`  
-- **Description**: Retreive all tips  
+- **Description**: Retreive all tips  and if the current user liked or disliked the tips
 - **Success Response** (200 OK):
   ```json
   {
@@ -528,7 +536,10 @@ Authorization: Bearer \<access\_token>
 			"title": "Water Conservation",
 			"description": "Turn off the tap while brushing your teeth. This simple action can save up to 8 gallons of water per day!",
 			"like_count": 38,
-			"dislike_count": 1
+			"dislike_count": 1,
+			"is_user_liked": true,
+			"is_user_disliked": false
+			
 		},
 		{
 			"id": 1,
@@ -536,6 +547,8 @@ Authorization: Bearer \<access\_token>
 			"description": "Bring your own reusable bags when shopping to reduce plastic waste. Keep them in your car or by the door so you don't forget them!",
 			"like_count": 42,
 			"dislike_count": 2
+			"is_user_liked": false,
+			"is_user_disliked": true
 		}
 	] 
   }
@@ -591,7 +604,9 @@ Authorization: Bearer <access_token>
         "title": "Repair Items",
         "description": "Fix and repair items when possible instead of replacing them.",
         "like_count": 1,
-        "dislike_count": 0
+        "dislike_count": 0,
+        "is_user_liked": true,
+		"is_user_disliked": false,
     }
 }
   ```
@@ -599,34 +614,13 @@ Authorization: Bearer <access_token>
  * 401 Unauthorized
  * 400 Bad Request
  * 500 Internal Server Error
-
-### 8. Unlike Tip
-- **URL**: `api/tips/<int:tip_id>/unlike/`  
-- **Method**: `POST`  
-- **Description**: A user unlikes a tip
-- **Headers Required**:
-```
-Authorization: Bearer <access_token>
-```
-- **Success Response** (200 OK):
-  ```json
-  {
-    "message": "Tip unliked successfully",
-    "data": {
-        "id": 5,
-        "title": "Repair Items",
-        "description": "Fix and repair items when possible instead of replacing them.",
-        "like_count": 0,
-        "dislike_count": 0
-    }
-}
   ```
 - **Error Responses**:
  * 401 Unauthorized
  * 400 Bad Request
  * 500 Internal Server Error
 
-### 9. Dislike Tip
+### 8. Dislike Tip
 - **URL**: `api/tips/<int:tip_id>/dislike/`  
 - **Method**: `POST`  
 - **Description**: A user dislikes a tip
@@ -643,7 +637,9 @@ Authorization: Bearer <access_token>
         "title": "Repair Items",
         "description": "Fix and repair items when possible instead of replacing them.",
         "like_count": 0,
-        "dislike_count": 0
+        "dislike_count": 1,
+        "is_user_liked": false,
+		"is_user_disliked": true
     }
 }
   ```
@@ -652,34 +648,6 @@ Authorization: Bearer <access_token>
  * 400 Bad Request
  * 500 Internal Server Error
 
-
-### 10. Undislike Tip
-- **URL**: `api/tips/<int:tip_id>/unlike/`  
-- **Method**: `POST`  
-- **Description**: A user undislikes a tip
-- **Headers Required**:
-```
-Authorization: Bearer <access_token>
-```
-- **Success Response** (200 OK):
-  ```json
-  {
-    "message": "Tip undisliked successfully",
-    "data": {
-        "id": 5,
-        "title": "Repair Items",
-        "description": "Fix and repair items when possible instead of replacing them.",
-        "like_count": 0,
-        "dislike_count": 0
-    }
-}
-  ```
-- **Error Responses**:
- * 401 Unauthorized
- * 400 Bad Request
- * 500 Internal Server Error
-
----
 
 ## Report System: Posting and Moderation API
 
