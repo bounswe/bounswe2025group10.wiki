@@ -17,6 +17,7 @@
 - [Definitions of Users/Audience](https://github.com/bounswe/bounswe2025group10/wiki/Project-%235-:-ZERO-WASTE-CHALLENGE#definition-of-users--audience)
 - [API Documentation](https://github.com/bounswe/bounswe2025group10/wiki/End-Points)
 - [Mock Data Creation for Development and Testing](https://github.com/bounswe/bounswe2025group10/wiki/mock-data-creation)
+- [Entry to Cloud Database](https://github.com/bounswe/bounswe2025group10/wiki/Cloud-Entry-Guide)
 - [Final Milestone Report](https://github.com/bounswe/bounswe2025group10/wiki/Final-Milestone-Report)
 
 ## 👥 Members & Teams
