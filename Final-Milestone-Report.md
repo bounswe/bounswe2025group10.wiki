@@ -21,7 +21,7 @@ Implemented in React Native (Expo) with Context-based auth and React Navigation,
 | Repository setup        | ✅               | [GitHub Repo](https://github.com/bounswe/bounswe2025group10) |
 | Requirements document   | ✅               | [SRS Document](https://github.com/bounswe/bounswe2025group10/wiki/Project-%235-:-ZERO-WASTE-CHALLENGE#software-requirements-specification) |
 | Design diagrams         | ✅               | [Use Case Diagram](https://github.com/bounswe/bounswe2025group10/wiki/Use-Case-Diagram) |
-| Implementation (MVP)    | ✅               | [MVP Link](https://github.com/bounswe/bounswe2025group10/wiki/Project-%235-:-ZERO-WASTE-CHALLENGE#software-requirements-specification) |
+| Implementation (MVP)    | ✅               | [MVP Link](https://zero-waste-l6jws575c-basars-projects-58c905f6.vercel.app) |
 | Test suite & CI         | ⚠️               | - |
 | Documentation / Wiki    | ✅               | [Wiki Page](https://github.com/bounswe/bounswe2025group10/wiki) |
 
