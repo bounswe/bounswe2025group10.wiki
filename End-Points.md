@@ -1224,6 +1224,86 @@ Authorization: Bearer <access_token>
   - 401 Unauthorized  
   - 500 Internal Server Error  
 
+## Achievement End Points
+ 
+### 1. Get Current User's Achievements
+- **URL**: `api/achievements/`  
+- **Method**: `GET`  
+- **Description**: Get current user's achievements  
+- **Headers Required**:
+    ```
+    Authorization: Bearer <access_token>
+    ```
+- **Success Response** (200 OK):
+    ```json
+    {
+  "message": "User achievements retrieved successfully",
+  "data": {
+    "username": "current_username",
+    "achievements": [
+      {
+        "id": 1,
+        "achievement": {
+          "id": 1,
+          "title": "Recycling Champion",
+          "description": "Recycled over 10kg of waste",
+          "icon": "recycling_icon.png"
+        },
+        "earned_at": "2025-05-14T22:26:20Z"
+      },
+      {
+        "id": 2,
+        "achievement": {
+          "id": 2,
+          "title": "Earth Saver",
+          "description": "Completed first challenge",
+          "icon": "earth_icon.png"
+        },
+        "earned_at": "2025-05-10T15:30:45Z"
+      }
+    ]
+  }
+}
+    ```
+- **Error Responses**:
+  - 400 Bad Request  
+  - 401 Unauthorized  
+  - 500 Internal Server Error 
+
+### 2. Get a Specific User's Achievements
+- **URL**: `api/achievements/<str:username>/`  
+- **Method**: `GET`  
+- **Description**: Get a user's achievements  
+- **Headers Required**:
+    ```
+    Authorization: Bearer <access_token>
+    ```
+- **Success Response** (200 OK):
+    ```json
+    {
+  "message": "User achievements retrieved successfully",
+  "data": {
+    "username": "requested_username",
+    "achievements": [
+      {
+        "id": 3,
+        "achievement": {
+          "id": 3,
+          "title": "Paper Saver",
+          "description": "Recycled over 5kg of paper",
+          "icon": "paper_icon.png"
+        },
+        "earned_at": "2025-05-12T14:20:10Z"
+      }
+    ]
+  }
+}
+    ```
+- **Error Responses**:
+  - 400 Bad Request  
+  - 401 Unauthorized  
+  - 500 Internal Server Error 
+
 ## 🎯 Trivia API
 
 ### 1. Get a Random Trivia Question
@@ -1258,10 +1338,14 @@ Authorization: Bearer <access_token>
   }
   ```
 
+
+
 ### ❗ Notes
 - You can call this endpoint periodically to display a rotating trivia card in the UI.
 - The data is fetched live from [Open Trivia DB](https://opentdb.com/).
 - In the future, user interaction (answer selection, scoring) may be added.
+
+
 
 
 ## 📝 Notes
