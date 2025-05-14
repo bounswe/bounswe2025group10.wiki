@@ -1224,6 +1224,44 @@ Authorization: Bearer <access_token>
   - 401 Unauthorized  
   - 500 Internal Server Error  
 
+## 🎯 Trivia API
+
+### 1. Get a Random Trivia Question
+- **URL**: `/trivia/`  
+- **Method**: `GET`  
+- **Description**: Fetches a random trivia question from the Open Trivia DB and returns it to the frontend.
+
+- **Headers Required**:
+  ```
+  Authorization: Bearer <access_token>
+  ```
+
+- **Success Response** (200 OK):
+  ```
+  {
+      "question": "What does CPU stand for?",
+      "correct_answer": "Central Processing Unit",
+      "incorrect_answers": [
+          "Central Process Unit",
+          "Computer Personal Unit",
+          "Central Processor Unit"
+      ],
+      "category": "Science: Computers",
+      "difficulty": "easy"
+  }
+  ```
+
+- **Error Response** (503 Service Unavailable):
+  ```
+  {
+      "error": "Failed to fetch trivia question."
+  }
+  ```
+
+### ❗ Notes
+- You can call this endpoint periodically to display a rotating trivia card in the UI.
+- The data is fetched live from [Open Trivia DB](https://opentdb.com/).
+- In the future, user interaction (answer selection, scoring) may be added.
 
 
 ## 📝 Notes
