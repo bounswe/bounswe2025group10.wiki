@@ -82,7 +82,7 @@ _06.2024 - 08.2024_
 - Attended weekly meeting, discussed milestone roadmap and final cleanup tasks before implementation 
 - Held 2 extra meetings to reorganize and fix inconsistencies / duplicate points in the [Software Requirements Specifications](https://github.com/bounswe/bounswe2025group10/wiki/Project-%235-:-ZERO-WASTE-CHALLENGE#software-requirements-specification) page with Samed and Umut.
 
-# Week 10
+## Week 10
 
 - Worked on first soft milestone, preparing user registration and sign in features
 - Designed the database structure of the project in SQL, later to be translated into django through automatic parsing feature of django.
@@ -90,7 +90,7 @@ _06.2024 - 08.2024_
 - Worked with Umut to learn django user functionalities together
 - Attended weekly meeting
 
-# Week 11
+## Week 11
 
 - Translated and finalized our whole database structure in django
 - Written unit tests to make backend branch ready to be merged with main branch, they were out of sync because of untested features.
@@ -98,7 +98,7 @@ _06.2024 - 08.2024_
 - Implemented admin panel API for fetching and acting on user reports
 - Written a mock data creation command as a Django Command for allowing frontend and mobile teams working with visible data, which helped both development and integration testing.
 
-# Week 12
+## Week 12
 
 - Preparing for the demo as one of the demonstrators
 - Reviewed multiple PR's
