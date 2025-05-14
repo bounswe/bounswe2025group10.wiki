@@ -1,4 +1,5 @@
 
+
 # API Endpoints Documentation
 
 **Base URL:**  
@@ -93,7 +94,7 @@ https://134-209-253-215.sslip.io
 - **Success Response** (200 OK):
   ```json
   {
-	  "id": 2,
+      "id": 2,
       "username": "testuser",
       "is_authenticated": true
   }
@@ -104,6 +105,7 @@ https://134-209-253-215.sslip.io
       "detail": "Authentication credentials were not provided."
   }
   ```
+
 ## Upload Profile Picture
 
 **Endpoint**
@@ -112,7 +114,7 @@ https://134-209-253-215.sslip.io
 POST /api/profile/profile-picture/
 ```
 
-**Permissions**
+**Permissions**  
 Any authenticated user.
 
 **Headers**
@@ -130,9 +132,8 @@ Content-Type: multipart/form-data
 
 **Success Response**
 
-* **Status**: `200 OK`
+* **Status**: `200 OK`  
 * **Body**:
-
   ```json
   {
     "message": "Profile picture uploaded successfully.",
@@ -143,16 +144,12 @@ Content-Type: multipart/form-data
 **Error Responses**
 
 * `400 Bad Request` – missing file or invalid type
-
   ```json
   { "error": "No image file provided" }
   ```
-
   ```json
   { "error": "Invalid file type. Only JPEG and PNG files are allowed." }
   ```
-
----
 
 ## Get or Update User Bio
 
@@ -164,29 +161,23 @@ Content-Type: multipart/form-data
 GET /api/profile/<username>/bio/
 ```
 
-**Permissions**
+**Permissions**  
 Public.
 
 **Response**
 
-* **Status**: `200 OK`
-
+* **Status**: `200 OK`  
 * **Body**:
-
   ```json
   {
     "username": "johndoe",
     "bio": "Lifelong learner and backend dev."
   }
   ```
-
 * **404 Not Found**
-
   ```json
   { "error": "User not found." }
   ```
-
----
 
 ### PUT update bio
 
@@ -196,7 +187,7 @@ Public.
 PUT /api/profile/<username>/bio/
 ```
 
-**Permissions**
+**Permissions**  
 Must be the authenticated owner.
 
 **Headers**
@@ -216,9 +207,8 @@ Content-Type: application/json
 
 **Success Response**
 
-* **Status**: `200 OK`
+* **Status**: `200 OK`  
 * **Body**:
-
   ```json
   {
     "message": "Bio updated successfully.",
@@ -229,27 +219,21 @@ Content-Type: application/json
 **Error Responses**
 
 * `401 Unauthorized`
-
   ```json
   { "error": "Authentication required." }
   ```
 * `403 Forbidden`
-
   ```json
   { "error": "Permission denied." }
   ```
 * `400 Bad Request`
-
   ```json
   { "error": "No bio provided." }
   ```
 * `404 Not Found`
-
   ```json
   { "error": "User not found." }
   ```
-
----
 
 ## Download Public Profile Picture
 
@@ -259,63 +243,56 @@ Content-Type: application/json
 GET /api/profile/<username>/picture/
 ```
 
-**Permissions**
+**Permissions**  
 Public.
 
 **Response**
 
-* **Status**: `200 OK`
-
+* **Status**: `200 OK`  
 * **Headers**:
-
-  * `Content-Type: image/jpeg` (or determined MIME type)
+  * `Content-Type: image/jpeg`
   * `Content-Disposition: attachment; filename="profile.jpg"`
 
 * **404 Not Found**
-
   ```json
   { "error": "User not found." }
   ```
-
   ```json
   { "error": "No profile picture found." }
   ```
-
   ```json
   { "error": "Profile picture not found on server." }
   ```
 
-
 ## 👤 User Profile Endpoints
 
-### 6. Get or Update User Bio
+### 1. Get or Update User Bio
 - **URL**  
   - `GET  /api/profile/<username>/bio/`  
   - `PUT  /api/profile/<username>/bio/`
 - **Permissions**  
   - `GET`: Public  
-  - `PUT`: Owner only (authenticated user must match `<username>`)
-- **Headers (for PUT only)**  
-```
+  - `PUT`: Owner only  
+- **Headers (for PUT only)**
+  ```http
+  Authorization: Bearer <access_token>
+  ```
+- **Path Parameters**
 
-Authorization: Bearer \<access\_token>
+  | Name      | Type   | Description                        |
+  |-----------|--------|------------------------------------|
+  | `username`| string | The username whose bio to fetch or update |
 
-````
-- **Path Parameters**  
-| Name      | Type   | Description                        |
-|-----------|--------|------------------------------------|
-| `username`| string | The username whose bio to fetch or update |
-- **Request Body (PUT)**  
-```json
-{
-    "bio": "Your new bio text here"
-}
-````
+- **Request Body (PUT)**
+  ```json
+  {
+      "bio": "Your new bio text here"
+  }
+  ```
 
-* **Success Responses**
+- **Success Responses**
 
   * **GET** (200 OK)
-
     ```json
     {
       "username": "alice",
@@ -323,77 +300,64 @@ Authorization: Bearer \<access\_token>
     }
     ```
   * **PUT** (200 OK)
-
     ```json
     {
       "message": "Bio updated successfully.",
       "bio": "Loves hiking and Python."
     }
     ```
-* **Error Responses**
+
+- **Error Responses**
 
   * 400 Bad Request
-
     ```json
     { "error": "No bio provided." }
     ```
   * 401 Unauthorized
-
     ```json
     { "error": "Authentication required." }
     ```
   * 403 Forbidden
-
     ```json
     { "error": "Permission denied." }
     ```
   * 404 Not Found
-
     ```json
     { "error": "User not found." }
     ```
 
----
-
-### 7. Download Public Profile Picture
-
-* **URL**
-  `GET  /api/profile/<username>/picture/`
-* **Permissions**
+### 2. Download Public Profile Picture
+- **URL**
+  ```
+  GET  /api/profile/<username>/picture/
+  ```
+- **Permissions**
   Public
-* **Path Parameters**
+- **Path Parameters**
 
   | Name       | Type   | Description                            |
   | ---------- | ------ | -------------------------------------- |
   | `username` | string | The username whose picture to download |
-* **Success Response** (200 OK)
-  Streams back the image file with headers:
 
+- **Success Response** (200 OK)  
+  Streams back the image file with headers:
   ```
   Content-Type: <image mime-type>
   Content-Disposition: attachment; filename="<original_filename>"
   ```
-* **Error Responses**
+
+- **Error Responses**
 
   * 404 Not Found
-
     ```json
     { "error": "User not found." }
     ```
-
     ```json
     { "error": "No profile picture found." }
     ```
-
     ```json
     { "error": "Profile picture not found on server." }
     ```
-
-
----
-
-
-
 
 ## 🔧 Tips & Waste Endpoints
 
@@ -412,8 +376,7 @@ Authorization: Bearer \<access\_token>
               "like_count": 0,
               "dislike_count": 0,
               "is_user_liked": false,
-			"is_user_disliked": false
-              
+              "is_user_disliked": false
           },
           {
               "id": 4,
@@ -421,7 +384,7 @@ Authorization: Bearer \<access\_token>
               "like_count": 0,
               "dislike_count": 0,
               "is_user_liked": false,
-			"is_user_disliked": false
+              "is_user_disliked": false
           },
           {
               "id": 3,
@@ -429,7 +392,7 @@ Authorization: Bearer \<access\_token>
               "like_count": 0,
               "dislike_count": 0,
               "is_user_liked": false,
-			"is_user_disliked": false
+              "is_user_disliked": false
           }
       ]
   }
@@ -493,7 +456,7 @@ Authorization: Bearer \<access\_token>
               "total_amount": 0
           }
       ]
-  }
+
   ```
 - **Error Responses**  
   - 401 Unauthorized  
@@ -520,6 +483,11 @@ Authorization: Bearer \<access\_token>
       ]
   }
   ```
+  
+- **Error Responses**  
+- - 400 Bad Request
+  - 401 Unauthorized  
+  - 500 Internal Server Error  
 - **Error Response** (500 Internal Server Error)
 
 ### 5. Get All Tips
@@ -979,7 +947,9 @@ Authorization: Bearer <access_token>
           "date": "2025-05-13T16:30:45.123456Z",
           "like_count": 5,
           "dislike_count": 0,
-          "creator": "username2"
+          "creator": "username2",
+          'is_user_liked': true,
+          'is_user_disliked':false
         },
         {
           "id": 2,
@@ -989,6 +959,8 @@ Authorization: Bearer <access_token>
           "like_count": 10,
           "dislike_count": 2,
           "creator": "username1"
+          'is_user_liked': true,
+          'is_user_disliked':false
         }
       ]
     }
@@ -1046,7 +1018,7 @@ Authorization: Bearer <access_token>
           "image": "path_to_image.jpg",
           "date": "2025-05-13T15:20:10.123456Z",
           "like_count": 10,
-          "dislike_count": 2
+          "dislike_count": 2,
         }
       ]
     }
@@ -1077,29 +1049,7 @@ Authorization: Bearer <access_token>
   - 401 Unauthorized  
   - 500 Internal Server Error  
 
-### 6. Unlike Post
-- **URL**: `/api/posts/<int:post_id>/unlike/`  
-- **Method**: `POST`  
-- **Description**: A user unlikes a post  
-- **Headers Required**:
-    ```
-    Authorization: Bearer <access_token>
-    ```
-- **Success Response** (200 OK):
-    ```json
-    {
-      "message": "Post unliked successfully",
-      "data": {
-        "post_id": 2,
-        "like_count": 10
-      }
-    }
-    ```
-- **Error Responses**:
-  - 401 Unauthorized  
-  - 500 Internal Server Error  
-
-### 7. Dislike Post
+### 6. Dislike Post
 - **URL**: `/api/posts/<int:post_id>/dislike/`  
 - **Method**: `POST`  
 - **Description**: A user dislikes a post  
@@ -1121,29 +1071,7 @@ Authorization: Bearer <access_token>
   - 401 Unauthorized  
   - 500 Internal Server Error  
 
-### 8. Undislike Post
-- **URL**: `/api/posts/<int:post_id>/undislike/`  
-- **Method**: `POST`  
-- **Description**: A user undislikes a post  
-- **Headers Required**:
-    ```
-    Authorization: Bearer <access_token>
-    ```
-- **Success Response** (200 OK):
-    ```json
-    {
-      "message": "Post undisliked successfully",
-      "data": {
-        "post_id": 2,
-        "dislike_count": 0
-      }
-    }
-    ```
-- **Error Responses**:
-  - 401 Unauthorized  
-  - 500 Internal Server Error  
-
-### 9. Get User Reaction
+### 7. Get User Reaction
 - **URL**: `/api/posts/<int:post_id>/reaction/`  
 - **Method**: `GET`  
 - **Description**: Get a user's reaction to a post  
@@ -1164,7 +1092,7 @@ Authorization: Bearer <access_token>
   - 401 Unauthorized  
   - 500 Internal Server Error  
 
-### 10. Save Post
+### 8. Save Post
 - **URL**: `/api/posts/<int:post_id>/save/`  
 - **Method**: `POST`  
 - **Description**: A user saves a post  
@@ -1186,7 +1114,7 @@ Authorization: Bearer <access_token>
   - 401 Unauthorized  
   - 500 Internal Server Error  
 
-### 11. Unsave Post
+### 9. Unsave Post
 - **URL**: `/api/posts/<int:post_id>/unsave/`  
 - **Method**: `POST`  
 - **Description**: A user unsaves a post  
@@ -1207,7 +1135,7 @@ Authorization: Bearer <access_token>
   - 401 Unauthorized  
   - 500 Internal Server Error  
 
-### 12. Get Saved Posts
+### 10. Get Saved Posts
 - **URL**: `/api/posts/saved/`  
 - **Method**: `GET`  
 - **Description**: Get saved posts of a user  
@@ -1237,7 +1165,7 @@ Authorization: Bearer <access_token>
   - 401 Unauthorized  
   - 500 Internal Server Error  
 
-### 13. Get Post Comments
+### 11. Get Post Comments
 - **URL**: `/api/posts/<int:post_id>/comments/`  
 - **Method**: `GET`  
 - **Description**: Get a specific post's comments  
@@ -1264,7 +1192,7 @@ Authorization: Bearer <access_token>
 - **Error Responses**:
   - 500 Internal Server Error  
 
-### 14. Create Comment
+### 12. Create Comment
 - **URL**: `/api/posts/<int:post_id>/comments/create/`  
 - **Method**: `POST`  
 - **Description**: A user creates a comment on a post  
