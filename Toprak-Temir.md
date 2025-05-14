@@ -31,6 +31,8 @@ _06.2024 - 08.2024_
 
 # Weekly Efforts
 
+> Important note: These entries don't include links to individual commits or github pages that I've worked on during the week, since some of these span multiple commits/pull requests/pages. This doesn't mean my work is left unproven, every wiki entry and PR request/review is listed in the milestone report page.
+
 ## Week 1
 
 - Learned about git functionality, github, and github wiki. 
@@ -104,5 +106,5 @@ _06.2024 - 08.2024_
 - Reviewed multiple PR's (Exact list will be given in the milestone report. As github doesn't allow filtering PR's by reviewer, I can't give a single link)
 - Dealt with urgent bug fixing of backend features
 - Helped frontend and mobile teams for using the API through whatsapp team communication channels
-- Finalized the backend requirements completely, some can be seen in [PRs](https://github.com/bounswe/bounswe2025group10/pulls?q=is%3Apr+author%3AToprakTemir+is%3Aclosed) and [issues](https://github.com/bounswe/bounswe2025group10/issues?q=is%3Aissue%20state%3Aclosed%20assignee%3AToprakTemir).
+- Finalized the backend requirements completely, as can be seen in this week's [PRs](https://github.com/bounswe/bounswe2025group10/pulls?q=is%3Apr+author%3AToprakTemir+is%3Aclosed) and [issues](https://github.com/bounswe/bounswe2025group10/issues?q=is%3Aissue%20state%3Aclosed%20assignee%3AToprakTemir).
 
