@@ -36,52 +36,52 @@ _06.2024 - 08.2024_
 ## Week 1
 
 - Learned about git functionality, github, and github wiki. 
-- Wrote self-introduction page in project wiki.
-- Attended weekly meeting
+- Wrote [self-introduction page](https://github.com/bounswe/bounswe2025group10/wiki/Toprak-Temir) in project wiki.
+- Attended [weekly meeting](https://github.com/bounswe/bounswe2025group10/wiki/Meeting-1-Notes)
 
 ## Week 2
 
 - Contributed to the common wiki page [github tools & best practices](https://github.com/bounswe/bounswe2025group10/wiki/Learning-Git!) in our wiki.
 - Inspected previous year repositories to get an idea of the structure and look of active projects.
-- Attended weekly meeting
+- Attended [weekly meeting](https://github.com/bounswe/bounswe2025group10/wiki/Meeting-2-Notes)
 
 ## Week 3
 
 - Inspected project requirements to make an informed argument about project selection in the meeting.
-- Attended weekly meeting
+- Attended [weekly meeting](https://github.com/bounswe/bounswe2025group10/wiki/Meeting-3-Notes)
 
 ## Week 4
 
 - Done requirement analysis tasks along with Umut
 - Studied and researched UML diagram usages and system modeling
 - Created a common document where everyone entered their preferred implementation team choice orderings and previous experiences, and created the initial team structure optimizing the preferences of everyone. More on [here](https://github.com/bounswe/bounswe2025group10/wiki/teams)
-- Attended weekly meeting
+- Attended [weekly meeting](https://github.com/bounswe/bounswe2025group10/wiki/Meeting-4-Notes)
 
 ## Week 5
 
 - Completed my assigned use-case diagram
-- Met with Umut, Ceyda, Ömer Faruk, and Mert to work on and complete the Class Diagram of the project.
-- Attended weekly meeting
+- Met with Umut, Ceyda, Ömer Faruk, and Mert to work on and complete the [Class Diagram](https://github.com/bounswe/bounswe2025group10/wiki/Project-Class-Diagram) of the project.
+- Attended [weekly meeting](https://github.com/bounswe/bounswe2025group10/wiki/Meeting-5-Notes)
 
 ## Week 6
 
-- Created the wiki page for the unified use-case diagram
-- Worked on the feedback for the class diagram
-- Attended weekly meeting
+- Worked on the wiki page for the [unified use-case diagram](https://github.com/bounswe/bounswe2025group10/wiki/Use-Case-Diagram)
+- Worked on the feedback for the [class diagram](https://github.com/bounswe/bounswe2025group10/wiki/Project-Class-Diagram)
+- Attended [weekly meeting](https://github.com/bounswe/bounswe2025group10/wiki/Meeting-6-Notes)
 
 ## Week 7
 
-- Worked on feedback on the use case diagram, and helped unify the use case diagrams into one.
-- Redesigned the main page of the wiki, as it was consisting only of team member links and pictures.
+- Worked on feedback on the use case diagrams
+- Redesigned the main page of the wiki, as it was consisting only of team member links and pictures. The comparison of pages just before and after the redesign can be seen [here](https://github.com/bounswe/bounswe2025group10/wiki/Home/_compare/9f16c1c3dd06681db6dc504e0c95afedcf248ebb...1896680b27a0c5b93daec12a7aaca2af0e4b9a2a)
 - Designed my assigned sequence diagram
-- Attended weekly meeting
+- Attended [weekly meeting](https://github.com/bounswe/bounswe2025group10/wiki/Meeting-7-Notes)
 
 ## Week 9
 
 - Started implementation plans of the project
-- Held a bakcend team meeting, discussed the tech-stack we will use, group task distributions and common communication channels.
+- Held a backend team meeting, discussed the tech stack we will use, group task distributions and common communication channels.
 - Researched Django and Docker usage for backend implementation
-- Attended weekly meeting, discussed milestone roadmap and final cleanup tasks before implementation 
+- Attended [weekly meeting](https://github.com/bounswe/bounswe2025group10/wiki/Meeting-8-Notes), discussed milestone roadmap and final cleanup tasks before implementation 
 - Held 2 extra meetings to reorganize and fix inconsistencies / duplicate points in the [Software Requirements Specifications](https://github.com/bounswe/bounswe2025group10/wiki/Project-%235-:-ZERO-WASTE-CHALLENGE#software-requirements-specification) page with Samed and Umut.
 
 ## Week 10
@@ -90,7 +90,7 @@ _06.2024 - 08.2024_
 - Designed the database structure of the project in SQL, later to be translated into django through automatic parsing feature of django.
 - Coordinated with backend team to write sign in and registration API
 - Worked with Umut to learn django user functionalities together
-- Attended weekly meeting
+- Attended [weekly meeting](https://github.com/bounswe/bounswe2025group10/wiki/Meeting-9-Notes)
 
 ## Week 11
 
@@ -99,6 +99,7 @@ _06.2024 - 08.2024_
 - Implemented report API for reporting all kinds of media in the app flexibly through the same API
 - Implemented admin panel API for fetching and acting on user reports
 - Written a mock data creation command as a Django Command for allowing frontend and mobile teams working with visible data, which helped both development and integration testing.
+- Attended [weekly meeting](https://github.com/bounswe/bounswe2025group10/wiki/Meeting-10-Notes)
 
 ## Week 12
 
