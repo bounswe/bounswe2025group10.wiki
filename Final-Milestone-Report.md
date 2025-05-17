@@ -87,20 +87,33 @@ Overall, we think this decision helped in times of unprecedented events we lived
 # 4 . Evaluation of Tools & Processes (Lessons Learned)
 
 ### Front-End
-- **Tech Stack & Build:** React + Vite + TypeScript  
-  - *What Worked:* Vite’s hot-reload loop kept iteration ⩽ 1 s.  
-  - *Pain Points:* Divergent `vite.config.ts` settings across branches.  
-  - *Action Items:* Add shared base config & CI lint to prevent drift.  
-- **Testing:** Vitest + React Testing Library  
-  - *What Worked:* Fast unit tests prevented UI regressions.  
-  - *Pain Points:* Snapshot coverage < 50 %.  
-  - *Action Items:* Target ≥ 80 % coverage, introduce mutation testing.  
-- **CI / CD:** GitHub Actions → Vercel Preview Deploys  
-  - *What Worked:* Automatic preview URLs sped up design reviews.  
-  - *Pain Points:* Build time ≈ 8 min.  
-  - *Action Items:* Cache dependencies and split jobs for parallelism.
 
----
+- **Tech Stack & Build:**  
+  Built with **React**, **Vite**, and **JavaScript**, emphasizing speed and modularity.  
+  - ✅ *What Worked:* Vite’s lightning-fast hot module replacement (HMR) ensured iteration cycles stayed under **1 second**, greatly boosting development efficiency.  
+- **Testing:**  
+  Adopted **Vitest** in combination with **React Testing Library** for a robust and fast unit testing experience.  
+  - ✅ *What Worked:* The test suite caught UI regressions early with minimal overhead, thanks to Vitest’s speed and JSX-friendly syntax that aligned well with React component testing.
+
+- **CI / CD:**  
+  Integrated **GitHub Actions** for continuous integration and **Vercel** for preview deployments.  
+  - ✅ *What Worked:* Every pull request triggered automatic preview URLs via Vercel, enabling real-time design reviews and seamless stakeholder feedback.  
+  - 🌐 These previews gave **each team member direct access** to a live environment without local setup, accelerating collaboration and QA cycles.
+
+### ✅ Lessons Learned
+
+- **Early Mocking Unlocks Progress:**  
+  By mocking endpoints early, the front-end team was not blocked by back-end delays and was able to deliver faster UI prototypes.
+
+- **Standardized Configuration Matters:**  
+  Shared config (especially `vite.config.js`) across branches is essential to prevent hard-to-debug mismatches between development environments.
+
+- **Contract-First Communication Pays Off:**  
+  Frequent coordination with the back-end team to ensure data contract alignment reduced bugs and integration rework.
+
+- **Previews Make a Big Difference:**  
+  Automatic Vercel preview URLs enabled async feedback from non-technical team members, improving design iteration and team member communication.
+
 
 ### Back-End
 - **Tech Stack & Frameworks:** Django + Django REST Framework  
