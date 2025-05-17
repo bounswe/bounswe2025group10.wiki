@@ -11,8 +11,7 @@
 Built with React 18, React Router 6, and a Bootstrap-based theme, the web client delivers all user-facing pages (Main, Tips, Challenges, Community, Profile) while enforcing access control through `ProtectedUserRoute` and `ProtectedAdminRoute`. The front end has all the elegant pages with a responsive design.
 
 ### ⚙️ Back-end  
-Powered by Django 4, Django REST Framework, PostgreSQL, and JWT (SimpleJWT), the API handles authentication, user profiles, posts, comments, waste tracking, tips, and admin moderation; immediate tasks include finalizing Post/Like/Comment endpoints, migrating profile-picture storage to S3, and expanding Pytest suites for CI.
-
+Powered by Django 4, Django REST Framework, MySQL, and JWT (SimpleJWT), the API handles authentication, user profiles, posts, comments, waste tracking, tips, and admin moderation; immediate tasks include finalizing Post/Like/Comment endpoints,image storage, and using Django's built-in unit test commands.
 ### 📱 Mobile  
 Implemented in React Native (Expo) with Context-based auth and React Navigation, the mobile app mirrors core web flows across Home, Challenge, Community, Profile, Login, and Signup screens, syncing via the same REST API; focus is on binding live data to Challenge/Community screens.
 
