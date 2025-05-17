@@ -67,17 +67,12 @@ By committing to maintain up-to-date documentation throughout the project, we ai
 ---
 
 # 2 . Project Plan
-> **Artifact:** [Roadmap board](https://github.com/<org>/<repo>/projects/<id>) | [Gantt (ProjectLibre)](link)
 
 | Milestone | Start → End | Owner(s) | Status |
 |-----------|-------------|----------|--------|
-| Milestone 1: Requirements freeze | 2025-02-10 → 02-20 | All | ✅ |
-| Milestone 2: Design review | 02-21 → 03-03 | Design subgroup | ✅ |
-| Milestone 3: MVP implementation | 03-04 → 04-20 | Dev team | ⚠️ (80 %) |
-| Milestone 4: Testing & hardening | 04-21 → 05-08 | QA team | 🟡 |
-| **Final Milestone Report** | 05-09 → 05-18 | Documentation lead | ⏳ |
-
-*(Adjust dates / milestones as needed; ensure the board or ProjectLibre file reflects the same tasks and owners.)*
+| Milestone 1: Login and Sign up functionalities | 2025-04-16 → 2025-04-25 | All | ✅ |
+| Milestone 2: All other functionalites | 2025-05-05 → 2025-05-15 | All | ✅ |
+| **Final Milestone Report** | 2025-05-10 → 2025-05-17 | All | ✅ |
 
 ---
 
