@@ -1,3 +1,4 @@
+
 # Final Milestone Report Group 10 <!-- ← Replace <X> with your group number, e.g. `PA-Milestone-Group8` -->
 
 ---
@@ -104,18 +105,44 @@ Overall, we think this decision helped in times of unprecedented events we lived
 
 ### Back-End
 - **Tech Stack & Frameworks:** Django + Django REST Framework  
-  - *What Worked:* DRF serializers simplified CRUD endpoints.  
-  - *Pain Points:* N + 1 queries discovered late in staging.  
-  - *Action Items:* Add `django-silk` profiling and implement select/prefetch-related.  
-- **Testing:** Pytest + coverage  
-  - *What Worked:* Parametrized tests covered edge cases.  
-  - *Pain Points:* Large fixture files became brittle.  
-  - *Action Items:* Migrate to factory-boy; enforce 90 % coverage gate.  
-- **CI / CD:** GitHub Actions → Docker (multi-stage) → Fly.io  
-  - *What Worked:* Container image < 150 MB; blue–green deploys.  
-  - *Pain Points:* Out-of-sync DB migrations during hot-fixes.  
-  - *Action Items:* Add `django-migrations-checker` and automatic backup-before-deploy.
+  - *What Worked:* DRF serializers simplified the creation of the views and made development easier. 
+  - *Pain Points:* 
+	      1. Adjusting the framework to use MySQL was challenging made some issues on for example  already created tables or tables that are not created.
+	      2. As we had more features that were implemented in the code, many serializers or views being in one `view.py` file and one `serializers.py` file made development harder since checking older code while we were testing or developing other features became challengin.
+	      3. While we were connecting the backend with frontent, our frontend had an `https:` url but our server had an `http:` url. So we were unable to get requests from the frontend.
+  - *Action Items:*
+         1. At first we were using MySQL scripts to create the tables. However when we were doing migrations it caused some problems. So we used those tables in the `.sql` files as guidelines and implemented our views and classes on the `models.py` file.  
+         2. We divided each feature to its own folders so finding what we were looking for became easier.
+         3. We had to get an SSL certificate to our backend server using `sslip.io`.
+- **Testing:** Unit tests
+  - *What Worked:* Django's already built unit test command (`python manage.py migrate`) reduced the burden on us while testing.  
+  - *Pain Points:* Django's test command were creating a separate test database. While it was creating it, it were clashing with MySQL's database (We actually had this issue at the same time while we were having the issue about MySQL mentioned earlier).
+  - *Action Items:* .The fix of using models.py rather than `.sql` scripts fixed this problem.
+- **CI / CD:** GitHub Actions → Server  → Docker
+  - *What Worked:* We created a `.sh` script called `deploy.sh` which first removes the containers and rebuilds everything related to the project in out server and docker.  
+  - *Pain Points:* 
+        1. Every time we called that `.sh` script, our database would get erased and this is not something we wanted to happen everytime.
+        2. We didn't have data to be able to manually test if everything works fine.
+  - *Action Items:* 
+       1. We created another script called `deploy_save_db.sh` and renamed the older one to `deploy_destroy.db.sh`, so that we can use any of them whenever we want.
+       2.  We created a `create_mock_data` command for Django's `manage.py` command so that we can automatically create mock data whenever we want to.
 
+
+-   **Lessons Learned:**
+    
+    -   Use Django’s migration system as the single source of truth for your schema—manual SQL scripts breed conflicts and maintenance overhead.
+        
+    -   Split serializers and view modules by feature as soon as you hit three endpoints per file; keeping one “thing” per file makes tracing bugs and adding features far easier.
+        
+    -   Always align your backend’s protocol (HTTP vs HTTPS) with the frontend from day one—SSL mis-matches can stall integration for days.
+        
+    -   Automate mock-data seeding early (“create_mock_data”) so your QA, staging, and CI pipelines never go without realistic test records.
+        
+    -   Distinguish between destructive and safe deploy scripts (e.g. `deploy_destroy_db.sh` vs `deploy_save_db.sh`) to avoid surprise data wipes in production.
+        
+    -   Cache external API lookups (Climatiq factors) to boost performance, reduce external dependency failures, and stay within rate limits.
+        
+    -   Modular folder layout and feature-bound apps pay dividends when scaling: onboarding, code reviews, and parallel development all become smoother.
 ---
 
 ### Mobile
