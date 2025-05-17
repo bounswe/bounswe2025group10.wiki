@@ -26,10 +26,12 @@ Implemented in React Native CLI with Context-based auth and React Navigation, th
 | Documentation / Wiki    | ✅               | [Wiki Page](https://github.com/bounswe/bounswe2025group10/wiki) |
 
 
-## 1 c. Key decisions & their assessment (TO BE COMPLETED)
+## 1 c. Key decisions & their assessment 
 <!-- List major conventions, tools, or workflow choices (issue labels, branching model, meeting cadence, wiki structure, etc.) and briefly evaluate if they served the team well. -->
 
 ### Issue Conventions:
+
+Our complete issue conventions template can be seen [here](https://github.com/bounswe/bounswe2025group10/wiki/Issue-Conventions). In short, we write the problem description, recreation steps if it is a bug, testing steps if it is a feature, and write the deadline for the issue to ensure timely completion and track if there is a problem in the progress, so we can assign more people if the deadline is coming and not enough progress is done yet. Our labels include the priority and expected time the issue will take. We believe these create a great overall template, and served us good in tracking the progress of our tasks.
 
 ### Meeting Plan:
 
@@ -42,7 +44,23 @@ After careful consideration, we chose **flexible weekly meetings**. Our rational
 
 Overall, we think this decision helped in times of unprecedented events we lived through this semester, and we never had the problem of being unable to find a time slot that was inconvenient for all members. Even though we had attendance problems in some meetings, it is highly unclear if a fixed meeting schedule would help with this problem, since this is a problem that occurs in every group at some point. All things considered, we can say that this was a good decision for the requirements of this semester.
 
+### Wiki Documentation
 
+As part of our software development process, our team has agreed on a structured approach to maintaining and updating the project’s wiki page to ensure clarity, consistency, and ease of access.
+
+**Documentation Structure:**  
+We decided to organize the wiki using a modular structure. The main sections include:
+
+- **Project Overview**: Summary of the project's purpose, features, and scope.
+- **Installation & Setup Guide**: Step-by-step instructions for setting up the development environment and running the project.
+- **Architecture & Design**: Diagrams and descriptions of key modules, data flow, and design decisions.
+- **API Documentation**: Description of endpoints and request/response formats (will be auto-generated where possible).
+- **Development Guidelines**: Team coding conventions, branch naming rules, and commit message format.
+
+**Update Policy:**  
+Documentation updates are treated as part of each feature’s Definition of Done. A pull request is not considered complete unless the relevant wiki sections are updated accordingly.
+
+By committing to maintain up-to-date documentation throughout the project, we aim to facilitate collaboration, onboarding of new members, and future maintenance.
 
 
 ## 1 d. Group challenges & mitigations
