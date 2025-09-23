@@ -3,13 +3,13 @@
 ![4ABB0159-C2FD-41EB-AF01-A98C9DD1BCDC_1_201_a](https://github.com/user-attachments/assets/fed88d89-81b9-4202-a2b0-15748fa016cc)
 
 ## 📌 Table of Contents
-- [🛠️ Project #5 : ZERO WASTE CHALLENGE](https://github.com/bounswe/bounswe2025group10/wiki#%EF%B8%8F-project-5--zero-waste-challenge)
+- [🛠️ Project #5 - ZERO WASTE CHALLENGE](https://github.com/bounswe/bounswe2025group10/wiki#%EF%B8%8F-project-5--zero-waste-challenge)
 - [👥 Team members](#-team-members)
 - [📅 Weekly Meetings](https://github.com/bounswe/bounswe2025group10/wiki#-weekly-meetings)
 - [📚 Resources&Diagrams](https://github.com/bounswe/bounswe2025group10/wiki#-resourcesdiagrams)
 - [🔧 Contribution Guidelines](#contribution-guide)
 
-## 🛠️ Project #5 : ZERO WASTE CHALLENGE
+## 🛠️ Project #5 - ZERO WASTE CHALLENGE
 The Zero Waste Challenge is an engaging, gamified platform created to empower individuals and communities in their journey toward sustainability. Through personalized goal-setting, friendly competitions, and collaborative efforts, users can actively track, reduce, and manage their waste. The platform fosters a sense of shared responsibility and motivation, making sustainable living both achievable and rewarding.
 
 ### 🔧 Software Requirements
