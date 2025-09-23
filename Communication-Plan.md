@@ -1,9 +1,3 @@
-# Communication Plan
-
-This document outlines the communication plan for the project, ensuring effective collaboration and transparency among team members.
-
----
-
 ## Communication Channels
 
 ### 1. WhatsApp Group
