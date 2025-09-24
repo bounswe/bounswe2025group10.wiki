@@ -26,7 +26,11 @@
 - Discussed our team structure and organization
 
 ## Ceyda İrem Irwin
--
+- Attended the Lab1 meeting
+- Contributed to the discussion on our plans about the future of the project
+- Contributed to the General Project Plan [#268](https://github.com/bounswe/bounswe2025group10/issues/268)
+- Wrote the [Meeting Notes](https://github.com/bounswe/bounswe2025group10/wiki/Meeting-Lab-1-Notes) [#278](https://github.com/bounswe/bounswe2025group10/issues/278)
+
 
 ## Eren Akçin
 - Created the communication plan
