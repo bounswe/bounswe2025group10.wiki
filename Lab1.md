@@ -29,7 +29,10 @@
 -
 
 ## Eren Akçin
--
+- Created the communication plan
+- Archived old project and wiki
+- Defined policies for creating issues
+- Contributed to the general project plan
 
 ## Mert Kirman
 - Attended the Lab 1 meeting
