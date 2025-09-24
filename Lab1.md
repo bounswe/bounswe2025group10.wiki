@@ -28,7 +28,10 @@
 -
 
 ## Mert Kirman
--
+- Attended the Lab 1 meeting
+- Reviewed the expectations document for this term
+- Contributed to the preparation of the communication plan
+- Discussed our plan for this term with the team
 
 ## Samed Kızılhan
 - Reviewed the expectations document for this term
