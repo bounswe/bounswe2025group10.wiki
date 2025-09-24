@@ -4,3 +4,4 @@
 - [Communication Plan](https://github.com/bounswe/bounswe2025group10/wiki/Communication-Plan)
 - [Issue Conventions](https://github.com/bounswe/bounswe2025group10/wiki/Issue-Conventions)
 - [Team Structure](https://github.com/bounswe/bounswe2025group10/wiki/Team-Structure)
+- [Lab1](https://github.com/bounswe/bounswe2025group10/wiki/Lab1)
