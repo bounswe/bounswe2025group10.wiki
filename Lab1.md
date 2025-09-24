@@ -1,0 +1,32 @@
+# Lab 1 Report
+
+## Asya Su Şen
+-
+
+## Başar Temiz
+-
+
+## Berkay Ak
+-
+
+## Cenk Yılmaz
+-
+
+## Ceyda İrem Irwin
+-
+
+## Eren Akçin
+-
+
+## Mert Kirman
+-
+
+## Samed Kızılhan
+- Reviewed the expectations document for this term
+- Contributed to the preparation of the communication plan
+- Contributed to the preparation of the project plan
+- Communicated with our lab assistant to clarify the requirements for Lab 1
+- Discussed our new team structure with my team members
+
+## Umut Şendağ
+-
