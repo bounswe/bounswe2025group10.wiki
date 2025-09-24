@@ -1,7 +1,11 @@
 # Lab 1 Report
 
 ## Asya Su Şen
--
+- Reviewed the expectations document for this term
+- Read the old wiki as a newcomer
+- Reviewed the code base
+- Set up the project in my own computer
+- Discussed our new team structure with my team members
 
 ## Başar Temiz
 -
