@@ -8,7 +8,12 @@
 - Discussed our new team structure with my team members
 
 ## Başar Temiz
--
+
+- Build project milestones  
+- Create GitHub issues  
+- Create project roadmap  
+- Review requirements with respect to CMPE451 expectations  
+- Organize repository,wiki  
 
 ## Berkay Ak
 -
