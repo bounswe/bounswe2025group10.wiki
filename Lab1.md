@@ -38,4 +38,8 @@
 - Discussed our new team structure with my team members
 
 ## Umut Şendağ
--
+- Attended the Lab 1 meeting.
+- Added one of our new friends to the Whatsapp group.
+- Created corresponding issues in GitHub for my next plans
+- Checked the document for what we will do in this term.
+- Discussed our plan for this term with the team.
