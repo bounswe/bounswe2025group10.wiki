@@ -19,7 +19,11 @@
 -
 
 ## Cenk Yılmaz
--
+- Helped reorganize the sidebar and home pages of our wiki.
+- Contributed to drafting the initial communication plan on the wiki
+- Emailed the not-present team member to join our WhatsApp group.
+- Reviewed the expectations and requirements document for this term
+- Discussed our team structure and organization
 
 ## Ceyda İrem Irwin
 -
