@@ -1,0 +1,4 @@
+- Attended the Lab1 meeting and contributed the discussions on general project plan and communication plan. [#268](https://github.com/bounswe/bounswe2025group10/issues/268) [#269](https://github.com/bounswe/bounswe2025group10/issues/269)
+- Took Meeting Notes. [#278](https://github.com/bounswe/bounswe2025group10/issues/278)
+- Wrote my contributions to Lab1.md file under my name. [#273](https://github.com/bounswe/bounswe2025group10/issues/273)
+- Reviewed the requirements and the new expectations to further discuss with my teammates in the next meeting. [#275](https://github.com/bounswe/bounswe2025group10/issues/275)
