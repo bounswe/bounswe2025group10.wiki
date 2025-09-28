@@ -1,0 +1,6 @@
+- Attended the Lab 1 meeting.
+- Added one of our new friends to the Whatsapp group.
+- Created issues #276 and #274 .
+- Closed issues #274 .
+- Checked the document for what we will do in this term.
+- Discussed our plan for this term with the team.
