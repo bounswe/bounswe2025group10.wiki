@@ -1,0 +1,4 @@
+- Attended the Lab 1 meeting.
+- Reviewed the expectations document for this term. [#275](https://github.com/bounswe/bounswe2025group10/issues/275)
+- Contributed to the preparation of the communication plan. [#269](https://github.com/bounswe/bounswe2025group10/issues/269)
+- Discussed our plan for this term with the team. [#269](https://github.com/bounswe/bounswe2025group10/issues/269)
