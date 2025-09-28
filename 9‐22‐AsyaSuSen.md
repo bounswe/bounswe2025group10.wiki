@@ -1,0 +1,7 @@
+- Reviewed the expectations document for this term [#275](https://github.com/bounswe/bounswe2025group10/issues/275)
+- Read the old wiki as a newcomer
+- Reviewed the code base
+- Set up the project in my own computer
+- Discussed our new team structure with my team members and got assigned to mobile team
+- Wrote my part of the report of Lab1.md and this report 
+- Reviewed lab reports [#280](https://github.com/bounswe/bounswe2025group10/issues/280)
