@@ -1,0 +1,6 @@
+- Helped reorganize the sidebar and home pages of our wiki.
+- Contributed to drafting the initial communication plan on the wiki [#271](https://github.com/bounswe/bounswe2025group10/issues/271)
+- Emailed the not-present team member to join our WhatsApp group.
+- Reviewed the expectations and requirements document for this term
+- Discussed our team structure and organization
+- Wrote my contributions to the lab report [#277](https://github.com/bounswe/bounswe2025group10/issues/277)
