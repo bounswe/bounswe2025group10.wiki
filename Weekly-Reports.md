@@ -10,7 +10,7 @@ This is our weekly reports page. Here are all of our members weekly contribution
 ## Ceyda İrem Irwin
 * [09.22.2025](https://github.com/bounswe/bounswe2025group10/wiki/9%E2%80%9022%E2%80%90CeydaIremIrwin)
 
-## Samed Kizilhan
+## Samed Kızılhan
 * [09.22.2025](https://github.com/bounswe/bounswe2025group10/wiki/9%E2%80%9022%E2%80%90SamedKizilhan)
 
 
