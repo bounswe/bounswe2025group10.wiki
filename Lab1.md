@@ -16,7 +16,9 @@
 - Organize repository,wiki  
 
 ## Berkay Ak
--
+- Reviewed the expectations document for this term.
+- Re-familiarized myself with the legacy codebase.
+- Contributed to the General Project Plan.
 
 ## Cenk Yılmaz
 - Helped reorganize the sidebar and home pages of our wiki.
