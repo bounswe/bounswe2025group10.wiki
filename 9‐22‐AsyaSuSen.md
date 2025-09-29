@@ -5,4 +5,4 @@
 - Discussed our new team structure with my team members and got assigned to mobile team
 - Wrote my part of the report of Lab1.md and this report 
 - Reviewed lab reports [#280](https://github.com/bounswe/bounswe2025group10/issues/280)
-- Created issues #281 and #280
+- Created issues [#281](https://github.com/bounswe/bounswe2025group10/issues/281) and [#280](https://github.com/bounswe/bounswe2025group10/issues/280)
