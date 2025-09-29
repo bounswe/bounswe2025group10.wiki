@@ -1,0 +1,4 @@
+- Reviewed the expectations document for this term.
+- Re-familiarized myself with the legacy codebase.
+- Contributed to the General Project Plan.
+- Wrote my contributions to the lab report [#272](https://github.com/bounswe/bounswe2025group10/issues/272)
