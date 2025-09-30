@@ -41,6 +41,6 @@
 
 ## Umut Şendağ
 - Joined Mert Kirman and Başar Temiz at reviewing requirements according to W3C compatibility standards.
-- Created #287.
-- Made updates on #287.
+- Created [#287](https://github.com/bounswe/bounswe2025group10/issues/287).
+- Made updates on [#287](https://github.com/bounswe/bounswe2025group10/issues/287).
 - Made changes on [Temporary Requirements](https://github.com/bounswe/bounswe2025group10/wiki/Temporary-Requirements) file.
