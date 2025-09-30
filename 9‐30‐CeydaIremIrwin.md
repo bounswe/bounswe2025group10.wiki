@@ -1,4 +1,0 @@
-- Attended the Lab2 meeting and contributed the discussions on how to further develop the project based on W3C standards.
-- Reviewed the previous requirements and the W3C standards. [#283](https://github.com/bounswe/bounswe2025group10/issues/283)
-- Contributed in adding the Ethics & Data Protection to our previous requirements [#290](https://github.com/bounswe/bounswe2025group10/issues/290)
-- I will research the concept of standardized format of user activities and inform my teammates. [#285](https://github.com/bounswe/bounswe2025group10/issues/285)
