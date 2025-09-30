@@ -33,6 +33,9 @@
 - Created issues for the review team.
 
 ## Mert Kirman
+- Joined Umut Şendağ and Başar Temiz at reviewing requirements according to W3C compatibility standards.
+- Contributed to issue [#287](https://github.com/bounswe/bounswe2025group10/issues/287).
+- Reviewed additions made to the [Temporary Requirements](https://github.com/bounswe/bounswe2025group10/wiki/Temporary-Requirements) page regarding W3C standards and made some modifications.
 
 ## Samed Kızılhan
 - Added "Lab Meeting Notes" section Wiki Home Page.
