@@ -25,7 +25,10 @@
 - I will research the concept of standardized format of user activities and inform my teammates. [#285](https://github.com/bounswe/bounswe2025group10/issues/285)
 
 ## Eren Akçin
-
+- Reviewed the W3C guideline and requirements.
+- Updated the requirements according to the "Principles: Ethics & Data Protection" principles. 
+- Removed some unnecessary requirements from last year's project
+- Created issues for the review team.
 
 ## Mert Kirman
 
