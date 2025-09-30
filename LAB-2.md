@@ -36,7 +36,7 @@
 
 ## Samed Kızılhan
 - Added "Lab Meeting Notes" section Wiki Home Page.
-- I reviewed and discussed about Design Criteria: Smart Environments part in the Enhancements to Project page to decide which requirements need to be added to the project requirements. [#289](https://github.com/bounswe/bounswe2025group10/issues/289)
+- Reviewed and discussed about Design Criteria: Smart Environments part in the Enhancements to Project page to decide which requirements need to be added to the project requirements. [#289](https://github.com/bounswe/bounswe2025group10/issues/289)
 - We added new requirements into the [temporary requirements](https://github.com/bounswe/bounswe2025group10/wiki/Temporary-Requirements) list.  
 
 ## Umut Şendağ
