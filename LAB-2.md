@@ -20,6 +20,10 @@
 ## Berkay Ak
 
 ## Cenk Yılmaz
+- Analyzed earlier requirements in relation to W3C standards [#283](https://github.com/bounswe/bounswe2025group10/issues/283)  
+- Helped incorporate Ethics & Data Protection into the updated requirements [#290](https://github.com/bounswe/bounswe2025group10/issues/290)  
+- Reviewed and contributed to updates on the [Temporary Requirements](https://github.com/bounswe/bounswe2025group10/wiki/Temporary-Requirements) page concerning Ethics & Data Protection  
+
 
 ## Ceyda İrem Irwin
 - Reviewed the previous requirements and the W3C standards. [#283](https://github.com/bounswe/bounswe2025group10/issues/283)
