@@ -1,9 +1,9 @@
 # Lab 2 Report
 
 ## Asya Su Şen
-- Reviewed requierements for design criteria: smart environments
-- Created Github issues to add to requirements
-- Created research Github issues about some of the standarts
+- Reviewed requierements for design criteria: smart environments 
+- Created Github issues to add to requirements [#290](https://github.com/bounswe/bounswe2025group10/issues/290), [#289](https://github.com/bounswe/bounswe2025group10/issues/289),[#288](https://github.com/bounswe/bounswe2025group10/issues/288)
+- Created research Github issues about some of the standarts 
 - Took lab meeting notes
 - Discussed with my teammates about which of the WCA Guidelines to add
 
