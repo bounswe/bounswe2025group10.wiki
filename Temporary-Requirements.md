@@ -26,6 +26,8 @@
 
 1.2.8 The dashboard shall feature an achievement panel to encourage user engagement.
 
+1.2.9 The dashboard shall support multiple visualization formats (graphical charts, tabular data, and text summaries) to accommodate different user preferences and accessibility needs.
+
 ## 1.3 Community Engagement
 
 1.3.1 The platform shall support mass sustainability challenges created by administrators that all users can contribute to.
@@ -33,6 +35,10 @@
 1.3.2 The platform shall have a leaderboard that displays total points of users to rank them based on their contributions.
 
 1.3.3 The leaderboard shall feature badges and streak freeze reward for contributors.
+
+1.3.4 The platform shall display collective community impact metrics showing aggregated waste reduction achievements and environmental impact.
+
+1.3.5 The community dashboard shall include community-level statistics alongside individual rankings to emphasize collaborative progress.
 
 ## 1.4 Social & Sharing
 
@@ -52,7 +58,11 @@
 
 1.4.8 Following functionality shall be used for user recommendations.
 
-1.4.9 Users shall have the option to anonymize their waste reduction statistics in public leaderboards and community features, displaying only an anonymous identifier instead of their username.
+1.4.9 The platform shall highlight positive contributions through a featured posts section that showcases impactful sustainability stories and achievements.
+
+1.4.10 Users shall receive feedback notifications when their posts, tips, or contributions receive engagement (likes, comments) or inspire others.
+
+1.4.11 Users shall have the option to anonymize their waste reduction statistics in public leaderboards and community features, displaying only an anonymous identifier instead of their username.
 
 ## 1.5 Challenge Creation & Moderation
 
@@ -97,6 +107,8 @@
 1.9.3 When content is removed or moderated, the system shall notify the affected user with a clear explanation of the reason for moderation, the specific policy violated, and information about the appeals process.
 
 1.9.4 The automated content flagging system shall be regularly audited for bias and false positives. Moderation decisions shall be logged with timestamps, moderator identifiers (for manual review), and reasons for action.
+
+1.9.5 The reporting system shall prevent harmful behavior to enable proactive moderation.(by filtering)
 
 ## 1.10 Data Rights & Protection
 
