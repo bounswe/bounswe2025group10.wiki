@@ -1,4 +1,4 @@
-# Lab 1 Report
+# Lab 2 Report
 
 ## Asya Su Şen
 
