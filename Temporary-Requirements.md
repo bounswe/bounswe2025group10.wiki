@@ -122,18 +122,24 @@
 The system shall represent **user activities in a standardized format** (e.g., logging waste, earning badges, completing challenges, posting content).
 
 - **1.11.2**
-Activity feeds shall be **chronological** and **filterable** by activity type.
+Activity feeds shall be **chronological**.
 
 - **1.11.3**
-Users shall be able to view **their own activity history** and the **activity feeds of other users** they follow.
+Activity feeds shall be **filterable** by activity type.
 
 - **1.11.4**
-Activities shall support **likes**.
+Users shall be able to view **their own activity history**.
 
 - **1.11.5**
-Activities shall support **comments**.
+Users shall be able to view the **activity feeds of other users** they follow.
 
 - **1.11.6**
+Activities shall support **likes**.
+
+- **1.11.7**
+Activities shall support **comments**.
+
+- **1.11.8**
 Activities shall support **following other users**.
 
 
@@ -184,6 +190,7 @@ Activities shall support **following other users**.
 2.3.6 Any automated decision-making systems (recommendations, content flagging, user scoring) shall be documented with their logic, data sources, and potential limitations made available to users in accessible language.
 
 ### 2.4 Accessibility
+
 - **2.4.1**
 All user interfaces shall ensure **sufficient color contrast** between text, icons, and backgrounds to meet **WCAG 2.1 AA** standards.
 
@@ -202,26 +209,29 @@ The system shall ensure compatibility with **assistive technologies** (e.g., scr
 ### 2.5 Interoperability & Portability
 
 - **2.5.1**
--   The system shall provide **standardized APIs** (REST/GraphQL) to represent and exchange user activities, challenges, and reports.
+The system shall provide **standardized APIs** (REST/GraphQL) to represent and exchange user activities, challenges, and reports.
+
 - **2.5.2**
-   Data formats shall comply with **open standards** (e.g., JSON-LD, ActivityPub, CSV/JSON export) to ensure **interoperability** with third-party systems.
+Data formats shall comply with **open standards** (e.g., JSON-LD, ActivityPub, CSV/JSON export) to ensure **interoperability** with third-party systems.
+
 - **2.5.3**
 Users shall be able to **export their personal data and activity history** (in a portable, machine-readable format) in compliance with **data portability regulations** (e.g., GDPR).
--  **2.5.4**
+
+- **2.5.4**
 The system shall allow **integration with external platforms** (e.g., sustainability apps, social media) where user consent is provided.
 
 ### 2.6 Internationalization & Localization
--   **2.6.1**  
-    The platform shall use **standard language tags (BCP 47)** for all user-facing content, APIs, and data exchange.
+- **2.6.1**  
+The platform shall use **standard language tags (BCP 47)** for all user-facing content, APIs, and data exchange.
     
--   **2.6.2**  
-    The system shall support both **left-to-right (LTR)** and **right-to-left (RTL)** scripts without loss of readability, alignment, or functionality.
+- **2.6.2**  
+The system shall support both **left-to-right (LTR)** and **right-to-left (RTL)** scripts without loss of readability, alignment, or functionality.
     
--   **2.6.3**  
-    The system shall apply **locale-appropriate formats** for **dates, numbers, times, and currencies** based on the user’s selected language/region.
+- **2.6.3**  
+The system shall apply **locale-appropriate formats** for **dates, numbers, times, and currencies** based on the user’s selected language/region.
     
--   **2.6.4**  
-    Language and locale preferences shall be configurable at the **user profile level** and automatically applied across web and mobile applications.
+- **2.6.4**  
+Language and locale preferences shall be configurable at the **user profile level** and automatically applied across web and mobile applications.
     
--   **2.6.5**  
-    The system shall provide a mechanism to **add new languages and locales** without requiring core code changes.
+- **2.6.5**  
+The system shall provide a mechanism to **add new languages and locales** without requiring core code changes.
