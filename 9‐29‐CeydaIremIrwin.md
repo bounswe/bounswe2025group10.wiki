@@ -1,0 +1,2 @@
+- Reviewed the previous requirements in alignment with W3C standards. [#283](https://github.com/bounswe/bounswe2025group10/issues/283)
+- Contributed to the addition of the Ethics & Data Protection section in the [Temporary Requirements](https://github.com/bounswe/bounswe2025group10/wiki/Temporary-Requirements) page. [#290](https://github.com/bounswe/bounswe2025group10/issues/290)
