@@ -17,6 +17,8 @@
 
 ## Berkay Ak
 
+- Created issues for upcoming milestone for mobile part [#327](https://github.com/bounswe/bounswe2025group10/issues/327) [#323](https://github.com/bounswe/bounswe2025group10/issues/323).
+- Revised the mobile repo and planned the needed implementations.
 
 ## Cenk Yılmaz
 
