@@ -35,6 +35,9 @@
 - Planned the redeployment of the old app to kickstart things
 
 ## Mert Kirman
+- Reviewed mobile implementation with the mobile development team.
+- Created an issue for "Sufficient Color Contrast & Scalable Text". [#328](https://github.com/bounswe/bounswe2025group10/issues/328)
+- Updated the roadmap accordingly.
 
 
 ## Samed Kızılhan
