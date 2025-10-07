@@ -21,7 +21,8 @@
 - Revised the mobile repo and planned the needed implementations.
 
 ## Cenk Yılmaz
-
+- Reviewed the old front-end implementation with the team.
+- Reviewed the frontend-related tasks for Milestone 1 and discussed implementation details with teammates.
   
 ## Ceyda İrem Irwin
 - Reviewed mobile implementation as the mobile development team.
