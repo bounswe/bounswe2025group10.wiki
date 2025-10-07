@@ -25,7 +25,9 @@
 
 
 ## Eren Akçin
-
+- Created issues for new requirements added by me last week. [#314](https://github.com/bounswe/bounswe2025group10/issues/314), [#312](https://github.com/bounswe/bounswe2025group10/issues/312), [#311](https://github.com/bounswe/bounswe2025group10/issues/311), [#310](https://github.com/bounswe/bounswe2025group10/issues/310), [#309](https://github.com/bounswe/bounswe2025group10/issues/309), [#308](https://github.com/bounswe/bounswe2025group10/issues/308), [#307](https://github.com/bounswe/bounswe2025group10/issues/307), [#306](https://github.com/bounswe/bounswe2025group10/issues/306)
+- Updated the roadmap for these issues.
+- Planned the redeployment of the old app to kickstart things
 
 ## Mert Kirman
 
