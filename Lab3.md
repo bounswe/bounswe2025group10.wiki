@@ -34,4 +34,5 @@
   
 
 ## Umut Şendağ
-
+- Created the issues [#313](https://github.com/bounswe/bounswe2025group10/issues/313), [#315](https://github.com/bounswe/bounswe2025group10/issues/315), [#316](https://github.com/bounswe/bounswe2025group10/issues/316), [#318](https://github.com/bounswe/bounswe2025group10/issues/318), [#319](https://github.com/bounswe/bounswe2025group10/issues/319), [#320](https://github.com/bounswe/bounswe2025group10/issues/320).
+- Added the issues mentioned before to the roadmap.
