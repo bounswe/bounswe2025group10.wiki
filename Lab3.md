@@ -10,6 +10,10 @@
 
 ## Başar Temiz
 
+- took lab notes 
+- created an issue for the implementation [#317](https://github.com/bounswe/bounswe2025group10/issues/317)
+- distributed work for the milestone as the team leader
+- Created groups for the teams to better communicate (backend, frontend, mobile)
 
 ## Berkay Ak
 
