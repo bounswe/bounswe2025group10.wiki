@@ -22,6 +22,9 @@
 
   
 ## Ceyda İrem Irwin
+- Reviewed mobile implementation as the mobile development team.
+- Created an issue for Consistent & Predictable Navigation [#324](https://github.com/bounswe/bounswe2025group10/issues/324)
+- Updated the roadmap accordingly.
 
 
 ## Eren Akçin
