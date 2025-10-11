@@ -1,6 +1,6 @@
 Here's the completed class diagram for our project, finalised in [Meeting 7](https://github.com/bounswe/bounswe2025group10/wiki/Meeting-7-Notes)
 
-![image](https://github.com/user-attachments/assets/cb976428-3df4-44ca-97d3-0b779737f084)
+![image](https://github.com/user-attachments/assets/d5b7be02-2ec3-46a9-944f-67e8ea128d94)
 
 And the code for the diagram:
 
@@ -8,13 +8,13 @@ And the code for the diagram:
 @startuml
 top to bottom direction
 
-
 class ManagementSystem {
   userManagementSystem: UserManagementSystem
   postManagementSystem: PostManagementSystem
   challengeManagementSystem: ChallengeManagementSystem
   loadData(): boolean
   saveData(): boolean
+
 }
 
 class UserManagementSystem {
@@ -26,6 +26,8 @@ class UserManagementSystem {
   loadUsers(): boolean
   getUserById(id: int): User
   listAllUsers(): List<User>
+  getActivities(user: User): List<ActivityEvent>
+
 }
 
 class PostManagementSystem {
@@ -37,6 +39,7 @@ class PostManagementSystem {
   getPostById(id: int): Post
   getPostsByDate(start: String, end: String): List<Post>
   listAllPosts(): List<Post>
+
 }
 
 class ChallengeManagementSystem {
@@ -47,6 +50,7 @@ class ChallengeManagementSystem {
   changeChallengeReward(challenge: Challenge, reward: Achievement): boolean
   loadChallenges(): boolean
   getChallengeById(id: int): Challenge
+
 }
 
 class SystemAdministrator {
@@ -56,12 +60,17 @@ class SystemAdministrator {
   managementSystem: ManagementSystem
   queryDatabase(query: String): Result
   resetUserPassword(user: User): boolean
+
 }
 
 class User {
   id: int
   profile: Profile
   login(username: String, password: String): boolean
+  
+  addToActivity(event: ActivityEvent): boolean
+
+
 }
 
 class Profile {
@@ -72,11 +81,13 @@ class Profile {
   updateBio(newBio: String): boolean
   logWaste(recycledWaste: Waste): boolean
   getWasteForSummary(String format): List<Waste>
+
 }
 
 class Waste {
   type: String
   possibleTypes: List<String>
+
 }
 
 class Achievement {
@@ -85,6 +96,7 @@ class Achievement {
   description: String
   getAchievementById(id: int): Achievement
   setTitle(newTitle: String): boolean
+
 }
 
 ' DatabaseHandler as a singleton
@@ -93,6 +105,7 @@ class DatabaseHandler <<singleton>> {
   DatabaseHandler()
   {static} getInstance(): DatabaseHandler
   sendQuery(query: String): QueryReturn
+
 }
 
 class Post {
@@ -103,6 +116,7 @@ class Post {
   editText(newText: String): boolean
   reportPost(reportDescription: String): boolean
   getCommentById(commentId: int): Comment
+
 }
 
 class Comment {
@@ -111,6 +125,7 @@ class Comment {
   author: User
   date: String
   editComment(newContent: String): boolean
+
 }
 
 class Challenge {
@@ -123,6 +138,7 @@ class Challenge {
   setDescription(newDesc: String): boolean
   updateProgress(newRecycle: Waste): boolean
   reportChallenge(reportDescription: String): boolean
+
 }
 
 class TipService {
@@ -155,11 +171,22 @@ class TipComment {
   + edit(newContent: String, userId: int): void
 }
 
+' New ActivityEvent class
+class ActivityEvent {
+  activityType: String
+  userId: int
+  date: String
+  --
+}
+
 ManagementSystem "1" --> "1" UserManagementSystem : has a
 ManagementSystem "1" --> "1" PostManagementSystem : has a
 ManagementSystem "1" --> "1" ChallengeManagementSystem : has a
 
+
 SystemAdministrator --|> User : extends
+
+User "0..*" --> "1" ActivityEvent : has >
 
 User "1" --> "1" Profile : has >
 Profile "1" --> "0..*" Achievement : contains >
@@ -182,6 +209,7 @@ Profile "1" --> "0..*" Challenge : updates progress
 TipService "1" *-- "1..*" Tip
 Tip        "1" *-- "0..*" TipComment
 @enduml
+
 ```
 
 ## Reevaluation after feedback:
