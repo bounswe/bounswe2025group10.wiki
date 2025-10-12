@@ -9,6 +9,10 @@ This page collects all the **sequence diagrams** for the core functionalities of
 - [Profile Management](#-profile-management)
 - [Tips System](#-tips-system)
 - [Achievements & Reports](#-achievements--reports)
+- [Activity & Social](#-activity--social)
+- [Dashboard](#-dashboard)
+- [Privacy & Data Rights](#-privacy--data-rights)
+- [Internationalization](#-internationalization)
 - [Challenge System](#%EF%B8%8F-challenge-system)
 - [Waste Tracking](#-waste-tracking)
 - [Admin Moderation](#%EF%B8%8F-admin-use-cases)
@@ -611,6 +615,327 @@ else [DB error]
 end
 @enduml
 ```
+---
+
+### Activity & Social
+- `View own activity history`
+<img width="912" height="437" alt="image" src="https://github.com/user-attachments/assets/32202812-c16a-49c8-a9a3-d14bdf207daa" />
+
+```plantuml
+@startuml
+title View own activity history
+actor User
+participant "Web UI" as UI
+participant ManagementSystem as MS
+participant UserManagementSystem as UMS
+participant DatabaseHandler as DB
+
+User -> UI: Open "My Activity"
+UI -> MS: getActivities(userId=self)
+MS -> UMS: getActivities(User)
+UMS -> DB: SELECT * FROM activities\nWHERE userId=self ORDER BY date DESC
+DB --> UMS: activities[]
+UMS --> MS: activities[]
+MS --> UI: timeline(items)
+@enduml
+```
+
+- `View followed users’ activity feed`
+<img width="1012" height="510" alt="image" src="https://github.com/user-attachments/assets/39b24cab-f9ce-4e48-8aea-acc3f142a102" />
+
+```plantuml
+@startuml
+title View followed users’ activity feed
+actor User
+participant "Web UI" as UI
+participant ManagementSystem as MS
+participant UserManagementSystem as UMS
+participant DatabaseHandler as DB
+
+User -> UI: Open "Following" feed
+UI -> MS: getFollowingFeed(userId)
+MS -> UMS: getFollowing(userId)
+UMS -> DB: SELECT followedId FROM follows WHERE followerId=?
+DB --> UMS: followedIds
+UMS --> MS: followedIds
+MS -> DB: SELECT * FROM activities\nWHERE userId IN (followedIds)\nORDER BY date DESC LIMIT 100
+DB --> MS: feedItems
+MS --> UI: render feed(feedItems)
+@enduml
+```
+
+- `Like an activity`
+<img width="1266" height="656" alt="image" src="https://github.com/user-attachments/assets/4c15f0f6-27e9-4e85-a968-c86671260784" />
+
+```plantuml
+@startuml
+title Like an activity
+actor User
+participant "Web UI" as UI
+participant ManagementSystem as MS
+participant UserManagementSystem as UMS
+participant ActivityEvent as AE
+participant DatabaseHandler as DB
+
+User -> UI: Click Like on Activity A
+UI -> MS: likeActivity(userId, activityId=A)
+MS -> UMS: getUserById(userId)
+UMS -> DB: SELECT * FROM users WHERE id=?
+DB --> UMS: User
+UMS --> MS: User
+MS -> DB: INSERT INTO activity_likes(activityId,userId)\nON CONFLICT DO NOTHING
+DB --> MS: ok
+MS -> DB: UPDATE activities SET likeCount=likeCount+1 WHERE id=A
+DB --> MS: ok
+MS -> AE: addToActivity(ActivityEvent{activityType="LIKE", userId, date})
+AE -> DB: INSERT INTO activities(type,userId,refId,date)\nVALUES('LIKE',userId,A,now)
+DB --> AE: ok
+MS --> UI: likeSuccess (new count)
+@enduml
+```
+- `Comment on an activity`
+<img width="1439" height="524" alt="image" src="https://github.com/user-attachments/assets/3a122578-9aa3-4c44-9a52-b3925a82cd3a" />
+
+```plantuml
+@startuml
+title Comment on an activity
+actor User
+participant "Web UI" as UI
+participant ManagementSystem as MS
+participant UserManagementSystem as UMS
+participant ActivityEvent as AE
+participant DatabaseHandler as DB
+
+User -> UI: Submit comment text on Activity A
+UI -> MS: addActivityComment(userId, A, content)
+MS -> DB: INSERT INTO activity_comments(activityId,userId,content,date)
+DB --> MS: commentId
+MS -> DB: UPDATE activities SET commentCount=commentCount+1 WHERE id=A
+DB --> MS: ok
+MS -> AE: addToActivity(ActivityEvent{activityType="COMMENT", userId, date})
+AE -> DB: INSERT INTO activities(type,userId,refId,date)\nVALUES('COMMENT',userId,commentId,now)
+DB --> AE: ok
+MS --> UI: commentCreated(commentId)
+@enduml
+```
+
+- `Follow another user`
+<img width="1322" height="598" alt="image" src="https://github.com/user-attachments/assets/dd9795bd-959a-4667-9c2a-0b1f37aaa628" />
+```plantuml
+@startuml
+title Follow another user
+actor User
+participant "Web UI" as UI
+participant ManagementSystem as MS
+participant UserManagementSystem as UMS
+participant DatabaseHandler as DB
+
+User -> UI: Click Follow on User U2
+UI -> MS: followUser(follower=userId, followee=U2)
+MS -> UMS: getUserById(U2)
+UMS -> DB: SELECT * FROM users WHERE id=U2
+DB --> UMS: targetUser
+UMS --> MS: User(U2)
+MS -> DB: INSERT INTO follows(followerId,followeeId)\nON CONFLICT DO NOTHING
+DB --> MS: ok
+MS -> ActivityEvent: addToActivity({activityType="FOLLOW", userId, date})
+ActivityEvent -> DB: INSERT INTO activities(type,userId,refId,date)\nVALUES('FOLLOW',userId,U2,now)
+DB --> ActivityEvent: ok
+MS --> UI: followSuccess -> show "Following"
+@enduml
+```
+
+- `Filter activity feed by activity type`
+<img width="1270" height="510" alt="image" src="https://github.com/user-attachments/assets/568cf9f7-641e-4492-b56b-ee617779e451" />
+
+```plantuml
+@startuml
+title Filter activity feed by activity type
+actor User
+participant "Web UI" as UI
+participant ManagementSystem as MS
+participant UserManagementSystem as UMS
+participant DatabaseHandler as DB
+
+User -> UI: Select filter type = {POST|COMMENT|LIKE|WASTE|CHALLENGE...}
+UI -> MS: getFeed(userId, type)
+MS -> UMS: getFollowing(userId)
+UMS -> DB: SELECT followedId FROM follows WHERE followerId=?
+DB --> UMS: followedIds
+UMS --> MS: followedIds
+MS -> DB: SELECT * FROM activities\nWHERE (userId IN (followedIds) OR userId=:self)\nAND activityType=:type ORDER BY date DESC
+DB --> MS: items
+MS --> UI: render filtered items
+@enduml
+
+### Dashboard
+
+- `Dashboard visualization formats`
+<img width="1113" height="674" alt="image" src="https://github.com/user-attachments/assets/4f7b6752-6ef8-4784-8ef9-8e8e128e027b" />
+```plantuml
+@startuml
+title Dashboard visualization formats
+actor User
+participant "Web UI" as UI
+participant ManagementSystem as MS
+participant UserManagementSystem as UMS
+participant Profile
+participant DatabaseHandler as DB
+
+User -> UI: Open Dashboard\nchoose format (chart|table|text)
+UI -> MS: getDashboardData(userId, format)
+MS -> UMS: getUserById(userId)
+UMS -> DB: SELECT * FROM users WHERE id=?
+DB --> UMS: userRecord
+UMS --> MS: User
+MS -> Profile: getWasteForSummary("period=...")\n+ achievements
+Profile -> DB: SELECT waste, achievements\nWHERE userId=...
+DB --> Profile: dataset
+alt format == chart
+  MS --> UI: dataset (to render chart on client)
+else format == table
+  MS --> UI: dataset (tabular)
+else format == text
+  MS --> UI: text summary (computed)
+end
+@enduml
+```
+
+### Privacy & Data Rights
+
+- `Export personal data (JSON/CSV)`
+<img width="1529" height="640" alt="image" src="https://github.com/user-attachments/assets/ccf551d7-1761-4db0-90cb-7e930f7b4661" />
+
+```plantuml
+@startuml
+title Export personal data (JSON/CSV)
+actor User
+participant "Web UI" as UI
+participant ManagementSystem as MS
+participant UserManagementSystem as UMS
+participant PostManagementSystem as PMS
+participant ChallengeManagementSystem as CMS
+participant DatabaseHandler as DB
+
+User -> UI: Request export\n(select JSON or CSV)
+UI -> MS: exportUserData(userId, format)
+MS -> UMS: getUserById(userId)
+UMS -> DB: SELECT * FROM users,profiles,activities\nWHERE userId=?
+DB --> UMS: user+profile+activities
+MS -> PMS: listAllPosts() / comments filtered by userId
+PMS -> DB: SELECT * FROM posts,comments WHERE userId=?
+DB --> PMS: posts+comments
+MS -> CMS: getChallengeById / progress records for user
+CMS -> DB: SELECT * FROM challenges,progress WHERE userId=?
+DB --> CMS: challenges+progress
+MS -> MS: aggregate & transform to {json|csv}
+MS --> UI: download file.{json|csv}
+@enduml
+```
+- Account deletion request and 30-day purge`
+<img width="1484" height="819" alt="image" src="https://github.com/user-attachments/assets/f445730c-1782-4d9d-bf45-d2704fe32694" />
+
+```plantuml
+@startuml
+title Account deletion request and 30-day purge
+actor User
+participant "Web UI" as UI
+participant ManagementSystem as MS
+participant UserManagementSystem as UMS
+participant PostManagementSystem as PMS
+participant ChallengeManagementSystem as CMS
+participant DatabaseHandler as DB
+
+User -> UI: Request account deletion
+UI -> MS: requestAccountDeletion(userId)
+MS -> DB: INSERT INTO deletion_request(userId, due=now+30d)
+DB --> MS: ok
+MS --> UI: Acknowledged (delete within 30 days)
+
+== Daily sweep ==
+MS -> DB: SELECT userId FROM deletion_request\nWHERE due <= today AND processed=false
+DB --> MS: candidateUserIds
+loop for each userId
+  alt legal retention applies
+    MS -> DB: DELETE non-retained rows for userId
+    MS -> DB: MOVE retained rows to legal_hold
+  else no retention
+    MS -> PMS: deletePost/post data for userId
+    PMS -> DB: DELETE FROM posts,comments WHERE userId=?
+    MS -> CMS: purge challenge progress for userId
+    CMS -> DB: DELETE FROM progress WHERE userId=?
+    MS -> UMS: deleteUser(User)
+    UMS -> DB: DELETE FROM users,profiles,activities WHERE userId=?
+  end
+  MS -> DB: UPDATE deletion_request SET processed=true
+end
+@enduml
+```
+
+---
+
+
+### Internationalization
+
+- `Multilingual (EN/TR) with translatable keys`
+<img width="1214" height="597" alt="image" src="https://github.com/user-attachments/assets/80fbff53-b909-4cf5-a410-3e1a83935032" />
+
+```plantuml
+@startuml
+title Multilingual (EN/TR) with translatable keys
+actor User
+participant "Web UI" as UI
+participant ManagementSystem as MS
+participant UserManagementSystem as UMS
+participant Profile
+participant DatabaseHandler as DB
+
+User -> UI: Change language -> "tr-TR"
+UI -> MS: setLocale(userId, "tr-TR")
+MS -> UMS: getUserById(userId)
+UMS -> DB: SELECT * FROM users WHERE id=?
+DB --> UMS: userRecord
+UMS --> MS: User
+MS -> Profile: update locale in profile
+Profile -> DB: UPDATE profiles SET locale='tr-TR' WHERE userId=?
+DB --> Profile: ok
+UI -> MS: reloadLocalizedContent(userId)
+MS -> DB: SELECT key,value FROM i18n WHERE locale='tr-TR'
+DB --> MS: messages (fallback to en-US)
+MS --> UI: messages + locale formats
+@enduml
+
+- `LTR/RTL script application`
+<img width="1283" height="641" alt="image" src="https://github.com/user-attachments/assets/7e133047-94dc-4601-b67f-704e524f391c" />
+
+```plantuml
+@startuml
+title LTR/RTL script application
+actor User
+participant "Web UI" as UI
+participant ManagementSystem as MS
+participant UserManagementSystem as UMS
+participant Profile
+participant DatabaseHandler as DB
+
+User -> UI: Select locale "ar-SA" (RTL)
+UI -> MS: setLocale(userId, "ar-SA")
+MS -> UMS: getUserById(userId)
+UMS -> DB: SELECT * FROM users WHERE id=?
+DB --> UMS: userRecord
+UMS --> MS: User
+MS -> Profile: set locale='ar-SA'
+Profile -> DB: UPDATE profiles SET locale='ar-SA' WHERE userId=?
+DB --> Profile: ok
+UI -> MS: getUiDirection(userId)
+MS -> DB: SELECT locale FROM profiles WHERE userId=?
+DB --> MS: 'ar-SA'
+MS --> UI: direction='rtl'
+UI -> User: Re-render with RTL layout\n(bidi-safe components, mirrored alignment)
+@enduml
+```
+
+---
 
 ### 🗓️ Challenge System
 - `Evaluate Progress`
