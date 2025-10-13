@@ -1,0 +1,6 @@
+- Planned roadmap from milestone one to milestone two
+- Set up customer review meeting
+- presented new requirements during the customer meeting
+- took notes during the customer review meeting
+- opened issues [#299](https://github.com/bounswe/bounswe2025group10/issues/299), [#300](https://github.com/bounswe/bounswe2025group10/issues/300), [#301](https://github.com/bounswe/bounswe2025group10/issues/301), [#302](https://github.com/bounswe/bounswe2025group10/issues/302), [#303](https://github.com/bounswe/bounswe2025group10/issues/303), [#304](https://github.com/bounswe/bounswe2025group10/issues/304)
+- closed issues [#282](https://github.com/bounswe/bounswe2025group10/issues/282), [#288](https://github.com/bounswe/bounswe2025group10/issues/288), [#289](https://github.com/bounswe/bounswe2025group10/issues/289), [#290](https://github.com/bounswe/bounswe2025group10/issues/290)
