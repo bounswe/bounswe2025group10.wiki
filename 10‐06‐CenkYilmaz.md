@@ -1,0 +1,2 @@
+- Reviewed the old front-end implementation with the team.
+- Reviewed the frontend-related tasks for Milestone 1 and discussed implementation details with teammates.
