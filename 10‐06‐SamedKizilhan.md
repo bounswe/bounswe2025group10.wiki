@@ -1,0 +1,5 @@
+- Read the milestone 1 deliverables and discussed the tasks with my teammates.
+- Communicated with the assistant to clarify lab requirements and milestone deliverables. 
+- Created the template for the [Lab3](https://github.com/bounswe/bounswe2025group10/wiki/Lab3) page and added into the Home page.
+- Created issues for the first milestone and added them to the roadmap. [#325](https://github.com/bounswe/bounswe2025group10/issues/325), [#329](https://github.com/bounswe/bounswe2025group10/issues/329), [330](https://github.com/bounswe/bounswe2025group10/issues/330)
+- Created the [Lastly Added Requirements](https://github.com/bounswe/bounswe2025group10/wiki/Lastly-Added-Requirements) page to be able to see all requirements together easily.
