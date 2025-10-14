@@ -2,13 +2,7 @@
 
 ### 1.1 Registration and Login System
 **1.1.1** 
-Users shall be able to register to the platform via selecting an email, username and a password. (The system shall collect only the minimum data necessary for registration and shall provide clear information about data collection purposes during registration.)
-
-**1.1.4** 
-Users shall be presented with a clear, concise privacy policy and terms of service during registration, and explicit consent shall be obtained before account creation. Users must actively acknowledge their understanding and acceptance.
-
-**1.1.5** 
-The system shall provide users access to a privacy dashboard where they can view what personal data is stored, how it is being used, and options to download or delete their data.    
+Users shall be able to register to the platform via selecting an email, username and a password.
 
 ### 1.2 Personal Dashboard
 **1.2.9**
@@ -99,6 +93,15 @@ All access to user personal data by administrators shall be logged with timestam
 
 **2.2.9** 
 The system shall have a documented security incident response plan. In case of a data breach affecting user information, affected users shall be notified within 72 hours in compliance with GDPR requirements.  
+
+**2.2.10** 
+Users shall be presented with a clear, concise privacy policy and terms of service during registration, and explicit consent shall be obtained before account creation. Users must actively acknowledge their understanding and acceptance.
+
+**2.2.11** 
+The system shall provide users access to a privacy dashboard where they can view what personal data is stored, how it is being used, and options to download or delete their data.  
+
+**2.2.12** 
+The system shall collect only the minimum data necessary for registration and shall provide clear information about data collection purposes during registration.
 
 ### 2.3 Quality
 **2.3.6** 
