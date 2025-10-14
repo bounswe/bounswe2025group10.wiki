@@ -17,7 +17,9 @@
 
 
 ## Cenk Yılmaz
-
+- Wrote user scenarios [#337](https://github.com/bounswe/bounswe2025group10/issues/337)
+- Helped with deployment issues
+- Deployed the frontend to my local for development.
   
 ## Ceyda İrem Irwin
 - Deployed backend on local computer
