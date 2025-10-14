@@ -1,5 +1,3 @@
-# Milestone 1 — Demo Scenarios
-
 These scenarios are designed to meet the CMPE451 Lab 4 rubric:
 - **Web** must be **deployed over HTTPS** and use **realistic data**.
 - **Mobile** must demonstrate a **functional Registration/Login** flow; other parts can be coherent **prototypes** with dummy data presented through a natural user scenario.
