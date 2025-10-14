@@ -16,4 +16,4 @@
 - [Lab Meeting Notes](https://github.com/bounswe/bounswe2025group10/wiki/Lab-Meeting-Notes)
 - [Customer Feedback Meeting Notes](https://github.com/bounswe/bounswe2025group10/wiki/Customer-Feedback-Meeting-Notes)
 - [Milestone 1 report](https://github.com/bounswe/bounswe2025group10/wiki/Customer-Milestone-Report) 
-- [Milestone 1 Demo Scenerios] (https://github.com/bounswe/bounswe2025group10/wiki/Milestone-1-Demo-Scenarios)
+- [Milestone 1 Demo Scenerios](https://github.com/bounswe/bounswe2025group10/wiki/Milestone-1-Demo-Scenarios)
