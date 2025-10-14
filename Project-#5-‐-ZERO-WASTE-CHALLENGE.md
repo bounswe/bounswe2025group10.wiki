@@ -116,26 +116,22 @@ A specific token that users acquired through leaderboard rewards that allows use
 
 ## 1.1 Registration and Login System
 - **1.1.1**  
-Users shall be able to register to the platform via selecting an email, username and a password. The system shall collect only the minimum data necessary for registration and shall provide clear information about data collection purposes during registration.  
+Users shall be able to register to the system via selecting an email, username and a password. The system shall collect only the minimum data necessary for registration and shall provide clear information about data collection purposes during registration.  
 
 - **1.1.2**  
-Users shall be able to login to the platform with either his/her email or username and his/her password.  
+Users shall be able to login to the system with either his/her email or username and his/her password.  
 
 - **1.1.3**  
 The authentication system shall support role-based access, including regular user and administrators.  
 
-- **1.1.4**  
-Users shall be presented with a clear, concise privacy policy and terms of service during registration, and explicit consent shall be obtained before account creation. Users must actively acknowledge their understanding and acceptance.  
 
-- **1.1.5**  
-The system shall provide users access to a privacy dashboard where they can view what personal data is stored, how it is being used, and options to download or delete their data.  
 
 ## 1.2 Personal Dashboard
 - **1.2.1**  
 Users shall be able to log their waste entries with waste types and appropriate quantities through the dashboard.  
 
 - **1.2.2**  
-The platform shall provide automated progress visualizations in the form of charts to compare their progress in points for different time periods.  
+The system shall provide automated progress visualizations in the form of charts to compare their progress in points for different time periods.  
 
 - **1.2.3**  
 Users shall be able to customize their visualizations by selecting specific time ranges and waste types.  
@@ -144,7 +140,7 @@ Users shall be able to customize their visualizations by selecting specific time
 The system shall generate weekly and monthly summary reports on waste entries.  
 
 - **1.2.5**  
-The platform shall send these reports via e-mail notifications.  
+The system shall send these reports via e-mail notifications.  
 
 - **1.2.6**  
 Users shall be able to set personal waste reduction challenges for waste types and goal quantities, then track their progress in the dashboard.  
@@ -160,16 +156,16 @@ The dashboard shall support multiple visualization formats (graphical charts, ta
 
 ## 1.3 Community Engagement
 - **1.3.1**  
-The platform shall support mass sustainability challenges created by administrators that all users can contribute to.  
+The system shall support mass sustainability challenges created by administrators that all users can contribute to.  
 
 - **1.3.2**  
-The platform shall have a leaderboard that displays total points of users to rank them based on their contributions.  
+The system shall have a leaderboard that displays total points of users to rank them based on their contributions.  
 
 - **1.3.3**  
 The leaderboard shall feature badges and streak freeze reward for contributors.  
 
 - **1.3.4**  
-The platform shall display collective community impact metrics showing aggregated waste reduction achievements and environmental impact.  
+The system shall display collective community impact metrics showing aggregated waste reduction achievements and environmental impact.  
 
 - **1.3.5**  
 The community dashboard shall include community-level statistics alongside individual rankings to emphasize collaborative progress.  
@@ -179,7 +175,7 @@ The community dashboard shall include community-level statistics alongside indiv
 Users shall be able to create and share posts containing text, images.  
 
 - **1.4.2**  
-The platform shall support hashtags in posts to improve content organization.  
+The system shall support hashtags in posts to improve content organization.  
 
 - **1.4.3**  
 Users shall have profiles with configurable privacy settings, allowing users to choose whether their bio and waste reduction statistics are public, private, or visible only to followers.  
@@ -200,7 +196,7 @@ Users shall be able to view other users' profiles.
 Following functionality shall be used for user recommendations.  
 
 - **1.4.9**  
-The platform shall highlight positive contributions through a featured posts section that showcases impactful sustainability stories and achievements.  
+The system shall highlight positive contributions through a featured posts section that showcases impactful sustainability stories and achievements.  
 
 - **1.4.10**  
 Users shall receive feedback notifications when their posts, tips, or contributions receive engagement (likes, comments) or inspire others.  
@@ -219,7 +215,7 @@ No prior approval shall be required from administrators; challenges shall be aut
 A reporting system with a description shall be in place for inappropriate challenges.  
 
 - **1.5.4**  
-Platform shall recommend challenges for users based on their streak and badge count. The recommendation algorithm shall be transparent and explainable, and users shall be able to view why specific challenges were recommended to them.  
+System shall recommend challenges for users based on their streak and badge count. The recommendation algorithm shall be transparent and explainable, and users shall be able to view why specific challenges were recommended to them.  
 
 - **1.5.5**  
 Administrators shall be able to create and manage mass sustainability challenges.  
@@ -243,7 +239,7 @@ Users shall be able to earn badges that are displayed in their user profiles.
 
 ## 1.8 Sustainability Tips System
 - **1.8.1**  
-The platform shall maintain a database of eco-friendly habits to give as tips.  
+The system shall maintain a database of eco-friendly habits to give as tips.  
 
 - **1.8.2**  
 Tips shall have a title and a description text.  
@@ -309,7 +305,7 @@ The system shall support at least 10,000 concurrent users without significant pe
 The response time for 95% of requests (e.g., logging waste, viewing dashboard) shall not exceed 2 seconds under normal load conditions.  
 
 - **2.1.3**  
-The platform shall generate and deliver weekly/monthly reports to users' emails within 30 seconds of the scheduled time.  
+The system shall generate and deliver weekly/monthly reports to users' emails within 30 seconds of the scheduled time.  
 
 - **2.1.4**  
 Mobile and web applications shall load the dashboard view in less than 3 seconds on a standard internet connection (5 Mbps or higher).  
@@ -328,7 +324,7 @@ User data (e.g., waste entries, email addresses) shall not be shared with third 
 The system shall support role-based access control, ensuring that administrative functions are restricted to authorized users only.  
 
 - **2.2.5**  
-The platform shall comply with data protection regulations such as GDPR, including providing users the ability to delete their account and data upon request.  
+The system shall comply with data protection regulations such as GDPR, including providing users the ability to delete their account and data upon request.  
 
 - **2.2.6**  
 All sensitive user data (including passwords, email addresses, and personal information) shall be encrypted at rest using industry-standard encryption algorithms (e.g., AES-256).  
@@ -340,7 +336,16 @@ The system shall implement and enforce a clear data retention policy. User activ
 All access to user personal data by administrators shall be logged with timestamps and justifications. Audit logs shall be retained for at least 1 year and shall be available for review in compliance investigations.  
 
 - **2.2.9**  
-The system shall have a documented security incident response plan. In case of a data breach affecting user information, affected users shall be notified within 72 hours in compliance with GDPR requirements.  
+The system shall have a documented security incident response plan. In case of a data breach affecting user information, affected users shall be notified within 72 hours in compliance with GDPR requirements. 
+
+- **2.2.10**  
+Users shall be presented with a clear, concise privacy policy and terms of service during registration, and explicit consent shall be obtained before account creation. Users must actively acknowledge their understanding and acceptance.  
+
+- **2.2.11**  
+The system shall provide users access to a privacy dashboard where they can view what personal data is stored, how it is being used, and options to download or delete their data.   
+
+- **2.2.12**  
+The system shall collect only the minimum data necessary for registration and shall provide clear information about data collection purposes during registration.
 
 ## 2.3 Quality
 - **2.3.1**  
@@ -392,7 +397,7 @@ The system shall allow integration with external platforms (e.g., sustainability
 
 ## 2.6 Internationalization & Localization
 - **2.6.1**  
-The platform shall use standard language tags (BCP 47) for all user-facing content, APIs, and data exchange.  
+The system shall use standard language tags (BCP 47) for all user-facing content, APIs, and data exchange.  
 
 - **2.6.2**  
 The system shall support both left-to-right (LTR) and right-to-left (RTL) scripts without loss of readability, alignment, or functionality.  
