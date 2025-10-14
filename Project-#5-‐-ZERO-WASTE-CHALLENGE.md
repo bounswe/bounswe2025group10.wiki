@@ -18,7 +18,8 @@
 |    1.1     |  18.04.2024   |  Organised and reviewed some requirements. (Not finished yet)| Samed, Toprak, Umut
 |    1.2     |  22.04.2024    | Finalised reviewing Functional Requirements. Only Non-Functional Remains. | Samed, Umut
 |    1.3     |  22.04.2024    | Written the Non-functional requirements. | Toprak
-|    2.0     |  10.01.2025    | Revised our requirements from CMPE352 to CMPE451 | CMPE451 Group 10 Team
+|    2.0     |  01.10.2025    | Revised our requirements from CMPE352 to CMPE451 | CMPE451 Group 10 Team
+|    2.1     |  14.10.2025    | Revised and finalized Introduction and Overall Description parts. | Mert Kirman, Samed Kızılhan
 
 ---
 
