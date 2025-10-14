@@ -125,13 +125,12 @@ Users shall be able to login to the system with either his/her email or username
 The authentication system shall support role-based access, including regular user and administrators.  
 
 
-
 ## 1.2 Personal Dashboard
 - **1.2.1**  
 Users shall be able to log their waste entries with waste types and appropriate quantities through the dashboard.  
 
 - **1.2.2**  
-The system shall provide automated progress visualizations in the form of charts to compare their progress in points for different time periods.  
+The system shall provide automated progress visualizations in different forms to compare their progress in points for different time periods.  
 
 - **1.2.3**  
 Users shall be able to customize their visualizations by selecting specific time ranges and waste types.  
