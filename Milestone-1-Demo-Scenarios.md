@@ -1,3 +1,42 @@
+# Demo Structure and User Scenarios
+## 1. Introduction
+Zero Waste Challenge is an innovative mobile and web application that encourages users to recycle waste materials and produce less waste in their daily lives.
+### 1.1. Project Purpose
+The main purpose of the application is to increase environmental awareness, guide individuals to adopt sustainable lifestyle habits, and make recycling activities more enjoyable and motivating through gamification methods.
+### 1.2. Key Features
+Points System: Users earn points by entering the type and quantity of waste materials they recycle
+Leaderboard: Users are ranked according to their scores, creating a competitive environment
+Tips Tab: Sustainability recommendations and eco-friendly lifestyle tips are shared
+Community Tab: Users can share their experiences, achievements, and ideas on a forum-like platform
+### 1.3. Target Audience & User Definition
+Zero Waste Challenge targets individuals of all ages who are environmentally conscious or want to adopt an eco-friendly lifestyle. It is specifically designed for users who are familiar with technology, interested in social responsibility projects, and seeking motivation for sustainable living.
+The users of our platform are individuals who seek to actively track their recycling efforts and contribute to environmental sustainability. To design an application that effectively supports this audience, we must thoroughly understand their motivations and pain points:
+User Motivations:
+Desire to make a positive environmental impact through recycling activities
+Interest in tracking personal recycling progress and seeing tangible results
+Need for community support and shared experiences in sustainability journey
+Seeking gamified and engaging approaches to recycling habit formation
+Want to compete and compare recycling achievements with like-minded individuals
+User Pain Points:
+Difficulty staying motivated without visible progress or feedback on recycling efforts
+Lack of knowledge about proper recycling practices and waste reduction strategies
+Feeling isolated in their sustainability efforts without community support
+Uncertainty about whether their individual recycling actions make a real difference
+Need for practical, actionable sustainability tips that fit into busy lifestyles
+Gaining insight into what drives our users and the challenges they face allows us to shape a platform that aligns with their needs and encourages meaningful, long-term engagement in recycling activities. While the app focuses on tracking recycled materials, we also encourage waste reduction through educational sustainability tips.
+
+### 1.4. Expected Outcomes
+Increased recycling habits among users
+Raised awareness about reducing waste production
+Widespread adoption of sustainable living practices
+Sustained motivation through community support
+Creation of measurable environmental impact
+
+### 1.5. Project Significance
+Considering the global waste problem and climate crisis, encouraging individual behavior changes is of critical importance. Zero Waste Challenge supports sustainable behavior change by transforming recycling from a chore into an enjoyable and rewarding experience.
+
+## 2. User Scenarios
+
 These scenarios are designed to meet the CMPE451 Lab 4 rubric:
 - **Web** must be **deployed over HTTPS** and use **realistic data**.
 - **Mobile** must demonstrate a **functional Registration/Login** flow; other parts can be coherent **prototypes** with dummy data presented through a natural user scenario.
