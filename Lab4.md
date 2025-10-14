@@ -27,6 +27,10 @@
 
 
 ## Eren Akçin
+- Created a new server to host the backend and frontend
+- Configured the code to work properly with new host IPs
+- Deployed backend and frontend on the new server
+- Created a deploy script.
 
 
 ## Mert Kirman
