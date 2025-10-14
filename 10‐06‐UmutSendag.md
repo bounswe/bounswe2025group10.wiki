@@ -1,0 +1,5 @@
+- Created the issues [#313](https://github.com/bounswe/bounswe2025group10/issues/313), [#315](https://github.com/bounswe/bounswe2025group10/issues/315), [#316](https://github.com/bounswe/bounswe2025group10/issues/316), [#318](https://github.com/bounswe/bounswe2025group10/issues/318), [#319](https://github.com/bounswe/bounswe2025group10/issues/319), [#320](https://github.com/bounswe/bounswe2025group10/issues/320).
+- Added the issues mentioned before to the roadmap.
+- Added new sequence diagrams to [Sequence Diagrams](https://github.com/bounswe/bounswe2025group10/wiki/Sequence-Diagram) page.
+- Revised our class diagram in the [Project Class Diagram](https://github.com/bounswe/bounswe2025group10/wiki/Project-Class-Diagram) page.
+- Contributed to the issue [#276](https://github.com/bounswe/bounswe2025group10/issues/276).
