@@ -40,4 +40,5 @@
 
 
 ## Umut Şendağ
-
+- Created a new Digital Ocean droplet with with Eren to deploy our application.
+- Created issues [#333](https://github.com/bounswe/bounswe2025group10/issues/333), [#334](https://github.com/bounswe/bounswe2025group10/issues/334), and [#335](https://github.com/bounswe/bounswe2025group10/issues/335).
