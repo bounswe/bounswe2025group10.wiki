@@ -34,6 +34,10 @@
 
 
 ## Mert Kirman
+- Deployed backend on local computer.
+- Examined the web application.
+- Revised and finalized [Introduction](https://github.com/bounswe/bounswe2025group10/wiki/Project-%235-%E2%80%90-ZERO-WASTE-CHALLENGE#introduction) and [Overall Description](https://github.com/bounswe/bounswe2025group10/wiki/Project-%235-%E2%80%90-ZERO-WASTE-CHALLENGE#overall-description) parts with Samed Kızılhan.
+- Contributed to the [Demo Structure and User Scenarios](https://github.com/bounswe/bounswe2025group10/wiki/Milestone-1-Demo-Scenarios) page, added Introduction section with Samed Kızılhan.
 
 
 ## Samed Kızılhan
