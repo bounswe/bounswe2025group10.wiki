@@ -43,6 +43,8 @@
 ## Samed Kızılhan
 - Revised and finalized [Introduction](https://github.com/bounswe/bounswe2025group10/wiki/Project-%235-%E2%80%90-ZERO-WASTE-CHALLENGE#introduction) and [Overall Description](https://github.com/bounswe/bounswe2025group10/wiki/Project-%235-%E2%80%90-ZERO-WASTE-CHALLENGE#overall-description) parts.
 - Contributed to the [Demo Structure and User Scenarios](https://github.com/bounswe/bounswe2025group10/wiki/Milestone-1-Demo-Scenarios) page, added Introduction section.
+- Reviewed the app web page and created a user to try the app functionalities.
+- Deployed the frontend to my local for development.
 
 
 ## Umut Şendağ
