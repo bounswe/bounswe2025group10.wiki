@@ -15,6 +15,8 @@
 
 ## Berkay Ak
 
+- Tested the android app for the upcoming demo.
+- Wrote the meeting notes[#338](https://github.com/bounswe/bounswe2025group10/issues/338).
 
 ## Cenk Yılmaz
 - Wrote user scenarios [#337](https://github.com/bounswe/bounswe2025group10/issues/337)
