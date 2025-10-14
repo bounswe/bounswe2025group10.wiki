@@ -9,9 +9,9 @@
 
 ## Başar Temiz
 
--Deployed backend on local computer
--Started implementing features for the next Phase
--Solved and debugged errors during deployment.
+- Deployed backend on local computer
+- Started implementing features for the next Phase
+- Solved and debugged errors during deployment.
 
 
 ## Berkay Ak
