@@ -153,7 +153,7 @@ A specific token that users acquired through leaderboard rewards that allows use
 
 ## 1.1 Registration and Login System
 - **1.1.1**  
-Users shall be able to register to the system via selecting an email, username and a password. The system shall collect only the minimum data necessary for registration and shall provide clear information about data collection purposes during registration.  
+Users shall be able to register to the system via selecting an email, username and a password.
 
 - **1.1.2**  
 Users shall be able to login to the system with either his/her email or username and his/her password.  
@@ -167,7 +167,7 @@ The authentication system shall support role-based access, including regular use
 Users shall be able to log their waste entries with waste types and appropriate quantities through the dashboard.  
 
 - **1.2.2**  
-The system shall provide automated progress visualizations in different forms to compare their progress in points for different time periods.  
+The system shall provide automated progress visualizations (graphical charts, tabular data, and text summaries) in different forms to compare their progress in points for different time periods.  
 
 - **1.2.3**  
 Users shall be able to customize their visualizations by selecting specific time ranges and waste types.  
@@ -185,10 +185,7 @@ Users shall be able to set personal waste reduction challenges for waste types a
 Personal challenges shall include deadlines, rewards, and reminders through app notifications.  
 
 - **1.2.8**  
-The dashboard shall feature an achievement panel to encourage user engagement.  
-
-- **1.2.9**  
-The dashboard shall support multiple visualization formats (graphical charts, tabular data, and text summaries) to accommodate different user preferences and accessibility needs.  
+The dashboard shall feature an achievement panel to encourage user engagement.   
 
 ## 1.3 Community Engagement
 - **1.3.1**  
@@ -198,13 +195,10 @@ The system shall support mass sustainability challenges created by administrator
 The system shall have a leaderboard that displays total points of users to rank them based on their contributions.  
 
 - **1.3.3**  
-The leaderboard shall feature badges and streak freeze reward for contributors.  
+The leaderboard shall feature badges for contributors.  
 
 - **1.3.4**  
-The system shall display collective community impact metrics showing aggregated waste reduction achievements and environmental impact.  
-
-- **1.3.5**  
-The community dashboard shall include community-level statistics alongside individual rankings to emphasize collaborative progress.  
+The system shall display collective community impact metrics showing aggregated waste reduction achievements and environmental impact.   
 
 ## 1.4 Social & Sharing
 - **1.4.1**  
@@ -232,13 +226,13 @@ Users shall be able to view other users' profiles.
 Following functionality shall be used for user recommendations.  
 
 - **1.4.9**  
-The system shall highlight positive contributions through a featured posts section that showcases impactful sustainability stories and achievements.  
+The system shall showcase the top three most liked, admin-approved posts on the home page to highlight impactful sustainability stories and achievements.
 
 - **1.4.10**  
-Users shall receive feedback notifications when their posts, tips, or contributions receive engagement (likes, comments) or inspire others.  
+Users shall receive feedback notifications when their posts or tips receive engagement (likes, comments).  
 
 - **1.4.11**  
-Users shall have the option to anonymize their waste reduction statistics in public leaderboards and community features, displaying only an anonymous identifier instead of their username.  
+The system shall allow users to anonymize their identity by displaying an anonymous identifier instead of their username in public leaderboards and on any shared tips or posts.
 
 ## 1.5 Challenge Creation & Moderation
 - **1.5.1**  
@@ -251,7 +245,7 @@ No prior approval shall be required from administrators; challenges shall be aut
 A reporting system with a description shall be in place for inappropriate challenges.  
 
 - **1.5.4**  
-System shall recommend challenges for users based on their streak and badge count. The recommendation algorithm shall be transparent and explainable, and users shall be able to view why specific challenges were recommended to them.  
+The system shall recommend challenges based on users’ streaks and earned badge types. The recommendation shall be rule-based and explainable, allowing users to view the reason behind each recommendation.
 
 - **1.5.5**  
 Administrators shall be able to create and manage mass sustainability challenges.  
