@@ -4,8 +4,7 @@
 
 **Base URL:**  
 ```  
-https://134-209-253-215.sslip.io
-```
+http://209.38.114.201:8000```
 
 ## 📋 Authentication Endpoints
 
