@@ -4,7 +4,8 @@
 
 **Base URL:**  
 ```  
-http://209.38.114.201:8000```
+http://209.38.114.201:8000
+```
 
 ## 📋 Authentication Endpoints
 
