@@ -5,32 +5,32 @@
 Users shall be able to register to the platform via selecting an email, username and a password.
 
 ### 1.2 Personal Dashboard
-**1.2.9**
-The dashboard shall support multiple visualization formats (graphical charts, tabular data, and text summaries) to accommodate different user preferences and accessibility needs.
+**1.2.2**
+The system shall provide automated progress visualizations (graphical charts, tabular data, and text summaries) in different forms to compare their progress in points for different time periods.
 
 ### 1.3 Community Engagement
-**1.3.4** 
-The platform shall display collective community impact metrics showing aggregated waste reduction achievements and environmental impact.
+**1.3.3**
+The leaderboard shall feature badges for contributors.
 
-**1.3.5** 
-The community dashboard shall include community-level statistics alongside individual rankings to emphasize collaborative progress.
+**1.3.4** 
+The system shall display collective community impact metrics showing aggregated waste reduction achievements and environmental impact.
 
 ### 1.4 Social & Sharing
 **1.4.3** 
 Users shall have profiles with configurable privacy settings, allowing users to choose whether their bio and waste reduction statistics are public, private, or visible only to followers. 
 
 **1.4.9** 
-The platform shall highlight positive contributions through a featured posts section that showcases impactful sustainability stories and achievements.
+The system shall showcase the top three most liked, admin-approved posts on the home page to highlight impactful sustainability stories and achievements.
 
 **1.4.10** 
-Users shall receive feedback notifications when their posts, tips, or contributions receive engagement (likes, comments) or inspire others.
+Users shall receive feedback notifications when their posts or tips receive engagement (likes, comments).
 
 **1.4.11** 
-Users shall have the option to anonymize their waste reduction statistics in public leaderboards and community features, displaying only an anonymous identifier instead of their username.
+The system shall allow users to anonymize their identity by displaying an anonymous identifier instead of their username in public leaderboards and on any shared tips or posts.
 
 ### 1.5 Challenge Creation & Moderation
 **1.5.4** 
-Platform shall recommend challenges for users based on their streak and badge count. (The recommendation algorithm shall be transparent and explainable, and users shall be able to view why specific challenges were recommended to them.)
+The system shall recommend challenges based on users’ streaks and earned badge types. The recommendation shall be rule-based and explainable, allowing users to view the reason behind each recommendation.
 
 ### 1.6 Notifications and Engagement
 **1.6.3** 
