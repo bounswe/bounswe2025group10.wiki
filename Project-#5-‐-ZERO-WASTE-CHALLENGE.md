@@ -21,7 +21,7 @@
 |    2.0     |  01.10.2025    | Revised our requirements from CMPE352 to CMPE451 | CMPE451 Group 10 Team
 |    2.1     |  14.10.2025    | Revised and finalized Introduction and Overall Description parts. | Mert Kirman, Samed Kızılhan
 |    2.2     |  18.10.2025    | Updated and added some requirements. | Mert Kirman
-|    2.3     |  19.10.2025    | Updated and added some requirements. | Samed Kızılhan
+|    2.3     |  19.10.2025    | Updated and added some requirements, also updated the glossary accordingly | Samed Kızılhan
 
 ---
 
@@ -78,76 +78,64 @@ Considering the global waste problem and climate crisis, encouraging individual 
 ---
 
 ## Glossary
+Glossary
 
-- **waste**  
-  All recycleable materials or items that are no longer needed or wanted, such as plastic and glass bottles, paper trash etc.
+**waste**  
+All recyclable materials or items that are no longer needed or wanted, such as plastic and glass bottles, paper trash etc.
 
-- **"role-based access"**  
-  An access control mechanism where user permissions are determined by assigned roles (e.g., regular user, administrator).
-  
- - **"administrators"**
-	 Users that are permitted to access the administration system(delete posts or comments, create mass challenges, etc.). More details can be found in [4.3](https://github.com/bounswe/bounswe2025group10/wiki/Project-#5-:-ZERO-WASTE-CHALLENGE#43-moderation-system).
+**waste entry**  
+User-logged information about recycled waste, including waste type(plastic, paper, glass, metal) and quantity(in grams).
 
-- **"automated progress visualizations"**  
-  System-generated graphical representations that show a user's waste reduction or sustainability progress over time.
+**role-based access**  
+An access control mechanism where user permissions are determined by assigned roles (e.g., regular user, administrator).
 
-- **"charts and graphs."**  
-  Visual elements (bar charts, line graphs, pie charts, etc.) used to illustrate data in a clear and easily interpretable manner.
-  
-- **"achievement"**
+**administrators**  
+Users that are permitted to access the administration system (delete posts or comments, create mass challenges, etc.).
 
+**mass sustainability challenges**  
+Large-scale events or initiatives in which multiple users collaborate or compete to achieve shared environmental objectives.
 
+**leaderboard**  
+A ranking system that displays and compares user performance based on the waste recycle.
 
-- **"weekly and monthly summary reports on waste entries."**  
-  Periodic recaps that detail a user's logged waste (e.g., amount and type) over a specified timeframe.
+**badges**  
+Visual tokens that are granted to users for completing certain tasks or reaching milestones.
 
-- **"send these reports via email notifications."**  
-  The platform’s capability to automatically dispatch summary reports to users’ email addresses.
+**hashtags**  
+Keywords prefixed with a '#' symbol, used to categorize content and facilitate discovery of related posts.
 
-- **"set personal waste reduction challenges"**  
-  A feature that allows users to define individual goals or targets for minimizing their waste within a certain period.
+**privacy settings**  
+Configuration options that allow users to control the visibility of their profile information (public, private, or followers-only).
 
-- **"achievement panel"**  
-  A section of the user interface displaying badges earned by the user.
+**database of eco-friendly habits**  
+A curated collection of sustainable practices that users can adopt or learn from.
 
-- **"mass sustainability challenges"**  
-  Large-scale events or initiatives in which multiple users collaborate or compete to achieve shared environmental objectives.
+**moderation system**  
+A set of tools and processes for overseeing user-generated content, ensuring it adheres to community guidelines.
 
-- **"leaderboard"**  
-  A ranking system that displays and compares user performance or contributions (e.g., top waste reducers).
+**reporting system**  
+A mechanism that allows users to report inappropriate content or behavior to system administrators with a description.
 
-- **"badges"**  
-  Visual tokens that are granted to users for completing certain tasks or reaching milestones.
+**activity feed**  
+A chronological, standardized list displaying user activities such as logging waste, earning badges, completing challenges, and posting content.
 
-- **"create and share posts"**  
-  The functionality allowing users to publish content (e.g., updates, achievements, or questions) on the platform.
+**anonymous identifier**  
+A system-generated identifier displayed instead of a username to anonymize user identity on public leaderboards and shared content.
 
-- **"hashtags"**  
-  Keywords prefixed with a ‘#’ symbol, used to categorize content and facilitate discovery of related posts.
+**re-engagement notification**  
+Notifications sent to inactive users to encourage them to return to the application (maximum of two notifications after prolonged inactivity).
 
-- **"personal profiles"**  
-  Dedicated pages for each user, displaying personal details, achievements, and other relevant information.
+**explainable recommendation**  
+A rule-based recommendation system that provides users with clear reasons for why specific challenges are suggested to them based on their earned badges.
 
-- **"bios and waste reduction statistics."**  
-  Profile elements that show a short user description (bio) alongside data reflecting the user’s impact or progress in reducing waste.
+**data retention policy**  
+A documented policy specifying how long user data and activity logs are retained, with automatic purging of data older than the retention period (maximum 2 years for inactive accounts).
 
-- **"achievement page"**  
-  A dedicated section where users can view their accumulated badges, rewards, or progress milestones in a more detailed format.
+**privacy dashboard**  
+A user interface where users can view stored personal data, understand how it is being used, and access options to download or delete their data.
 
-- **"database of eco-friendly habits."**  
-  A curated collection of sustainable practices that users can adopt or learn from.
-
-- **"submit, like and vote on sustainability tips."**  
-  A feature allowing users to contribute new eco-friendly ideas and endorse tips suggested by others.
-
-- **"moderation system"**  
-  A set of tools and processes for overseeing user-generated content, ensuring it adheres to community guidelines.
-  
-- **"streak"**
- The ongoing number of consecutive days, weeks, etc. for doing certain activities(logging waste, contributing in forum, etc.).
-
-- **"streak freeze"**
-A specific token that users acquired through leaderboard rewards that allows user to keep their streaks for one day when they miss it. 
+**audit logs**  
+System logs that record all administrator access to user personal data with timestamps and justifications, retained for at least 1 year for compliance purposes.
 
 ---
 
