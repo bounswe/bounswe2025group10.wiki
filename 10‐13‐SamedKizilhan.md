@@ -1,0 +1,9 @@
+- Revised and finalized [Introduction](https://github.com/bounswe/bounswe2025group10/wiki/Project-%235-%E2%80%90-ZERO-WASTE-CHALLENGE#introduction) and [Overall Description](https://github.com/bounswe/bounswe2025group10/wiki/Project-%235-%E2%80%90-ZERO-WASTE-CHALLENGE#overall-description) parts.
+- Contributed to the [Demo Structure and User Scenarios](https://github.com/bounswe/bounswe2025group10/wiki/Milestone-1-Demo-Scenarios) page, added Introduction section.
+- Reviewed the app web page and created a user to try the app functionalities.
+- Deployed the frontend to my local for development.
+- Attended the group meeting on October 18, 2025.
+- Held a nearly 2-hour meeting with Mert Kirman to revise the [recently added requirements](https://github.com/bounswe/bounswe2025group10/wiki/Recently-Added-Requirements) and evaluate if they are appropriate for our project and do not conflict with old requirements. We updated and finalized [project requirements](https://github.com/bounswe/bounswe2025group10/wiki/Project-%235-%E2%80%90-ZERO-WASTE-CHALLENGE#1-functional-requirements).
+- Updated the [glossary](https://github.com/bounswe/bounswe2025group10/wiki/Project-%235-%E2%80%90-ZERO-WASTE-CHALLENGE#glossary) according to the changes in SRS.
+- Create the issues [#343](https://github.com/bounswe/bounswe2025group10/issues/343), [#344](https://github.com/bounswe/bounswe2025group10/issues/344)
+- Reviewed the issue [#342](https://github.com/bounswe/bounswe2025group10/issues/342)
