@@ -20,6 +20,8 @@
 |    1.3     |  22.04.2024    | Written the Non-functional requirements. | Toprak
 |    2.0     |  01.10.2025    | Revised our requirements from CMPE352 to CMPE451 | CMPE451 Group 10 Team
 |    2.1     |  14.10.2025    | Revised and finalized Introduction and Overall Description parts. | Mert Kirman, Samed Kızılhan
+|    2.2     |  18.10.2025    | Updated and added some requirements. | Mert Kirman
+|    2.3     |  19.10.2025    | Updated and added some requirements. | Samed Kızılhan
 
 ---
 
