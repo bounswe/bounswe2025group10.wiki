@@ -37,10 +37,10 @@ Zero Waste Challenge is an innovative mobile and web application that encourages
 The main purpose of the application is to increase environmental awareness, guide individuals to adopt sustainable lifestyle habits, and make recycling activities more enjoyable and motivating through gamification methods.
 
 ### Key Features
-Points System: Users earn points by entering the type and quantity of waste materials they recycle
-Leaderboard: Users are ranked according to their scores, creating a competitive environment
-Tips Tab: Sustainability recommendations and eco-friendly lifestyle tips are shared
-Community Tab: Users can share their experiences, achievements, and ideas on a forum-like platform
+- **Points System:** Users earn points by entering the type and quantity of waste materials they recycle
+- **Leaderboard:** Users are ranked according to their scores, creating a competitive environment
+- **Tips Tab:** Sustainability recommendations and eco-friendly lifestyle tips are shared
+- **Community Tab:** Users can share their experiences, achievements, and ideas on a forum-like platform
 
 ### Target Audience and User Definition
 Zero Waste Challenge targets individuals of all ages who are environmentally conscious or want to adopt an eco-friendly lifestyle. It is specifically designed for users who are familiar with technology, interested in social responsibility projects, and seeking motivation for sustainable living.
