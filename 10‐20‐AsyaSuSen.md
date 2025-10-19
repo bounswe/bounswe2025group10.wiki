@@ -1,0 +1,5 @@
+- Attended pre-milestone planning meeting
+- Tested the website to find bugs that should be fixed before the milestone
+- Wrote [custormer feedback report](https://github.com/bounswe/bounswe2025group10/wiki/Customer-Feedback-Meeting-Notes)
+- Updated requiremnts and latest additions to requirements page according to customer feedback
+- Created issue [#332](https://github.com/bounswe/bounswe2025group10/issues/332)
