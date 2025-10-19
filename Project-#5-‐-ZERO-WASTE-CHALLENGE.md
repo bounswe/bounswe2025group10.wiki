@@ -22,6 +22,7 @@
 |    2.1     |  14.10.2025    | Revised and finalized Introduction and Overall Description parts. | Mert Kirman, Samed Kızılhan
 |    2.2     |  18.10.2025    | Updated and added some requirements. | Mert Kirman
 |    2.3     |  19.10.2025    | Updated and added some requirements, also updated the glossary accordingly | Samed Kızılhan
+|    2.4     |  19.10.2025    | Just added 3 more waste types. | Samed Kızılhan
 
 ---
 
@@ -85,7 +86,7 @@ Considering the global waste problem and climate crisis, encouraging individual 
 All recyclable materials or items that are no longer needed or wanted, such as plastic and glass bottles, paper trash etc.
 
 **waste entry**  
-User-logged information about recycled waste, including waste type(plastic, paper, glass, metal) and quantity(in grams).
+User-logged information about recycled waste, including waste type(plastic, paper, glass, metal, electronic, oils&fats, organic) and quantity(in grams).
 
 **role-based access**  
 An access control mechanism where user permissions are determined by assigned roles (e.g., regular user, administrator).
@@ -193,7 +194,7 @@ The system shall display collective community impact metrics showing aggregated 
 
 - **1.3.5**  
 The system shall implement a badge system consisting of seven (7) distinct categories:
-  - Four (4) badge categories related to waste types (e.g., plastic, paper, glass, organic)
+  - Four (7) badge categories related to waste types (plastic, paper, glass, metal, electronic, oil&fats, organic)
   - One (1) badge category reflecting total waste recycled
   - One (1) badge category related to user contributions (total count of tips and posts)
   - One (1) badge category for total like count received on a user's contributions
