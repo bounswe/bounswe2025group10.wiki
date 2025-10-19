@@ -1,5 +1,3 @@
-# Latest Requirements
-
 ### 1.2 Personal Dashboard
 **1.2.2**
 The system shall provide automated progress visualizations (graphical charts, tabular data, and text summaries) in different forms to compare their progress in points for different time periods.
