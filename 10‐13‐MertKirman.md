@@ -1,0 +1,8 @@
+- Deployed backend on local computer.
+- Examined the web application.
+- Revised and finalized [Introduction](https://github.com/bounswe/bounswe2025group10/wiki/Project-%235-%E2%80%90-ZERO-WASTE-CHALLENGE#introduction) and [Overall Description](https://github.com/bounswe/bounswe2025group10/wiki/Project-%235-%E2%80%90-ZERO-WASTE-CHALLENGE#overall-description) parts with Samed Kızılhan.
+- Contributed to the [Demo Structure and User Scenarios](https://github.com/bounswe/bounswe2025group10/wiki/Milestone-1-Demo-Scenarios) page, added Introduction section with Samed Kızılhan.
+- Attended the group meeting on October 18, 2025.
+- Held a nearly 2-hour meeting with Samed Kızılhan to revise the [recently added requirements](https://github.com/bounswe/bounswe2025group10/wiki/Recently-Added-Requirements) and evaluate if they are appropriate for our project and do not conflict with old requirements. We updated and finalized [project requirements](https://github.com/bounswe/bounswe2025group10/wiki/Project-%235-%E2%80%90-ZERO-WASTE-CHALLENGE#1-functional-requirements).
+- Created issue [#342](https://github.com/bounswe/bounswe2025group10/issues/342)
+- Reviewed issue [#343](https://github.com/bounswe/bounswe2025group10/issues/343)
