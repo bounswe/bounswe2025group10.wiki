@@ -78,7 +78,6 @@ Considering the global waste problem and climate crisis, encouraging individual 
 ---
 
 ## Glossary
-Glossary
 
 **waste**  
 All recyclable materials or items that are no longer needed or wanted, such as plastic and glass bottles, paper trash etc.
