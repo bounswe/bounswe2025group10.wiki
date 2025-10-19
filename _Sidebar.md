@@ -2,7 +2,7 @@
 
 - [Home](https://github.com/bounswe/bounswe2025group10/wiki)
 - [Project Requirements & Glossary](https://github.com/bounswe/bounswe2025group10/wiki/Project-%235-%E2%80%90-ZERO-WASTE-CHALLENGE)
-- [Lastly Added Requirements](https://github.com/bounswe/bounswe2025group10/wiki/Lastly-Added-Requirements)
+- [Recently Added Requirements](https://github.com/bounswe/bounswe2025group10/wiki/Recently-Added-Requirements)
 - [Communication Plan](https://github.com/bounswe/bounswe2025group10/wiki/Communication-Plan)
 - [Issue Conventions](https://github.com/bounswe/bounswe2025group10/wiki/Issue-Conventions)
 - [Project Class Diagram](https://github.com/bounswe/bounswe2025group10/wiki/Project-Class-Diagram)
