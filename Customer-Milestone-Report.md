@@ -48,11 +48,7 @@
 ---
 
 ## 7. Individual Contributions
-<!-- List the specific contributions made by each team member during this milestone. Example: -->
 
 | Team Member | Main Contributions |
 |--------------|-------------------|
-|              |                   |
-|              |                   |
-
----
+| **Başar Temiz** | Implemented the **admin panel** and **login/signup** functionality in the old codebase. In the new code, implemented **signals** for **A2C (Activity to Content) activity events**, created the **A2C activity event model**, and integrated **Activity Streams 2.0 standards** with an `as2_json` field for standardized event representation. <br><br>Additionally, as the **team leader**, organized **extra team meetings**, created the **Milestone Report draft** ([#331](https://github.com/bounswe/bounswe2025group10/issues/331)), and opened/managed key issues such as the **Activity Event issue** ([#313](https://github.com/bounswe/bounswe2025group10/issues/313)) and **Signal implementation issue** ([#316](https://github.com/bounswe/bounswe2025group10/issues/316)). Completed related PR [#339](https://github.com/bounswe/bounswe2025group10/pull/339). |
