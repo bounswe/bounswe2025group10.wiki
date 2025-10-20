@@ -1348,6 +1348,72 @@ Authorization: Bearer <access_token>
   }
   ```
 
+## 🎯 Activity Event API
+
+### 1. Get Activity Events
+- **URL**: `/api/activity-events/`  
+- **Method**: `GET`  
+- **Description**: Retrieves a list of activity events recorded within the system.  
+  By default, it returns **all events**. If the user wants a **paginated response**, they can include the `page` query parameter.  
+  Each event follows the **Activity Streams 2.0** standard and is represented in the `as2_json` field for consistency and interoperability.
+
+- **Query Parameters**:
+  | Parameter | Type | Description |
+  |------------|------|-------------|
+  | `page` | integer (optional) | Specifies the page number for paginated results. If omitted, all events are returned. |
+
+- **Headers Required**:
+  ```
+  Authorization: Bearer <access_token>
+  ```
+- **Example Requests**:
+- Get all events (non-paginated):
+  ```
+  GET /api/activity-events/
+  ```
+- Get paginated events:
+  ```
+  GET /api/activity-events/?page=2
+  ```
+
+
+- **Success Response** (200 OK)
+  ```json
+  {
+    "@context": "https://www.w3.org/ns/activitystreams",
+    "type": "Collection",
+    "totalItems": 42,
+    "items": [
+      {
+        "id": 21,
+        "type": "Create",
+        "actor_id": 7,
+        "object_type": "Post",
+        "object_id": "45",
+        "community_id": null,
+        "visibility": "public",
+        "summary": "user123 created a post",
+        "published_at": "2025-10-20T18:24:00Z",
+        "as2_json": {
+          "@context": "https://www.w3.org/ns/activitystreams",
+          "type": "Create",
+          "actor": { "type": "Person", "id": 7 },
+          "object": { "type": "Post", "id": "45" },
+          "published": "2025-10-20T18:24:00Z"
+        }
+      }
+    ]
+  
+
+- **Error Responses**
+- **400 Bad Request**
+  ```
+  { "error": "Invalid filter, date format, or ordering parameter." }
+  ```
+- **403 Forbidden**
+  ```
+  { "error": "You do not have permission to perform this action." }
+  ```
 
 
 ### ❗ Notes
