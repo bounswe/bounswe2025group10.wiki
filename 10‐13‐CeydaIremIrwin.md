@@ -1,0 +1,8 @@
+- Deployed backend on local computer.
+- Examined the web application.
+- Reviewed Use Case and Class Diagrams made by Umut Şendağ. [#276](https://github.com/bounswe/bounswe2025group10/issues/276)
+- Examined the mobile application after migration to Expo. [#323](https://github.com/bounswe/bounswe2025group10/issues/323)
+- Made some [adjustments](https://github.com/bounswe/bounswe2025group10/commit/7ea482fa00e50bd2573eb6800095b29fff00dc00) to the migration branch.
+- Attended the group meeting on October 18, 2025.
+- Took [meeting notes](https://github.com/bounswe/bounswe2025group10/wiki/Meeting-5-Notes-.) of the meeting on October 18, 2025.
+- Refreshed my React Native knowledge. [#321](https://github.com/bounswe/bounswe2025group10/issues/321)
