@@ -41,11 +41,22 @@ Suzan discovers the app through a TikTok video showing students competing in a r
 
 ### Week 2-3: Building Habits & Strategy
 - Reads **Tips**: "Electronics contain valuable materials"
-- Realizes she has old phones and earphones in her drawer
+- Realizes she has an old phone and an earphone in her drawer
+- She takes the electronic wastes to the municipality's waste collection center.
 - **Major entry**: Old phone (150g) + broken earphones (50g) → 120 points
-- Joins her first **Community Challenge**: "Campus Clean Week" - collect 2kg of recyclables
-- Creates a **Personal Challenge**: "Recycle 1kg plastic weekly"
-- Shares her progress on the **Community Tab**: "Dorm room recycling tips from a broke student 😅"
+- Joins her first **Community Challenge**: "Campus Clean Week" - collect 2kg of recyclables in two weeks
+- Creates a **Personal Challenge**: "Recycle 1kg plastic in this week"
+- Shares some sustainability tips on the **Tips Tab**:
+- 🌿 3 Easy Dorm Room Recycling Tips from an Eco-Conscious Student ♻️
+    - Living green starts right in your dorm!
+    - Here’s how to make a difference without leaving your room:
+
+    - 1️⃣ Separate smartly – Keep a small bin for paper, one for plastics, and one for cans.
+    - 2️⃣ Reuse creatively – Turn jars into pen holders or decor instead of tossing them.
+    - 3️⃣ Donate, don’t dump – Clothes or items you don’t need can find a second life.
+
+    - Small steps. Big impact. 🌎💚
+    - #SustainableLiving #EcoStudent #GreenCampus
 - Gets positive feedback and 89 likes
 - **Total point: 1450 Ranking: 267th**
 
@@ -54,13 +65,13 @@ Suzan discovers the app through a TikTok video showing students competing in a r
 - Completes "Campus Clean Week" challenge with 2.5kg collected
 - **Leaderboard**: Climbs to 198th place with 1,850 points
 - Posts in **Community**: "How I convinced my roommates to recycle" - becomes a popular thread
-- Organizes a recycling competition with her roommates
+- She competes with her roommates on the leaderboard.
 
 ### One Month Result
 - **Total Points**: 2,100 points
 - **Leaderboard**: 198th place
-- **Achievements**: 3 badges earned (First 100 Points, Goal Crusher, Community Helper)
-- **Community**: Inspired 45 students in the campus
+- **Achievements**: 3 badges earned (First 500 Points, Goal Crusher, Community Helper)
+- **Community and Tips**: She inspired students across her campus and beyond.
 - **Impact**: Inspired 8 friends to download the app
 
 **Key Features Demonstrated**: Points System, Tips Tab, Leaderboard (competitive motivation), Personal Challenges, Community Challenges, Achievements, Community Tab
