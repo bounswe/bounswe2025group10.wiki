@@ -7,6 +7,16 @@
 http://209.38.114.201:8000
 ```
 
+# Admin User For Test
+We will use this admin user for testing our application
+```json
+  {
+      "email": "admin@example.com",
+      "password": "admin123"
+  }
+  ```
+
+
 ## 📋 Authentication Endpoints
 
 ### 1. Sign Up
