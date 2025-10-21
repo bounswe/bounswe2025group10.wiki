@@ -178,6 +178,63 @@ These scenarios are designed to meet the CMPE451 Lab 4 rubric:
 - Plain-language tips with icons and short descriptions.
 
 ---
+## **Mobile — Scenario 6: Admin Content Review**
+
+### **Objective**  
+On mobile, an admin views reported posts, users, challenges, and comments through the admin panel to monitor community safety and content quality.
+
+### **Why this scenario**  
+Validates admin access and shows how administrators can inspect all types of reported content directly from their device.
+
+
+### **Pre-demo data to seed**
+- 3 reported posts with reasons (SPAM, INAPPROPRIATE)  
+- 2 reported users with bios and report details  
+- 2 reported challenges with creator and participant info  
+- 2 reported comments with parent post references  
+
+
+### **Flow (≈3–4 min)**
+
+1. **Login as Admin**  
+   - Launch app → Login using `admin@example.com` / `admin123`  
+   - System recognizes admin credentials and opens the **Admin Panel** instead of the regular Home screen  
+
+2. **Access Admin Dashboard**  
+   - Dashboard shows a summary view with logout option  
+
+3. **View Reported Posts**  
+   - Tap **Posts** → List of reported posts appears  
+
+4. **View Reported Users**  
+   - Tap **Users** → Display reported users list  
+
+5. **View Reported Challenges**  
+   - Tap **Challenges** → Show reported challenges with title, description, and creator info  
+
+6. **View Reported Comments**  
+   - Tap **Comments** → View reported comments with text, parent post, and reporter details  
+
+7. **Navigation Between Sections**  
+   - Use bottom navigation to move between content types  
+   - Back arrow returns to main Admin Dashboard  
+   - Consistent layout across all sections  
+
+
+### **Success criteria**
+- Admin login redirects correctly to the Admin Panel  
+- All four content types (Posts, Users, Challenges, Comments) display properly  
+- Navigation between tabs is seamless and responsive  
+- All content details are visible and clearly structured  
+
+
+### **Inclusive UX notes**
+- Large, accessible touch targets (≥44×44 pt)  
+- Clear text hierarchy for content and metadata  
+- Consistent header and navigation design across tabs  
+
+---
+
 
 ## Data Seeding (Suggested)
 
