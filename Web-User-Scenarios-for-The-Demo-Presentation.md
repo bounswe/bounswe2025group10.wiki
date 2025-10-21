@@ -44,7 +44,7 @@ Suzan discovers the app through a TikTok video showing students competing in a r
 - Realizes she has an old phone and an earphone in her drawer
 - She takes the electronic wastes to the municipality's waste collection center.
 - **Major entry**: Old phone (150g) + broken earphones (50g) → 120 points
-- Joins her first **Community Challenge**: "Campus Clean Week" - collect 2kg of recyclables in two weeks
+- Joins her first **Community Challenge**: "Clean Campus" - collect 2kg of recyclables in two weeks
 - Creates a **Personal Challenge**: "Recycle 1kg plastic in this week"
 - Shares some sustainability tips on the **Tips Tab**:
 - 🌿 3 Easy Dorm Room Recycling Tips from an Eco-Conscious Student ♻️
