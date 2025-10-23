@@ -19,3 +19,4 @@
 - [Milestone 1 Demo Scenerios](https://github.com/bounswe/bounswe2025group10/wiki/Milestone-1-Demo-Scenarios)
 - [End Points](https://github.com/bounswe/bounswe2025group10/wiki/End-Points)
 - [Web User Scenarios for the Demo](https://github.com/bounswe/bounswe2025group10/wiki/Web-User-Scenarios-for-The-Demo-Presentation)
+- [Milestone 1 Demo Presentation Notes](https://github.com/bounswe/bounswe2025group10/wiki/Milestone-1-Demo-Presentation-Notes)
