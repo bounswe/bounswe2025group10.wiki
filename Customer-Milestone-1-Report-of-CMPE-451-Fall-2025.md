@@ -2,11 +2,31 @@
 # Customer Milestone Report
 
 ## 1. Summary of Project Status
-<!-- Summarize the current status of the project.
-     Mention what has been completed so far, what is in progress, and any delays or issues. -->
+The application is successfully deployed and running on a Digital Ocean Droplet. It currently includes several core features that enable users to track, share, and compete in waste reduction efforts through an engaging and community-driven platform.
+
+**Current Features:**
+1. Logging of waste and graphical visualization of all recorded data.  
+2. Tips section where users can share advice and interact through likes/dislikes.  
+3. Challenges section for users to create and join public or private challenges.  
+4. Achievements section displaying completed challenges.  
+5. Leaderboard page showcasing users’ contributions and promoting friendly competition.  
+6. Community page for social interaction through posts, comments, and reactions.  
+7. User profiles with editable bios and profile pictures.
 
 ### 1.1 Planned Changes Moving Forward
-<!-- Describe any upcoming changes, improvements, or re-alignments planned for the next phase. -->
+To enhance user engagement, accessibility, and data integrity, several updates and new features are planned for future releases.
+
+**Upcoming Additions:**
+- Type-based (e.g., 500 g of plastic, 200 g of metal) and timed (e.g., 1 week, 2 days) challenges.  
+- Measures to prevent users from abusing the challenge system.  
+- Creation of badges for completed challenges.  
+- Verification mechanisms for logged waste entries.  
+- Accessibility improvements: dark mode, multilingual support, scalable text, keyboard navigation, and localized date formats.  
+- Help section with reference weights for common waste items.  
+- Compliance with security and privacy standards for user data.  
+- Transparent communication to users about privacy policies.  
+- Follow/unfollow system in the community page to view posts from followed users.
+
 
 ---
 
