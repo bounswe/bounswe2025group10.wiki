@@ -1,9 +1,17 @@
+Suggestions:
+	1.	There could be an “Invite a Friend” option.
+	2.	Instead of entering recycled waste inputs by grams, we could find a simpler way for users. For example, they could select “1 plastic bottle,” and the app could handle the gram calculation internally.
+	3.	Users could be asked to share photos to verify their inputs. (My comment: This might not be very practical, since we can’t be sure if the uploaded photos are genuine. So there may not be much we can do about this.)
+	4.	Users could be informed about the locations of recycling centers, especially for electronic waste. If necessary, similar information can also be provided for other waste types.
+	5.	In the “Tips” section, different methods can be used to motivate users to recycle. It could also remind them that recycling can have financial benefits.
+	6.	If the CO2 emission value is going to remain, we can calculate it ourselves using reasonable coefficients instead of relying on an API.
+	7.	If users join multiple challenges — for example, recycling plastic waste — their progress might automatically increase in more than one challenge. A control mechanism should be created for this so that each challenge is evaluated separately.
+	8.	If a user enters an unusually large amount of waste, there should be a verification mechanism that warns the user and asks for proof. They might have entered it by mistake, so a warning would make sense.
 
-1. Invite a friend seçeneği olabilir.
-2. Geri dönüştürülen atık girdisini gram üzerinden yapmaktansa kullanıcıların zorlanmayacağı başka bir yol bulunabilir. Örneğin bir adet plastik şişe şeklinde girilebilir, sonrasında gram hesabı app içinde yapılabilir.
-3. Girdileri doğrulamak için fotoğraf paylaşılması istenebilir. (kendi yorumum: Pek uygulanabilir gibi durmuyor, çünkü gerçek fotoğraflar yüklendiğinden de emin olamayız. O yüzden bu konuda yapacak pek bir şey yok gibi.)
-4. Özellikle Elektronik atıklar için geri dönüşüm merkezlerinin konumları hakkında kullanıcılar bilgilendirilebilir. Diğer atık türleri ile ilgili de gerekli ise aynı şekilde bilgilendirme yapılabilir.
-5. Tips bölümünde kullanıcıları geri dönüşüme motive etmek için farklı yöntemler kullanılabilir. Özellikle mali açıdan da karlı bir şey olduğu hatırlatılabilir.
-6. CO2 emisyon değeri kalacak ise API kullanmak yerine mantıklı katsayılar araştırılarak kendimiz hesaplayabiliriz.
-7. Challenge lardan birden fazlasına kayıt olunması durumunda diyelim ki plastik atık geri dönüştürdük iki challenge'da da otomatik ilerleme oluyor. Bununla ilgili bir kontrol mekanizması oluşturulmalı. Yani her bir challenge özel olarak değerlendirilmeli.
-8. Çok fazla miktarda atık girdisi yapılması durumunda bir denetim mekanizması ile kullanıcı uyarılabilir ve kanıt sunması istenebilir. Belki de yanlışlıkla girmiş olabileceği için uyarılması gerekir.
+⸻
+
+Notes (for internal use, not for the customer):
+	1.	Dark mode will be added.
+	2.	Multi-language support will be included.
+	3.	Text size will be adjustable in Settings.
+	4.	A “show/hide password” feature can be added to the Sign Up and Sign In pages.
