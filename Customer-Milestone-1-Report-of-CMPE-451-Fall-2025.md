@@ -35,8 +35,29 @@ To enhance user engagement, accessibility, and data integrity, several updates a
 ---
 
 ## 2. Customer Feedback and Reflections
-<!-- Summarize key feedback received from the customer.
-     Reflect on how this feedback has influenced your project direction or priorities. -->
+During this milestone, feedback was received both during the **Customer Feedback Meeting with the TA** and the **Milestone 1 Presentation**. The feedback provided valuable insights into improving the system’s functionality, usability, and overall user engagement.
+
+### 2.1 Summary of Feedback
+
+- The customer suggested adding an **“Invite a Friend”** feature to encourage user participation and community growth.  
+- Instead of entering recycled waste by weight (grams), users could select predefined items (e.g., **“1 plastic bottle”**) and let the system handle internal gram calculations.  
+- Users could optionally **upload photos** to verify their inputs, though practicality concerns were raised about the reliability of such images.  
+- The app could include information about **recycling center locations**, especially for **electronic waste**, with the possibility of extending this to other waste types.  
+- The **Tips** section could be expanded to motivate users through varied content and highlight the **financial benefits** of recycling.  
+- The **CO₂ emission calculation** could be handled internally with reasonable coefficients instead of relying on an API.  
+- A **control mechanism** should ensure that joining multiple challenges does not automatically inflate progress across all challenges.  
+- A **verification warning** could be shown if users input unusually large amounts of waste, prompting them to confirm or adjust their entry.  
+- Additional usability improvements were also confirmed:  
+  - **Dark Mode** support  
+  - **Multi-language support**  
+  - **Adjustable text size** in settings  
+  - **Show/Hide password feature** for sign-in and sign-up pages  
+
+### 2.2 Reflections
+
+The feedback helped the team identify areas where **user convenience** and **data reliability** could be better balanced. While certain suggestions, such as image verification, may pose feasibility challenges, others — like simplified waste entry, clearer feedback mechanisms, and UI personalization — offer practical ways to improve the user experience.  
+
+Following the discussion, the team also refined the **requirement structure** to ensure consistency and clarity, separating functional and non-functional requirements and standardizing terminology (e.g., using *“system”* instead of *“platform”*). These reflections will guide the next development phase, ensuring the project aligns more closely with user needs and customer expectations.
 
 ---
 
