@@ -84,13 +84,22 @@ Following the discussion, the team also refined the **requirement structure** to
 ---
 
 ## 6. Requirements Addressed in This Milestone
-<!-- List which functional and non-functional requirements have been implemented or partially implemented. Example: -->
 
-| Requirement ID | Description | Status (Implemented/Partially/Not Yet) |
-|----------------|-------------|----------------------------------------|
-|                |             |                                        |
-|                |             |                                        |
-
+| Requirement Catagory | Requirement IDs |
+|----------------|--------------------|
+| Registration and Login System| 1.1.1, 1.1.2, 1.1.3 |
+| Personal Dashboard | 1.2.1, 1.2.2(partially), 1.2.6, 1.2.8 |
+| Community Engagement| 1.3.1, 1.3.2 |
+| Social & Sharing| 1.4.1, 1.4.2, 1.4.4, 1.4.5, 1.4.7, |
+| Challenge Creation & Moderation | 1.5.1, 1.5.2, 1.5.3, 1.5.5 |
+| User Profile Picture and Title | 1.7.1 |
+| Sustainability Tips System | 1.8.1, 1.8.2, 1.8.3(partially) |
+| Moderation System | 1.9.1, 1.9.2 |
+| Performance | 2.1.1, 2.1.2, 2.1.4 |
+| Security-Privacy | 2.2.1, 2.2.2, 2.2.4, 2.2.6 |
+| Quality | 2.3.1, 2.3.2, 2.3.3, 2.3.4 |
+| Accessibility | 2.4.3, 2.4.4 |
+| Interoperability & Portability | 2.5.1, 2.5.2 |
 ---
 
 ## 7. Individual Contributions
