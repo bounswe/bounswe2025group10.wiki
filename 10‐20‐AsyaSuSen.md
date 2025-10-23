@@ -1,4 +1,4 @@
 - Attended Milestone presentations of other groups to take notes and tips and shared it with our group before the presentation
-- Attended pre milestone report meeting and pre milestone presentation meeting 
+- Attended pre-milestone report meeting and pre-milestone presentation meeting 
 - Combined customer meeting notes and milestone 1 presentation notes to write the customer feedback part of the Milestone 1 Report.
-- Created issue [#359](https://github.com/bounswe/bounswe2025group10/issues/359)
+- Created and closed the issue [#359](https://github.com/bounswe/bounswe2025group10/issues/359)
