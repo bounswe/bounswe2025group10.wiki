@@ -22,10 +22,14 @@ To enhance user engagement, accessibility, and data integrity, several updates a
 - Creation of badges for completed challenges.  
 - Verification mechanisms for logged waste entries.  
 - Accessibility improvements: dark mode, multilingual support, scalable text, keyboard navigation, and localized date formats.  
-- Help section with reference weights for common waste items.  
+- Some way to help users to measuse their weight.  
 - Compliance with security and privacy standards for user data.  
 - Transparent communication to users about privacy policies.  
 - Follow/unfollow system in the community page to view posts from followed users.
+- An invite a friend feature to the application for user encouragement.
+- Some way to inform users about nearby recycling centers may be added.
+- We will change our CO2 emission calculation method to not be reliant on an external API.
+- A show password and hide password option can be added to the signup and login pages.
 
 
 ---
