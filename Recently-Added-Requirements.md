@@ -37,7 +37,7 @@ The system shall allow users to anonymize their identity by displaying an anonym
 
 ### 1.5 Challenge Creation & Moderation
 **1.5.4** 
-The system shall recommend challenges based on users’ streaks and earned badge types. The recommendation shall be rule-based and explainable, allowing users to view the reason behind each recommendation.
+The system shall recommend challenges based on users’ earned badge types. The recommendation shall be rule-based and explainable, allowing users to view the reason behind each recommendation.
 
 ### 1.6 Notifications and Engagement
 **1.6.3** 
