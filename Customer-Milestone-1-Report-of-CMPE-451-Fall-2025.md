@@ -62,18 +62,56 @@ Following the discussion, the team also refined the **requirement structure** to
 ---
 
 ## 3. List and Status of All Project Deliverables
-<!-- Provide a table or list of deliverables with their current status. Example below: -->
 
-| Deliverable Name | Description | Status (Completed/In Progress/Planned) | Responsible Member |
-|------------------|-------------|----------------------------------------|--------------------|
-|                  |             |                                        |                    |
-|                  |             |                                        |                    |
+| Deliverable Name | Description | Status (Completed / In Progress / Planned) | Responsible Member |
+|------------------|-------------|--------------------------------------------|--------------------|
+| Revised Software Requirements Specification (SRS) | Updated requirements document reflecting the latest customer feedback and system scope. Includes functional and non-functional requirements with traceability. | **Completed** | All Members |
+| Revised Software Design (UML Diagrams) | Updated class, sequence, and activity diagrams to match the implemented backend and mobile components. | **Completed** | Umut Şendağ |
+| Team Development Policies | Established and documented communication plan, branching strategy, commit message conventions, and code review process in the wiki. | **Completed** | All Members |
+| Project Plan | Project timeline with milestones, sprint schedule, and task allocation, tracked via GitHub Projects and wiki updates. | **Completed** | All Members |
+| Weekly Reports and Meeting Notes | Weekly progress reports and meeting summaries uploaded to the wiki; includes retrospectives and sprint outcomes. | **Completed** | All Team Members (rotating weekly reporter) |
+| Milestone Review | Summary of work done so far, reflections, feedback from customer, and planning for next iteration. | **Completed** | All  Members |
+| Individual Contributions | Detailed breakdown of each member’s tasks, responsibilities, and linked issues/commits for transparency and evaluation. | **Completed** | Each Individual Member |
+| Pre-release Version of Software | First deployable beta version (v0.x.0-beta) containerized via Docker and deployed on a DigitalOcean droplet; includes web and Android apps. | **Completed** | All Members |
+
 
 ---
 
 ## 4. Evaluation of Deliverables and Impact on Project Plan (Reflection)
-<!-- Reflect on the progress and quality of each deliverable.
-     Discuss how current progress impacts your project timeline and future milestones. -->
+
+### Overall Evaluation
+Our team successfully met the main objectives for Customer Milestone 1. The majority of deliverables — including the updated Software Requirements Specification (SRS), project plan, and pre-release software — were completed on schedule. The deployment on the DigitalOcean droplet and functional demo both ran error-free during internal testing.  
+The core workflow and policies defined in this milestone have already improved coordination and code quality across the team.
+
+---
+
+### What Went Well
+- **Timely completion of functional deliverables:** The SRS and project plan were finalized early, allowing implementation to proceed without ambiguity.  
+- **Smooth collaboration and workflow:** The branching and commit policies helped maintain a clean and reviewable Git history. Pull requests and issues were used consistently for task tracking.  
+- **Successful pre-release deployment:** The containerized application was deployed to DigitalOcean as planned, and the Android APK was built and distributed internally for testing.  
+- **Effective communication:** Weekly reports and structured meetings enabled the team to detect blockers quickly and resolve them before they escalated.  
+- **Customer feedback integration:** Feedback from the customer demo was incorporated into the revised SRS and design documents, ensuring that priorities for the next milestone align with user expectations.
+
+---
+
+### Challenges and Areas for Improvement
+- **Ongoing design revisions:** UML diagrams and certain architecture updates lagged slightly behind the implementation. The team decided to refine them after deployment to ensure consistency with the final codebase.  
+- **Uneven task distribution:** Some backend-heavy tasks (e.g., authentication, data visualization) required additional support late in the milestone. For the next cycle, clearer sub-tasking and early pairing sessions will be applied.  
+- **Documentation maintenance:** Weekly reports were maintained well, but some meeting notes and reflection sections were delayed in merging to the wiki. This will be streamlined by assigning a documentation owner each sprint.
+
+---
+
+### Impact on the Project Plan
+- **Schedule adjustments:** The project remains on track, but additional time in the next milestone will be dedicated to finalizing UML diagrams and expanding automated tests.  
+- **Refinement of priorities:** Non-functional improvements (e.g., verification, accessibility) will be elevated to high priority to ensure product maturity.  
+- **Improved estimation:** The team observed that early sprint estimations were optimistic, especially for backend tasks. Future sprints will include more detailed story-point calibration and buffer allocation.  
+
+---
+
+### Reflection Summary
+In summary, Milestone 1 established a strong technical and organizational foundation for the project. Core deliverables were completed successfully, the product reached a functional beta state, and internal processes matured significantly.  
+For the next milestone, the focus will move toward design refinement, verification, testing, and user-experience improvements. The project plan has been updated accordingly to include more time for QA and documentation, while maintaining flexibility for new customer feedback and feature suggestions.
+
 
 ---
 
