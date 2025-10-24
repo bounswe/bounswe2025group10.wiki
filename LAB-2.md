@@ -18,6 +18,8 @@
  
 
 ## Berkay Ak
+- Discussed with my teammates about which of the W3C Guidelines to add.
+- Helped finalizing creating requirements about W3C Guidelines.
 
 ## Cenk Yılmaz
 - Analyzed earlier requirements in relation to W3C standards [#283](https://github.com/bounswe/bounswe2025group10/issues/283)  
