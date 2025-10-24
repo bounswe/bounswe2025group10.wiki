@@ -1,0 +1,5 @@
+- Created the issues [#333](https://github.com/bounswe/bounswe2025group10/issues/333), [#334](https://github.com/bounswe/bounswe2025group10/issues/334), [#335](https://github.com/bounswe/bounswe2025group10/issues/335), [#340](https://github.com/bounswe/bounswe2025group10/issues/340).
+- Added the issues mentioned before to the roadmap.
+- Worked on deployment of the application to Digital Ocean.
+- Revised our code generation script to create relevant data rather than random data.
+- Worked on creating a helper for event log creation using Django signals.
