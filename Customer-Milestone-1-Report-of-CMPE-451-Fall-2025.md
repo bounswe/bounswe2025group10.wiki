@@ -116,8 +116,145 @@ For the next milestone, the focus will move toward design refinement, verificati
 ---
 
 ## 5. Evaluation of Tools and Processes
-<!-- Describe the tools (e.g., GitHub, Jira, Figma, Django, React, etc.) and processes (e.g., Agile, Scrum) you have used.
-     Reflect on their effectiveness for collaboration, development, and project management. -->
+
+### Project Overview
+The Zero Waste Challenge is a gamified platform built with a modern full-stack architecture consisting of three main components: Backend API, Web Frontend, and Mobile Application.
+
+---
+
+### 5.1. Backend (Django REST API)
+
+**Location:** `/application/backend`
+
+#### Technologies
+- **Framework:** Django 5.2 with Django REST Framework 3.16.0
+- **Database:** MySQL 8.0
+- **Authentication:** JWT (djangorestframework_simplejwt 5.5.0)
+- **Production Server:** Gunicorn 23.0.0
+- **CORS Support:** django-cors-headers 4.7.0
+- **API Filtering:** django-filter 24.2+
+- **HTTP Client:** requests 2.32.3
+- **Mock Data:** Faker 37.1.0
+
+#### Development Process
+- **Containerization:** Docker with docker-compose for consistent environments
+- **Database Management:** Django migrations with automated health checks
+- **Environment Configuration:** django-environ for secure config management
+- **Deployment Scripts:**
+  - `deploy_save_db.sh` - Preserves database state
+  - `deploy_destroy_db.sh` - Clean deployment
+- **Development Mode:** Auto-reload with hot-reloading enabled
+
+---
+
+### 5.2. Frontend (React Web Application)
+
+**Location:** `/application/front-end/zero-waste`
+
+#### Technologies
+- **Framework:** React 19.0.0 with TypeScript 5.7.2
+- **Build Tool:** Vite 6.3.1 (fast, modern bundler)
+- **Styling:**
+  - Tailwind CSS 4.1.6
+  - Bootstrap 5.3.5 + React Bootstrap 2.10.9
+- **Animation:** Framer Motion 12.10.5
+- **Routing:** React Router DOM 7.5.1
+- **Data Visualization:** Recharts 2.15.3
+- **HTTP Client:** Axios 1.9.0
+- **Notifications:** React Toastify 11.0.5
+- **Date Handling:** Day.js 1.11.13
+
+#### Development Process
+- **Testing:** Vitest 3.1.3 + React Testing Library + jsdom
+- **Code Quality:** ESLint with React-specific plugins
+- **Type Safety:** TypeScript with strict checking
+- **Development Server:** Vite dev server with HMR (Hot Module Replacement)
+- **Build Process:** Optimized production builds
+- **Containerization:** Docker support for deployment
+
+#### Available Scripts
+```bash
+npm run dev      # Start development server
+npm run build    # Production build
+npm run lint     # Code linting
+npm run preview  # Preview production build
+```
+
+---
+
+### 5.3. Mobile Application (React Native)
+
+**Location:** `/application/mobile`
+
+#### Technologies
+- **Framework:** React Native 0.79.2
+- **Navigation:**
+  - @react-navigation/native 7.1.8
+  - @react-navigation/native-stack 7.3.12
+  - @react-navigation/bottom-tabs 7.3.12
+- **UI Components:**
+  - React Native Vector Icons 10.2.0
+  - React Native SVG 15.12.0
+  - @react-native-picker/picker 2.11.0
+- **Data Visualization:** React Native Chart Kit 6.12.0
+- **Media Handling:** React Native Image Picker 8.2.1
+- **Storage:** AsyncStorage 2.1.2
+- **HTTP Client:** Axios 1.9.0
+- **Safe Area Support:** React Native Safe Area Context 5.4.0
+
+#### Development Process
+- **Testing:** Jest 29.6.3 + React Test Renderer
+- **Code Quality:** ESLint + Prettier
+- **Type Safety:** TypeScript 5.0.4
+- **Platform Support:** Android and iOS
+- **Node Requirements:** Node.js >= 18
+---
+
+### Development & Deployment Strategy
+
+#### Containerization
+- **Docker Compose:** Multi-service orchestration
+- **Database Persistence:** MySQL with persistent volumes
+- **Health Checks:** Automated service availability monitoring
+- **Environment Variables:** Secure configuration management
+
+#### Testing Framework
+| Component | Testing Tools |
+|-----------|--------------|
+| Backend | Django's built-in test framework |
+| Frontend | Vitest + React Testing Library + jsdom |
+| Mobile | Jest + React Native Testing Library |
+
+#### Code Quality Standards
+- **Linting:** ESLint across all JavaScript/TypeScript codebases
+- **Type Checking:** TypeScript for static type safety
+- **Formatting:** Prettier (mobile), consistent style guides
+- **Pre-commit Hooks:** Automated quality checks
+
+#### Development Workflow
+1. **Local Development:** Hot-reloading for rapid iteration
+2. **Containerization:** Docker ensures consistency across environments
+3. **Database Migrations:** Version-controlled schema changes
+4. **API Authentication:** JWT-based secure authentication
+5. **Version Control:** Git-based workflow with feature branches
+
+---
+
+### Security Considerations
+- JWT token-based authentication
+- CORS configuration for API access control
+- Environment-based secrets management
+- Health checks for service reliability
+
+---
+
+### Build & Deployment
+- **Backend:** Gunicorn WSGI server for production
+- **Frontend:** Vite optimized production builds
+- **Mobile:** Native builds for Android/iOS app stores
+- **Database:** MySQL with automated backups via deployment scripts
+- **Container Orchestration:** Docker Compose for multi-service deployment
+
 
 ---
 
