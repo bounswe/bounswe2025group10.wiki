@@ -1,0 +1,10 @@
+- Participated in both the pre-milestone report meeting and the pre-milestone presentation meeting.- Attended pre-milestone report meeting and pre-milestone presentation meeting 
+- Prepared the **mobile app for Customer Milestone 1** by implementing and improving mobile features:  
+  - **Tips Screen** – view, create, like/dislike, and report tips ([#353](https://github.com/bounswe/bounswe2025group10/issues/353))  
+  - **Achievements Screen** – display earned achievements with progress ([#354](https://github.com/bounswe/bounswe2025group10/issues/354))  
+  - **Leaderboard Screen** – show top users and current ranking ([#355](https://github.com/bounswe/bounswe2025group10/issues/355))  
+  - **Challenges Screen** – enhanced UI/UX and functionality ([#350](https://github.com/bounswe/bounswe2025group10/issues/350))  
+  - **Admin Panel** for mobile app ([#357](https://github.com/bounswe/bounswe2025group10/issues/357))  
+- Reviewed the **migration to Expo Go** ([#323](https://github.com/bounswe/bounswe2025group10/issues/323)).  
+- Created **pull requests** [#349](https://github.com/bounswe/bounswe2025group10/pull/349), [#356](https://github.com/bounswe/bounswe2025group10/pull/356), and [#358](https://github.com/bounswe/bounswe2025group10/pull/358).
+- Wrote my contributions to [Customer Milestone 1 Report](https://github.com/bounswe/bounswe2025group10/wiki/Customer-Milestone-1-Report-of-CMPE-451-Fall-2025).
