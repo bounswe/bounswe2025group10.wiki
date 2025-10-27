@@ -1,0 +1,3 @@
+- Participated in the pre-milestone report meeting.
+- Reviewed the migration to Expo Go and resolved the issues encountered while running the mobile app locally.
+- Wrote my contributions to [Customer Milestone 1 Report](https://github.com/bounswe/bounswe2025group10/wiki/Customer-Milestone-1-Report-of-CMPE-451-Fall-2025).
