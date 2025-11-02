@@ -1,0 +1,2 @@
+- Assigned and split Milestone 2 issues to front end team [#299](https://github.com/bounswe/bounswe2025group10/issues/299),[#300](https://github.com/bounswe/bounswe2025group10/issues/300), [#301](https://github.com/bounswe/bounswe2025group10/issues/301), [#302](https://github.com/bounswe/bounswe2025group10/issues/302), [#303](https://github.com/bounswe/bounswe2025group10/issues/303), [#304](https://github.com/bounswe/bounswe2025group10/issues/304)
+- Attended a meeting about job splitting
