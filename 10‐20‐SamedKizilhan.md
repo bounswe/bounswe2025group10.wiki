@@ -1,3 +1,4 @@
--
--
--
+- Participated in both the pre-milestone report meeting and the pre-milestone presentation meeting.
+- Made improvements in the Main Page of the app. The related PR is [#351](https://github.com/bounswe/bounswe2025group10/pull/351)
+- I took [notes](https://github.com/bounswe/bounswe2025group10/wiki/Milestone-1-Demo-Presentation-Notes) in the Demo Presentation and shared them on the Wiki.
+- Wrote my contributions to [Customer Milestone 1 Report](https://github.com/bounswe/bounswe2025group10/wiki/Customer-Milestone-1-Report-of-CMPE-451-Fall-2025).
