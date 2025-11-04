@@ -34,4 +34,9 @@ We created the [Lab 5: MVP Implementation & Planning Report](https://github.com/
 ## Issue Management & Coordination
 Berkay distributed the issues related to the mobile team, ensuring that tasks were clearly assigned and aligned with the current milestone goals. 
 
+## Conclusion & Next Steps
+
+The team successfully finalized the Lab 5 report structure, clarified responsibilities, and aligned on the critical goals for the MVP implementation. Each member is now focused on completing their assigned sections and ensuring smooth coordination through GitHub issue tracking.
+
+Moving forward, the team will focus on strengthening the testing phase, particularly by adding more unit and integration test cases for the mobile application to improve coverage and reliability. Regular meetings and code reviews will continue to ensure progress remains consistent with the project timeline and quality standards.
 
