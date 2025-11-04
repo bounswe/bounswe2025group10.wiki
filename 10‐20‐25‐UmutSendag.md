@@ -1,0 +1,3 @@
+- Worked on data generation for our project.
+- Worked on creation of 2 more waste types.
+- Wrote my Contributions to [Customer Milestone 1 Report](https://github.com/bounswe/bounswe2025group10/wiki/Customer-Milestone-1-Report-of-CMPE-451-Fall-2025).
