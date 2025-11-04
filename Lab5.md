@@ -22,7 +22,9 @@
 
 
 ## Mert Kirman
-
+- Discussed with our team how we will proceed until the MVP milestone.
+- Filled out the "Lessons Learned & Mitigation" section in [Lab 5: MVP Implementation & Planning](https://github.com/bounswe/bounswe2025group10/wiki/Lab-5:-MVP-Implementation-&-Planning) page.
+- Created issue[#372](https://github.com/bounswe/bounswe2025group10/issues/372).
 
 ## Samed Kızılhan
 
