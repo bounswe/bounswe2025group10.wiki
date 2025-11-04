@@ -25,7 +25,7 @@ Mert reflected on previous milestone challenges. The team decided to improve coo
  - Testing Strategy:
 Eren summarized the current unit test coverage and identified areas that need more meaningful test cases. The team agreed to increase test coverage and verify that existing tests catch functional errors effectively.
  - Acceptance Test Plan:
-Umut described the acceptance criteria, validation scenarios, and user testing approach to ensure the MVP meets stakeholder and business goals.
+Umut described the acceptance criteria, validation scenarios, and user testing approach to ensure the MVP meets stakeholder and business goals, which was then reviewed by Samed. 
 
 
 ## Documentation & Project Content
