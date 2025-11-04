@@ -129,19 +129,21 @@ The workflow emphasizes:
 Together, these practices ensure that the project proceeds efficiently, transparently, and collaboratively.
 
 ## 3. Lessons Learned & Mitigation
+### Most Important Lesson Learned
 
-### Key Lesson
-In the previous milestone, **lack of early integration testing** led to delays and merge conflicts.
+The most important lesson we learned from our previous milestone was the importance of designing user interactions with simplicity and clarity in mind. During the customer presentation, we received feedback emphasizing that certain inputs (e.g. manually entering waste amounts by grams) may feel unintuitive or burdensome for users. This taught us that usability should take precedence over technical precision in an MVP stage, and that small UX design choices can greatly impact user engagement.
 
-### Mitigation Steps
-- Adopted **feature-branch integration testing** before merging.
-- Added **clear interface definitions** between backend and frontend.
-- Scheduled **mid-week sync meetings** to reduce communication gaps.
+### Addressing and Mitigating Issues
+To address this, we decided to redesign our waste input mechanism. Instead of requiring users to enter exact weights, we are implementing a predefined item selection system (e.g. “1 plastic bottle,” “1 glass jar”), where the application automatically converts these selections into approximate weights internally.
+We also reviewed the remaining feedback items systematically and opened GitHub issues for each point. These were then assigned among team members to ensure that every suggestion received attention. This helped us maintain better traceability and accountability for implementation tasks.
 
-### Process Changes
-- Enforced smaller, more frequent merges.
-- Implemented continuous integration (CI) checks.
-- Introduced clearer ownership of modules to prevent overlapping work.
+In addition, we are proactively addressing potential data validation issues, such as adding verification prompts for unusually large waste inputs, and introducing control mechanisms to prevent overlapping progress across multiple challenges.
+
+### Process Changes Based on Lessons
+
+Based on the feedback and reflection, we made several adjustments to our workflow:
+- We adopted a more user-centered approach when making design decisions, prioritizing practicality and user convenience over technical complexity.
+- We improved team discussions and decision-making by reviewing professor/assistant feedback together before implementation, ensuring everyone has a shared understanding of priorities.
 
 ---
 
