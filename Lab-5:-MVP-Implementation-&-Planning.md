@@ -45,7 +45,7 @@ These were prioritized according to their **impact on core functionality**, **us
 | **Visualization Dashboard** | Adds visual graphs and metrics for both personal and community tracking | Core analytical component |
 | **Android Mobile Representation Layer** | Standardizes activity representation for mobile | Ensures cross-platform consistency |
 
-These components collectively form the **core of the MVP**, supporting both **data-driven user motivation** and **community interaction**.
+These components have been decided according to feedback we got from our customer meeting. These components collectively form the **core of the MVP**, supporting both **data-driven user motivation** and **community interaction**.
 
 ---
 
