@@ -476,34 +476,140 @@ In the previous milestone, **lack of early integration testing** led to delays a
 
 ---
 
+
 ## 5. Acceptance Test Plan
+### a) Scope & Context
+### Acceptance testing goal
 
-### Objective
-Validate that the MVP **meets stakeholder and user expectations** and delivers the intended business value.
+The goal of acceptance testing for Milestone 2 (main functionality / MVP) is to verify that:
 
-### Acceptance Criteria
-| Criterion | Description | Validation Method |
-|------------|--------------|--------------------|
-| Core Feature Works | Users can perform the main use case end-to-end | Manual testing and demo |
-| Stability | MVP runs without major errors or crashes | Continuous testing & feedback |
-| Usability | Interface is intuitive and responsive | User testing session |
-| Performance | System handles expected workload smoothly | Load tests |
-| Business Goal Alignment | MVP demonstrates measurable user value | Stakeholder review |
+-   The system supports **meaningful, trackable zero-waste behavior** (not just “nice UI”), and
+    
+-   The implemented features are **useful and understandable** for:
+    
+    -   **End users** (individual participants who want to improve their sustainability habits), and
+        
+    -   **Stakeholders** (course customer / teaching staff, and any sustainability-focused “client” role defined in the project).
+        
 
-### Use Case Scenarios
-1. **User Registration & Login**
-   - User creates an account, logs in, and session persists.
-2. **Core Feature Execution**
-   - Main workflow completes successfully (e.g., creating and saving an item).
-3. **Error Handling**
-   - System provides meaningful feedback for invalid inputs or failures.
-4. **Data Consistency**
-   - Data remains consistent across multiple user actions or sessions.
+In other words, we want to validate that we are building **the right thing**, not only that it “works technically.”
 
-### Validation Plan
-- Conduct user acceptance testing (UAT) with at least 5 target users.
-- Collect qualitative feedback via interviews.
-- Validate KPIs (e.g., task completion rate, error frequency).
+### In-scope MVP capabilities (this milestone)
+For this milestone, the following capabilities are in scope for acceptance testing:
+
+1.  **User registration & login**
+	Users will be able to create themselves accounts and login to the system.
+        
+2.  **Waste logging & visualization**
+   Users will be able to log their wastes with verifications and show their progress through a graph.
+        
+3.  **Joinable challenges**
+   Users will be able to join and create public or private challenges and earn rewards upon completion. Challenges will have different types with regulations.
+        
+4.  **Leaderboard**
+  Users will be able to track their progress through leaderboard.
+        
+5.  **Media page (posts & reactions)**
+Users will be able to post on the media section and communicate with other people via posts, dis/likes and comments.
+        
+6.  **Tips section**
+   Users will be able to view, create and react to eco-friendly tips
+        
+8.  **Reporting & admin functionalities**
+   There will be reporting functionalities for inappropriate posts and admins will be able to review and penalize these actions.
+
+
+### b. Acceptance Criteria
+
+The MVP will be accepted if it enables ordinary users to record, view, and share their zero-waste activities smoothly, and if all main functions operate reliably.
+
+### Functional Goals
+
+-   Users can **register, log in/out**, and retain their session.
+    
+-   Waste can be **logged** and correctly shown in **graphs** or statistics.
+    
+-   Users can **browse and join challenges**, and their participation is reflected in challenge data.
+    
+-   The **leaderboard** updates automatically after each user action.
+    
+-   The **media page** allows viewing posts and reacting to them.
+    
+-   The **tips section** displays sustainability tips and accepts reactions.
+    
+-   **Admin/report pages** show system-wide summaries and allow basic moderation.
+-  Users will be able to use **accessibility features** such as dark mode, different languages etc.
+    
+
+### User Experience & Quality
+
+-   ≥ 90 % of testers complete key tasks (sign-up, challenge join, waste log, view progress) without help.
+    
+-   Pages load within 3 s and no critical crashes occur.
+    
+-   Logging or reacting gives **immediate visible feedback** (updated points, reactions, or charts).
+    
+-   Average user rating ≥ 4 / 5 for ease of use, clarity, and motivation to continue using the app.
+    
+
+### Overall Acceptance
+
+The MVP is considered acceptable when all critical flows above work end-to-end, non-developers can use the system independently, and no blocking defects remain.
+
+### c. Validation Approach
+
+
+The development team will conduct **unit tests** combined with **manual testing** of all core features and gather **feedback** from the **course instructor and assistants**.
+
+-   Each main functionality — registration and login, waste logging and visualization, challenges, leaderboard, media interactions, tips, and reporting — will be manually tested by the team according to the acceptance criteria.
+    
+-   Testing will focus on verifying that all user flows work end-to-end, data is displayed correctly, and the interface is understandable without technical guidance.
+    
+-   After internal manual testing, the MVP will be demonstrated to the instructor and assistants, who will provide qualitative feedback on usability, completeness, and alignment with the project’s intended goals.
+    
+-   To gain a broader understanding of real user needs, the team will also test the application with **a small group of external users** (e.g., classmates or volunteers) to observe how they interact with the system and to better understand **actual user expectations**.
+    
+-   All feedback from the instructor, assistants, and external testers will be documented and used throughout the remaining development to refine the user experience and functionality.
+ 
+ ### d. Acceptance Scenarios
+Before the milestone presentation, the team will prepare a set of **clear acceptance test scenarios** covering all main functionalities of the Zero Waste Challenge application.  
+These scenarios will demonstrate that the system performs as intended and that all key user flows operate smoothly.
+
+-   Scenarios will include tasks such as:
+    
+    -   Registering and logging into the system
+        
+    -   Logging waste and viewing related graphs
+        
+    -   Joining challenges and viewing progress
+        
+    -   Checking leaderboard updates
+        
+    -   Interacting with posts and tips
+        
+    -   Accessing reports and admin pages
+        
+
+Each scenario will define **expected behaviors**, **steps**, and **observed results** to confirm that the application works correctly.  
+All test cases will be **created and finalized before the milestone presentation** and **documented neatly in the project’s GitHub repository wiki** for transparency and future reference. Later in the milestone presentation those scenarios will be executed through.
+
+The successful completion of these documented scenarios, along with positive feedback from the instructor and assistants, will confirm that the MVP is functioning properly and ready for acceptance.
+
+### e. Acceptance Metrics and Exit Criteria
+
+The MVP will be considered **accepted** when it meets the following measurable conditions:
+
+-   **All planned manual tests** and acceptance scenarios execute successfully without critical errors or missing functionality.
+    
+-   **Core features** — registration, waste logging and visualization, challenges, leaderboard, media and tips interactions, and reporting — work end-to-end as described in the scenarios.
+    
+-   **User experience** is consistent: pages load properly, actions give visible feedback, and navigation remains intuitive.
+    
+-   **Instructor and assistant feedback** confirms that the system functions as expected and fulfills the intended purpose of the milestone.
+    
+-   Any minor issues found are documented and scheduled for later improvement, with no major defects remaining that block core functionality.
+    
+Meeting these criteria will mark the **completion and acceptance** of the main functionality milestone (Milestone 2).
 
 ---
 
