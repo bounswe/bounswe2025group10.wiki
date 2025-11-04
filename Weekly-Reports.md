@@ -48,6 +48,7 @@ This is our weekly reports page. Here are all of our members weekly contribution
 * [09.29.2025](https://github.com/bounswe/bounswe2025group10/wiki/29%E2%80%9009%E2%80%90Başar-Temiz)
 * [09.22.2025](https://github.com/bounswe/bounswe2025group10/wiki/22%E2%80%9009%E2%80%90Başar-Temiz)
 * [10.13.2025](https://github.com/bounswe/bounswe2025group10/wiki/10%E2%80%9013%E2%80%902025-basar)
+* [10.20.2025](https://github.com/bounswe/bounswe2025group10/wiki/10.20.25-basar)
 * [11.04.2025](https://github.com/bounswe/bounswe2025group10/wiki/11.04.25-basar)
 
 ## Eren Akçin
