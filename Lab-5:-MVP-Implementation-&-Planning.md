@@ -30,37 +30,103 @@ By integrating prior feedback and executing planned enhancements:
 
 In summary, the Lab 5 MVP represents an improved, feedback-driven iteration that transforms prior evaluations into tangible enhancements, aligning both technical and user-oriented goals for the next development phase.
 
-
 ## 2. Implementation Plan
 
-### Critical Points
-The most critical aspects of the MVP were identified through user stories and stakeholder requirements:
-- **Core Functionality:** Essential features that represent the primary user flow.
-- **Reliability & Usability:** Ensuring stable and intuitive interactions.
-- **Integration Points:** Components that other modules depend on (e.g., authentication, database, or API endpoints).
+### 2.1 Critical Points
+Based on our MVP scope and issue distribution, the following critical features were identified from the active GitHub issues.  
+These were prioritized according to their **impact on core functionality**, **user experience**, and **alignment with the Software Requirements Specification**.
 
-### Issue Tracking
-- **Tool Used:** GitHub Issues and GitHub Projects.
-- **Practices:** Each issue includes a title, description, assignee, labels, and milestone.
-- **Tracking:** Issues are linked to commits and pull requests for transparency and traceability.
+| Critical Feature | Description | Reason for Criticality |
+|------------------|--------------|-------------------------|
+| **Community Dashboard & Statistics** | Includes community-level statistics and impact metrics | Central to visualizing environmental impact |
+| **Moderation and Filtering System** | Provides filtering tools to manage and maintain healthy discussions | Ensures safe and constructive community engagement |
+| **Feedback Notifications** | Delivers user engagement feedback for posts and comments | Improves user retention and interaction |
+| **Featured Posts Section** | Highlights top posts to motivate users and showcase sustainability efforts | Increases visibility and participation |
+| **Visualization Dashboard** | Adds visual graphs and metrics for both personal and community tracking | Core analytical component |
+| **Android Mobile Representation Layer** | Standardizes activity representation for mobile | Ensures cross-platform consistency |
 
-Example:
-| Issue ID | Title | Assignee | Status | Milestone |
-|-----------|--------|-----------|----------|------------|
-| #45 | Implement login endpoint | Berkay | In Progress | MVP Authentication |
-| #52 | UI integration with backend | Başar | Review | MVP Integration |
-
-### Execution Practice
-- **Workflow:** Git feature-branch model with PR reviews.
-- **Coordination:** Weekly stand-ups and milestone reviews on Discord/Zoom.
-- **Development Practices:** Code reviews, linting, consistent naming conventions, and automated testing.
-
-### Progress Tracking
-- **Tools:** GitHub Projects board (To Do / In Progress / Done).
-- **Milestones:** Defined per sprint with deliverable criteria.
-- **Monitoring:** Weekly progress summaries and burndown charts.
+These components collectively form the **core of the MVP**, supporting both **data-driven user motivation** and **community interaction**.
 
 ---
+
+### 2.2 Issue Tracking
+The team uses **GitHub Projects** for real-time tracking and issue management.  
+Each issue includes tags for type, estimated time, and priority.
+
+#### Example Active Issues
+| Issue | Estimated Time | Priority | Type |
+|--------|----------------|-----------|------|
+| [TASK] Add filtering for moderation | 6–12 hours | High | enhancement |
+| [TASK] Add Feedback Notifications | 6–12 hours | High | enhancement |
+| [TASK] Add featured posts section | 6–12 hours | High | enhancement |
+| [TASK] Add Community Level Statistics to Community Dashboard | 6–12 hours | High | enhancement |
+| [TASK] Add Community Impact Metrics | 6–12 hours | High | enhancement |
+| [TASK] Add visualisations to dashboard | 6–12 hours | High | enhancement |
+| [TASK] Android Mobile — Represent User Activities in a Standardized Format | 3–6 hours | High | enhancement |
+
+Each issue specifies:
+- **Feature scope** (clearly defined task objective)
+- **Time estimate** (for sprint planning)
+- **Assignee** (frontend, backend, or mobile team member)
+- **Milestone** (linked to current development phase, e.g., MVP or Final Release)
+
+This ensures accountability and traceability of all development efforts.
+
+---
+
+### 2.3 Execution Practice
+Once issues are created and tagged, they are **assigned to the appropriate subteam** based on functionality — *Frontend*, *Backend*, or *Mobile*.  
+Each subteam is responsible for handling its respective implementation and testing process.
+
+#### Workflow
+1. After issue creation, subteams assign issues to members (e.g., frontend developers for visualization or notifications, backend developers for data aggregation, mobile developers for Android features).  
+2. Developers create a branch of that task.
+3. Development progresses with commits referencing the issue ID.  
+4. Pull requests (PRs) are opened and linked to the issue for review.  
+5. Code is peer-reviewed and merged into the `dev` branch after successful CI checks.  
+6. Upon validation of milestone tasks, changes are merged into `main` for release.
+
+#### Development Environment
+- **Frontend:** React (web)  
+- **Backend:** Django REST Framework  
+- **Mobile:** React Native  
+- **Database:** MySQL  
+- **Testing:** Jest (frontend), PyTest (backend)  
+- **Automation:** GitHub Actions for continuous integration and delivery  
+- **Code Quality:** ESLint, Prettier, and Black used to enforce consistent standards  
+
+#### Team Coordination
+- Weekly meetings to assess progress and reassign uncompleted tasks  
+- GitHub Discussions and Discord for asynchronous collaboration  
+- Every PR requires at least **one code review** before merging  
+- Cross-team sync ensures consistency between web and mobile components  
+
+---
+
+### 2.4 Progress Tracking
+Project progress and team performance are continuously monitored using GitHub’s built-in project tools and regular reporting practices.
+
+| Tracking Method | Description |
+|------------------|-------------|
+| **GitHub Projects Board** | Columns: *To Do*, *In Progress*, *In Review*, *Done* for all issues |
+| **Labels & Estimates** | Used for comparing estimated vs actual completion times |
+| **Weekly Progress Reports** | Summarize completed and upcoming issues |
+| **Milestone Tracking** | Used to confirm that core MVP requirements are delivered on time |
+| **Automated Testing Reports** | CI/CD pipelines verify successful builds after each merge |
+| **Instructor Feedback Review** | Implementation adjusted based on milestone evaluation feedback |
+
+This systematic tracking ensures on-time delivery of critical features and maintains code stability throughout development.
+
+---
+
+### ✅ Summary
+This implementation plan covers the subset of critical MVP issues directly shown in the provided GitHub screenshots.  
+The workflow emphasizes:
+- Clear **issue ownership** by subteams (frontend, backend, mobile)  
+- **Agile, modular execution** via GitHub branches and CI/CD  
+- Consistent **progress evaluation** through milestones and automatic tracking  
+
+Together, these practices ensure that the project proceeds efficiently, transparently, and collaboratively.
 
 ## 3. Lessons Learned & Mitigation
 
