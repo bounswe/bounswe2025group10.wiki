@@ -1,19 +1,35 @@
 # MVP Report
 
-## 1. Goals / Objectives for MVP
+## 1. Goals / Objectives 
 
 ### Objectives
-- **Deliver a functional Minimum Viable Product (MVP)** that demonstrates the core functionality of the system.
-- **Validate user needs and key use cases** through a working prototype.
-- **Establish a foundation** for scalability and further development.
+- **Deliver a functional MVP** that incorporates the **feedback received from previous milestones** to ensure that the product reflects user expectations and instructor evaluations.  
+- **Implement planned enhancements** based on this feedback, including UI/UX refinements, performance improvements, and feature adjustments.  
+- **Validate the updated MVP** through user testing and stakeholder review sessions to confirm that the enhancements effectively address previously identified issues.  
+- **Ensure continuous feedback availability** within the MVP — user comments, testing outcomes, and observations from prior iterations are documented and accessible for review and traceability.  
+- **Lay the groundwork for scalability and maintainability** by adopting improved architectural and testing practices inspired by the lessons learned in earlier stages.
+
+### Integration of Previous Feedback
+The previous milestone provided valuable insights regarding usability, system integration, and overall workflow. These have been directly addressed in this MVP:
+- **Improved UI Flow:** Navigation and layout have been refined according to user feedback highlighting confusion in earlier prototypes.  
+- **Enhanced Responsiveness:** Performance issues noted during the previous demo have been mitigated by optimizing database queries and API response handling.  
+- **Error Handling and Feedback:** User-facing error messages have been standardized to provide clearer communication when actions fail.  
+
+
+### Why These Objectives
+These objectives focus on **closing the feedback loop** — turning insights from earlier testing and evaluation into concrete, measurable improvements. This ensures:
+- The MVP is **user-validated**, not just feature-complete.  
+- Development efforts are guided by **evidence and experience**, not assumption.  
+- The project demonstrates **continuous improvement**, a key principle in iterative development.  
 
 ### Justification
-These objectives focus on proving **core value** rather than completeness. At this stage, validating core functionality and user interaction is more valuable than polishing peripheral features. This allows us to:
-- Gather **early feedback** from stakeholders.
-- Identify **usability issues** before full development.
-- Ensure development efforts align with **business priorities**.
+By integrating prior feedback and executing planned enhancements:
+- We ensure that **user pain points are resolved** before moving into larger-scale development.  
+- Stakeholders can **verify progress** through visible changes reflecting earlier recommendations.  
+- The MVP evolves into a **validated, refined product**, demonstrating responsiveness to feedback and readiness for further expansion.
 
----
+In summary, the Lab 5 MVP represents an improved, feedback-driven iteration that transforms prior evaluations into tangible enhancements, aligning both technical and user-oriented goals for the next development phase.
+
 
 ## 2. Implementation Plan
 
