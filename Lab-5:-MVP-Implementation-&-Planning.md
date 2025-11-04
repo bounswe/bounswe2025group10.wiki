@@ -81,14 +81,332 @@ In the previous milestone, **lack of early integration testing** led to delays a
 
 ## 4. Testing Strategy
 
-### Quantity
-- **Unit Tests:** 45 total tests across core modules.
-- **Coverage:** ~78% of the codebase covered by automated tests.
+### Overall Test Statistics
 
-### Quality
-- Tests focus on both **functional correctness** and **edge cases**.
-- Each PR requires passing all tests before merge.
-- Mock objects are used to isolate external dependencies (e.g., APIs, DB calls).
+| Component                 | Test Files | Test Cases | Source Files | Coverage Estimate |
+| ------------------------- | ---------- | ---------- | ------------ | ----------------- |
+| **Backend (Django)**      | 14         | ~125       | 54           | **Good** (60-70%) |
+| **Frontend (React)**      | 18+        | ~103       | 32           | **Good** (70-80%) |
+| **Mobile (React Native)** | 2          | 2          | 13           | **Poor** (<10%)   |
+
+---
+
+## 4.1. Backend (Django/Python) Testing
+
+### Quantity Metrics
+
+- **Total Test Files:** 14
+  - 13 test files in `application/backend/api/tests/`
+  - 1 test file in `application/backend/challenges/tests.py`
+- **Total Test Cases:** ~125 test methods
+
+  - `test_login.py`: 12 tests
+  - `test_posts.py`: 17 tests
+  - `test_comments.py`: 7 tests
+  - `test_tips.py`: 10 tests
+  - `test_wastes.py`: 12 tests
+  - `test_achievements.py`: 7 tests
+  - `test_profile.py`: 5 tests
+  - `test_report_system.py`: 12 tests
+  - `test_bio.py`: 6 tests
+  - `test_opentdb.py`: 2 tests
+  - `test_signals.py`: 10 tests
+  - `test_activity.py`: 13 tests
+  - `challenges/tests.py`: 14 tests
+
+- **Source Files:** 54 Python files (excluding migrations and tests)
+  - API module: 47 files
+  - Challenges module: 7 files
+
+### Coverage Areas
+
+#### Well-Tested Components
+
+1. **Authentication & Authorization** (`test_login.py`)
+
+   - User registration (success and failure cases)
+   - Login functionality (success and failure)
+   - JWT token generation
+   - Protected endpoint access
+   - Email/username uniqueness validation
+
+2. **Posts System** (`test_posts.py`)
+
+   - Post creation (text, image, both)
+   - Post retrieval (all, detail, user-specific)
+   - Like/dislike functionality with toggle
+   - Save/unsave posts
+   - Authentication requirements
+   - Missing field validation
+
+3. **Challenges** (`challenges/tests.py`)
+
+   - CRUD operations (list, create, update, delete)
+   - Public vs private visibility
+   - Admin permissions
+   - Challenge participation
+   - Enrolled challenges view
+
+4. **Activity Events** (`test_activity.py`)
+
+   - Activity stream generation
+   - Filtering (by actor, type, time range)
+   - Pagination
+   - Visibility controls
+   - AS2 API compliance
+
+5. **Signals** (`test_signals.py`)
+   - User lifecycle events
+   - Post creation/deletion tracking
+   - Comment tracking
+   - Like/dislike tracking
+   - Report tracking
+   - Waste tracking
+   - Achievement tracking
+
+#### Areas Needing More Coverage
+
+1. **Serializers** - Limited direct serializer testing
+2. **Models** - No explicit model validation tests
+3. **Services** - Business logic in services layer may be untested
+4. **Utils** - Utility functions may lack coverage
+5. **Error Handling** - Some edge cases may not be covered
+
+### Quality Assessment
+
+#### Strengths
+
+1. **Comprehensive API Testing**: Most endpoints are tested with multiple scenarios
+
+   - Success cases
+   - Failure cases
+   - Authentication requirements
+   - Permission checks
+   - Edge cases (empty data, missing fields, etc.)
+
+2. **Realistic Test Data**: Tests use proper Django test fixtures and factories
+
+3. **Integration Testing**: Tests verify database interactions, not just isolated units
+
+4. **Mocking**: External APIs (OpenTDB, ClimaTIQ) are properly mocked
+
+5. **Test Organization**: Tests are well-organized by feature/domain
+
+6. **Assertions**: Tests include meaningful assertions that verify behavior
+
+#### Areas for Improvement
+
+1. **Coverage Tool Missing**: No `coverage.py` configured in `requirements.txt`
+
+2. **Test Isolation**: Some tests may have dependencies on execution order
+
+3. **Performance Tests**: No performance/load testing
+
+4. **Model Tests**: Direct model validation and method testing is limited
+
+5. **Documentation**: Some test methods lack docstrings explaining what they test
+
+### Estimated Coverage: **60-70%**
+
+---
+
+## 4.2. Frontend (React/Vite) Testing
+
+### Quantity Metrics
+
+- **Total Test Files:** 18+ test files in `application/front-end/zero-waste/src/Tests/`
+
+  - Login tests: 5 files
+  - Admin tests: 6 files
+  - Page tests: 2 files
+  - Component tests: 3 files
+  - Leaderboard tests: 1 file
+  - Main page tests: 1 file
+
+- **Total Test Cases:** ~103 test statements (`it`, `test`, `describe`)
+
+  - Comprehensive test suites for major components
+
+- **Source Files:** 32 component files (excluding tests)
+
+### Coverage Areas
+
+#### Well-Tested Components
+
+1. **Authentication Flow** (`Login/`)
+
+   - Login page rendering and form submission
+   - Signup page validation
+   - Protected routes (user and admin)
+   - Token management
+   - Auth context functionality
+
+2. **Admin Panel** (`Admin/`)
+
+   - User panel rendering
+   - Post moderation
+   - Comment moderation
+   - Challenge management
+   - Card components
+
+3. **Main Features**
+
+   - Leaderboard page (comprehensive: 20+ tests)
+   - Main page (waste input, tips, chart updates)
+   - Community page (posts, modals)
+   - Tips page
+   - Profile page
+
+4. **Components**
+   - Post component
+   - Tips component
+   - Community component
+
+#### Areas Needing More Coverage
+
+1. **Pages Not Tested**:
+
+   - Achievements page
+   - Public Profile page
+   - Challenges page (partial coverage)
+
+2. **Utilities**: Helper functions and utilities
+
+3. **Error Boundaries**: Error handling components
+
+4. **Integration Tests**: Full user flows across multiple pages
+
+### Quality Assessment
+
+#### Strengths
+
+1. **Modern Testing Stack**: Uses Vitest with React Testing Library
+
+   - Proper DOM testing
+   - User event simulation
+   - Mocking capabilities
+
+2. **Comprehensive Mocking**:
+
+   - API calls mocked with axios
+   - Auth context mocked
+   - Router mocked
+   - External dependencies properly isolated
+
+3. **User-Centric Testing**: Tests focus on user interactions and behavior
+
+4. **Accessibility**: Tests use semantic queries (getByRole, getByLabelText)
+
+5. **Async Handling**: Proper handling of async operations with `waitFor`
+
+6. **Edge Cases**: Tests cover loading states, error states, empty states
+
+#### Areas for Improvement
+
+1. **Coverage Reporting**: No coverage tool configured in `package.json`
+
+2. **Snapshot Testing**: No snapshot tests for UI regression detection
+
+3. **E2E Tests**: No end-to-end testing (can be done with Playwright or Cypress)
+
+4. **Visual Regression**: No visual regression testing
+
+5. **Test Coverage**: Some pages and components may be untested
+
+### Estimated Coverage: **70-80%**
+
+---
+
+## 4.3. Mobile (React Native) Testing
+
+### Quantity Metrics
+
+- **Total Test Files:** 2
+
+  - `__tests__/App.test.tsx`
+  - `__tests__/Sample.test.tsx`
+
+- **Total Test Cases:** 2
+
+  - Basic rendering test for App component
+  - Sample component test
+
+- **Source Files:** 13 files (excluding tests)
+  - Screens: 7 files
+  - Services: 2 files
+  - Utils: 2 files
+  - Navigation: 1 file
+  - Context: 1 file
+
+### Coverage Areas
+
+#### Minimal Coverage
+
+1. **Basic Rendering**: Only checks that App renders without crashing
+2. **No Feature Testing**: No tests for screens, services, or business logic
+3. **No Integration Testing**: No tests for navigation flows or API interactions
+
+### Quality Assessment
+
+#### Critical Gaps
+
+1. **No Test Infrastructure**: Jest is configured but barely used
+2. **No Screen Tests**: None of the 7 screens are tested
+3. **No Service Tests**: API services are untested
+4. **No Navigation Tests**: Navigation flow is untested
+5. **No Mocking**: No mocks for API calls or native modules
+
+### Estimated Coverage: **<10%**
+
+---
+
+## 4.4. Test Quality Analysis
+
+### What Tests Catch
+
+#### Backend Tests Catch:
+
+- Authentication and authorization bugs
+- API endpoint behavior
+- Database interactions
+- Signal processing
+- Serializer validation
+- Permission checks
+- Edge cases (empty data, invalid input)
+
+#### Frontend Tests Catch:
+
+- Component rendering
+- User interactions
+- Form validation
+- Protected route behavior
+- API integration (mocked)
+- Loading and error states
+- Navigation flows
+
+#### Mobile Tests Catch:
+
+- Only basic rendering (minimal value)
+
+### Real-World Issue Detection
+
+#### Examples of Issues Tests Would Catch:
+
+1. **Authentication Bugs**: Tests verify login/logout flows prevent unauthorized access
+2. **Permission Issues**: Tests ensure admin-only endpoints are protected
+3. **Data Validation**: Tests catch invalid input handling
+4. **State Management**: Frontend tests verify component state changes
+5. **API Integration**: Tests verify correct API calls and response handling
+
+#### Examples of Issues Tests Might Miss:
+
+1. **Performance Issues**: No performance testing
+2. **Security Vulnerabilities**: Limited security-focused tests
+3. **Cross-Browser Compatibility**: Frontend tests run in jsdom, not real browsers
+4. **Mobile-Specific Issues**: Mobile app has almost no tests
+5. **Integration Issues**: Limited end-to-end testing
+
+
 
 ---
 
