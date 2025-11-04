@@ -10,7 +10,8 @@
 
 ## Berkay Ak
 
-
+- Created and assigned to issues [#374](https://github.com/bounswe/bounswe2025group10/issues/374), [#375](https://github.com/bounswe/bounswe2025group10/issues/375), [#372](https://github.com/bounswe/bounswe2025group10/issues/372). 
+- Reviewed the [Lessons Learned & Mitigation](https://github.com/bounswe/bounswe2025group10/wiki/Lab-5:-MVP-Implementation-&-Planning#3-lessons-learned--mitigation) part.
 
 ## Ceyda İrem Irwin
 - Took [meeting notes](https://github.com/bounswe/bounswe2025group10/wiki/Lab-5-Meeting-Notes).
