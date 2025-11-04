@@ -1,0 +1,4 @@
+- Checked the issues in the roadmap.
+- Configured the Digital Ocean droplets.
+- Deployed the app again after reviewing the recent changes
+- Generated mock data for presentation
