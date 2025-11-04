@@ -1,0 +1,2 @@
+- Attended the meeting about the feedbacks we got from the customer milestone feedback.
+- Discussed how we will move on with the project until the MVP.
