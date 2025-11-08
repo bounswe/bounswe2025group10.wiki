@@ -28,7 +28,7 @@
 - Created issue[#372](https://github.com/bounswe/bounswe2025group10/issues/372).
 
 ## Samed Kızılhan
-
+- Reviewed the Acceptance Test Plan for MVP which was prepared by Umut. The related issue is [#370](https://github.com/bounswe/bounswe2025group10/issues/370)
 
 
 ## Umut Şendağ
