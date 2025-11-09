@@ -1,0 +1,3 @@
+- Wrote Implementation Plan section in [Lab 5: MVP Implementation & Planning](https://github.com/bounswe/bounswe2025group10/wiki/Lab-5:-MVP-Implementation-&-Planning) page 
+- Created and closed issues [#371](https://github.com/bounswe/bounswe2025group10/issues/371)
+- Started working on / researching  [#361](https://github.com/bounswe/bounswe2025group10/issues/361) on how to implement a system
