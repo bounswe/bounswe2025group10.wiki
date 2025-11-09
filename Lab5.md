@@ -2,7 +2,8 @@
 
 
 ## Asya Su Şen
-
+- Wrote Implementation Plan section in [Lab 5: MVP Implementation & Planning](https://github.com/bounswe/bounswe2025group10/wiki/Lab-5:-MVP-Implementation-&-Planning) page 
+_ Created and closed issues [#371](https://github.com/bounswe/bounswe2025group10/issues/371)
 
 ## Başar Temiz
 
