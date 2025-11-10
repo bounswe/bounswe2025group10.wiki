@@ -1,0 +1,1 @@
+- Discussed the outcomes of the meeting about the mobile implementation of Milestone 2 issues.
