@@ -1,0 +1,3 @@
+- Took [meeting notes](https://github.com/bounswe/bounswe2025group10/wiki/Lab-5-Meeting-Notes).
+- Helped coordinate and assign mobile implementation tasks within the mobile team.
+- Created and assigned to issues [#374](https://github.com/bounswe/bounswe2025group10/issues/374), [#375](https://github.com/bounswe/bounswe2025group10/issues/375), [#377](https://github.com/bounswe/bounswe2025group10/issues/377), [#378](https://github.com/bounswe/bounswe2025group10/issues/378). 
