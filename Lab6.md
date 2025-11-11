@@ -2,7 +2,7 @@
 
 
 ## Asya Su Şen
--Talked with front end team about unit tests
+- Talked with front end team about unit tests
 - Continued adding visualizations to the dashboard
 
 ## Başar Temiz
