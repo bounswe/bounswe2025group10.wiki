@@ -18,7 +18,9 @@
 
 
 ## Ceyda İrem Irwin
-
+- Discussed the additional unit tests needed with the mobile team. 
+- Created issues [#386](https://github.com/bounswe/bounswe2025group10/issues/386) and [#384](https://github.com/bounswe/bounswe2025group10/issues/384)
+- Created PR [#387](https://github.com/bounswe/bounswe2025group10/pull/387)
 
 ## Eren Akçin
 - Worked on backend tests.
