@@ -11,7 +11,7 @@
 - Researched relevant information from government sources
 - Made adjustments depending on user needs
 - Made assignments from our group to resolve ssh certification.
-
+- Created issue (https://github.com/bounswe/bounswe2025group10/issues/380)
 ## Berkay Ak
 
 
