@@ -7,7 +7,10 @@
 
 ## Başar Temiz
 
-
+- Started implementing CO2 emission api endpoint
+- Researched relevant information from government sources
+- Made adjustments depending on user needs
+- Made assignments from our group to resolve ssh certification.
 
 ## Berkay Ak
 
