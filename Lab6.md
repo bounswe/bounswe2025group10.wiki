@@ -27,4 +27,8 @@
 
 
 ## Umut Şendağ
-
+- Created a follow/unfollow feature to our application
+- Written unit tests for the follow/unfollow feature
+- Started working on HTTPS certification
+- Created issue [#379](https://github.com/bounswe/bounswe2025group10/issues/379).
+- Created PR [#382](https://github.com/bounswe/bounswe2025group10/pull/382).
