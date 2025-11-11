@@ -4,7 +4,7 @@
 
 **Base URL:**  
 ```  
-http://209.38.114.201:8000
+https://209-38-114-201.sslip.io/
 ```
 
 # Admin User For Test
