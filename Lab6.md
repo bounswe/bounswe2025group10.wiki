@@ -3,7 +3,8 @@
 
 ## Asya Su Şen
 - Talked with front end team about unit tests
-- Continued adding visualizations to the dashboard
+- Finished adding visualizations (responsive tabular data and pie chart) to the dashboard 
+- Created PR [#385](https://github.com/bounswe/bounswe2025group10/pull/385)
 
 ## Başar Temiz
 
