@@ -17,7 +17,8 @@
 
 
 ## Eren Akçin
-
+- Worked on backend tests.
+- Wrote the lab meeting notes [#383](https://github.com/bounswe/bounswe2025group10/issues/383)
 
 
 ## Mert Kirman
