@@ -13,6 +13,7 @@
 - [Lab3](https://github.com/bounswe/bounswe2025group10/wiki/Lab3)
 - [Lab4](https://github.com/bounswe/bounswe2025group10/wiki/Lab4)
 - [Lab5](https://github.com/bounswe/bounswe2025group10/wiki/Lab5)
+- [Lab6](https://github.com/bounswe/bounswe2025group10/wiki/Lab6)
 - [Weekly Reports](https://github.com/bounswe/bounswe2025group10/wiki/Weekly-Reports)
 - [Lab Meeting Notes](https://github.com/bounswe/bounswe2025group10/wiki/Lab-Meeting-Notes)
 - [Customer Feedback Meeting Notes](https://github.com/bounswe/bounswe2025group10/wiki/Customer-Feedback-Meeting-Notes)
