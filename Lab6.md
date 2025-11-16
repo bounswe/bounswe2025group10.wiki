@@ -28,6 +28,10 @@
 
 
 ## Mert Kirman
+- Discussed the additional unit tests needed with the mobile team. 
+- Written detailed unit tests for TipsScreen.
+- Created issue [#388](https://github.com/bounswe/bounswe2025group10/issues/388).
+- Created PR [#389](https://github.com/bounswe/bounswe2025group10/pull/389).
 
 
 ## Samed Kızılhan
