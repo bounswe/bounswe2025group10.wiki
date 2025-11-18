@@ -36,43 +36,6 @@ Our demo data strategy consists of a configurable `create_mock_data` script. It 
 
 # Demo cases
 
-    ...
-
-# Demo plan (presentation flow, key scenarios)
-
-## 🧭 Presentation Flow
-
-### 1. 🎤 Introduction (Başar) — *30–35 seconds*
-- State the core problem we're solving.
-- Explain the objective of the MVP.
-- Highlight the main user value in one sentence.
-- Briefly outline what the audience will see in the demo.
-
----
-
-### 2. 🖥️ Front-End Demo — Part 1 (Cenk)
-- Walk through the UI using the prepared demo case.
-- Showcase the primary user flow:
-  - Entering required inputs
-  - Triggering the main action or process
-  - Displaying results and interactions
-- Highlight any UX considerations or design decisions.
-
----
-
-### 3. 🖥️ Mobile-End Demo — Part 2 (Berkay)
-- Continue the demonstration from mobile viewpoint.
-- Present the remaining user pathways or alternate views.
-- Show additional functionality .
-- Emphasize consistency, responsiveness, or component reuse.
-
----
-
-### 4. ❓ Q&A Session
-- Open the floor for questions from the audience.
-- Each presenter addresses questions related to their part.
-- Summarize key takeaways before closing.
-
 ## Web User Scenario
 ## Scenario: Homemaker & Mother - Ayça Çiçek (39 years old)
 
@@ -246,6 +209,43 @@ Her neighbor mentions the app during a parent-teacher meeting, saying it helped 
 *   Ensures the app is fully usable for screen reader users, meeting WCAG 2.1 AA criteria.
 *   Consistent and predictable navigation structure is critical for non-visual navigation.
 *   Clear route names and labels prevent confusion and create a seamless experience.
+
+
+# Demo plan (presentation flow, key scenarios)
+
+## 🧭 Presentation Flow
+
+### 1. 🎤 Introduction (Başar) — *30–35 seconds*
+- State the core problem we're solving.
+- Explain the objective of the MVP.
+- Highlight the main user value in one sentence.
+- Briefly outline what the audience will see in the demo.
+
+---
+
+### 2. 🖥️ Front-End Demo — Part 1 (Cenk)
+- Walk through the UI using the prepared demo case.
+- Showcase the primary user flow:
+  - Entering required inputs
+  - Triggering the main action or process
+  - Displaying results and interactions
+- Highlight any UX considerations or design decisions.
+
+---
+
+### 3. 🖥️ Mobile-End Demo — Part 2 (Berkay)
+- Continue the demonstration from mobile viewpoint.
+- Present the remaining user pathways or alternate views.
+- Show additional functionality .
+- Emphasize consistency, responsiveness, or component reuse.
+
+---
+
+### 4. ❓ Q&A Session
+- Open the floor for questions from the audience.
+- Each presenter addresses questions related to their part.
+- Summarize key takeaways before closing.
+
 
 # Status of software requirements compliance
 
