@@ -23,3 +23,7 @@
 
 
 ## Umut Şendağ
+- Worked on improvising create mock data code.
+- Written the Demo Data Strategy part on our [Lab 7: Milestone 2 Demo Preparation](https://github.com/bounswe/bounswe2025group10/wiki/Lab-7:-Milestone-2-Demo-Preparation#demo-data-strategy) page.
+- Created issues [#393](https://github.com/bounswe/bounswe2025group10/issues/393) and [#396](https://github.com/bounswe/bounswe2025group10/issues/396).
+- Started working on new language attributes for posts and tips.
