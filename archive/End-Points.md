@@ -1059,6 +1059,31 @@ Authorization: Bearer <access_token>
   - 401 Unauthorized  
   - 500 Internal Server Error  
 
+
+### 5. Get the top 5 most liked posts
+- **URL**: `/api/posts/top-liked/`  
+- **Method**: `GET`  
+- **Description**:Gives the top liked 5 posts  
+- **Headers Required**:
+    ```
+    Authorization: Bearer <access_token>
+    ```
+- **Success Response** (200 OK):
+    ```json
+    {
+      "message": "Top liked posts retrieved successfully",
+      "data": {
+        "post_id": 2,
+        "like_count": 11
+      }
+      ... 
+    }
+    ```
+- **Error Responses**:
+  - 401 Unauthorized  
+  - 500 Internal Server Error  
+
+
 ### 6. Dislike Post
 - **URL**: `/api/posts/<int:post_id>/dislike/`  
 - **Method**: `POST`  
