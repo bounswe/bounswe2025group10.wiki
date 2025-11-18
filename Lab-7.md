@@ -16,7 +16,10 @@
 
 ## Berkay Ak
 
-
+## Cenk Yilmaz
+- Streamlined the frontend code and made it align with React best practices. 
+- Worked on [#367](https://github.com/bounswe/bounswe2025group10/issues/367).
+- Increased our test coverage. 
 
 ## Ceyda İrem Irwin
 - Created issue [#394](https://github.com/bounswe/bounswe2025group10/issues/394).
