@@ -40,7 +40,38 @@ Our demo data strategy consists of a configurable `create_mock_data` script. It 
 
 # Demo plan (presentation flow, key scenarios)
 
-    ...
+## 🧭 Presentation Flow
+
+### 1. 🎤 Introduction (Başar) — *30–35 seconds*
+- State the core problem we're solving.
+- Explain the objective of the MVP.
+- Highlight the main user value in one sentence.
+- Briefly outline what the audience will see in the demo.
+
+---
+
+### 2. 🖥️ Front-End Demo — Part 1 (Cenk)
+- Walk through the UI using the prepared demo case.
+- Showcase the primary user flow:
+  - Entering required inputs
+  - Triggering the main action or process
+  - Displaying results and interactions
+- Highlight any UX considerations or design decisions.
+
+---
+
+### 3. 🖥️ Mobile-End Demo — Part 2 (Berkay)
+- Continue the demonstration from mobile viewpoint.
+- Present the remaining user pathways or alternate views.
+- Show additional functionality .
+- Emphasize consistency, responsiveness, or component reuse.
+
+---
+
+### 4. ❓ Q&A Session
+- Open the floor for questions from the audience.
+- Each presenter addresses questions related to their part.
+- Summarize key takeaways before closing.
 
 # Status of software requirements compliance
 
