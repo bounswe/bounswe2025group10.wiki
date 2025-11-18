@@ -16,6 +16,11 @@
 ## Berkay Ak
 
 
+## Cenk Yilmaz
+- Talked with the front-end team about unit tests
+- Created issue [#381](https://github.com/bounswe/bounswe2025group10/issues/381) and worked on it.
+- Increased our test coverage. 
+
 
 ## Ceyda İrem Irwin
 - Discussed the additional unit tests needed with the mobile team. 
