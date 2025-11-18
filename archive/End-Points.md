@@ -1496,6 +1496,95 @@ Each one is automatically mapped to the correct internal carbon factor.
 If an item name is not found in this list or in your configured `CARBON_FACTORS`,  
 it will appear under `"unmatched"` in the response.
 
+# 🗑️ Waste Reporting API Endpoints
+
+This document describes the API endpoints for reporting suspicious waste and retrieving suspicious waste reports (admin-only).
+
+---
+
+## 📤 1. Report Suspicious Waste
+
+**URL:**  
+```
+POST /api/waste/report_suspicious/
+```
+
+**Purpose:**  
+Submit a suspicious waste report including waste type, amount, date, and an image (photo evidence).
+
+**Content-Type:**  
+`multipart/form-data`
+
+**Authentication:**  
+🔒 **Required** — Authenticated user  
+Each report is tied to the user making the request.
+
+---
+
+### 📝 Request Fields
+
+| Field       | Type             | Required | Description |
+|-------------|------------------|----------|-------------|
+| `waste`     | integer (FK)     | Yes      | ID of an existing `Waste` object (e.g. PLASTIC, GLASS, etc.) |
+| `amount`    | float            | Yes      | Amount of waste |
+| `date`      | string (ISO)     | Optional | Defaults to *now* if not provided |
+| `photo`     | image file       | Yes      | Photo evidence (JPG/PNG) |
+
+---
+
+### 📦 Example Request (Multipart)
+
+```
+POST /api/waste/report_suspicious/
+Content-Type: multipart/form-data
+Authorization: Bearer <token>
+waste=1
+amount=500000
+date=2024-10-10
+photo=@/path/to/image.jpg
+
+```
+
+# 🗂️ Get Suspicious Waste Reports (Admin Only)
+
+Retrieve all suspicious waste reports submitted by users, including metadata such as user profile pictures, waste type, and uploaded waste photos.
+
+---
+
+## 📥 Endpoint
+
+**URL:**
+
+```
+GET /api/waste/suspicious/list/
+
+```
+
+## 📦 Response Structure
+
+### ✅ **Success (200 OK)**
+
+```json
+{
+  "message": "Suspicious waste reports retrieved successfully",
+  "data": [
+    {
+      "id": 14,
+      "username": "john_doe",
+      "amount": 500000,
+      "waste_type": "PLASTIC",
+      "profile_picture": "https://yourdomain.com/media/profile_images/user1.jpg",
+      "photo_url": "https://yourdomain.com/media/suspicious_waste_photos/photo123.jpg",
+      "reported_at": "2024-10-10T12:45:00Z"
+    }
+  ]
+}
+
+```
+
+
+
+
 
 ### ❗ Notes
 - You can call this endpoint periodically to display a rotating trivia card in the UI.
