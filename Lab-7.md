@@ -19,6 +19,9 @@
 - Documented the software requirements compliance status. 
 
 ## Eren Akçin
+- Bug tested the website
+- Fixed the incorrect curl requests of Cenk
+- Helped to the creation of web user scenario
 
 ## Mert Kirman
 
