@@ -1416,6 +1416,62 @@ Authorization: Bearer <access_token>
   ```
 
 
+## 🟩 Carbon Estimate API
+
+**POST** `/carbon/estimate/`
+
+Send a list of items with their counts and receive the calculated CO₂ emission total.
+
+### Request Example
+```json
+{
+  "items": [
+    { "item_name": "bottle", "count": 2 },
+    { "item_name": "can", "count": 3 }
+  ]
+}
+```
+### Success response
+```json
+{
+  "items": [
+    {
+      "item_name": "bottle",
+      "matched_factor_key": "pet_bottle_500ml",
+      "count": 2.0,
+      "factor_kgco2e_per_unit": 0.04,
+      "subtotal_kgco2e": 0.08
+    }
+  ],
+  "total_kgco2e": 0.08
+}
+
+```
+
+### 📦 Possible Item Names
+
+You can send any of the following item names.  
+Each one is automatically mapped to the correct internal carbon factor.
+
+| Input Name        | Canonical Factor Key        | Description |
+|-------------------|-----------------------------|-------------|
+| `bottle`          | `pet_bottle_500ml`          | 500ml PET plastic bottle |
+| `pet_bottle`      | `pet_bottle_500ml`          | Alias for PET bottle |
+| `pet_bottle_500ml`| `pet_bottle_500ml`          | Exact factor key |
+
+| `can`             | `aluminum_can_12oz`         | Standard 12oz aluminum can |
+| `aluminum_can`    | `aluminum_can_12oz`         | Alias |
+| `aluminium_can`   | `aluminum_can_12oz`         | British spelling |
+| `aluminum_can_12oz` | `aluminum_can_12oz`       | Exact factor key |
+
+| `glass_bottle`        | `glass_beer_bottle_12oz` | Glass beer bottle (12oz) |
+| `beer_bottle`         | `glass_beer_bottle_12oz` | Alias |
+| `glass_beer_bottle_12oz` | `glass_beer_bottle_12oz` | Exact factor key |
+
+If an item name is not found in this list or in your configured `CARBON_FACTORS`,  
+it will appear under `"unmatched"` in the response.
+
+
 ### ❗ Notes
 - You can call this endpoint periodically to display a rotating trivia card in the UI.
 - The data is fetched live from [Open Trivia DB](https://opentdb.com/).
