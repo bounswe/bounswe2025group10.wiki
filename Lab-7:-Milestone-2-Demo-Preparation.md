@@ -47,22 +47,23 @@ Our demo data strategy consists of a configurable `create_mock_data` script. It 
 This document provides a comprehensive assessment of the current status of software requirements compliance for Customer Milestone 2. The assessment includes workload estimates for both mobile and web platforms to complete pending requirements.
 
 
-## 1. Accessibility and W3C Standards
+## 1. Accessibility and W3C Standards:
 
 
 There are still accessibility related W3C Standards that needs to be implemented e.g. internationalization. The corresponding issues have been opened and waiting for further implementation. 
+
 ---
-## 2. UX Design
+## 2. UX Design:
 
 Following from the W3C standards that will be implemented, some UX design changes will be made, e.g. Dark mode. The corresponding issues have been opened and waiting for further implementation.
 
 ---
-## 3. TESTING & QUALITY ASSURANCE
+## 3. Testing & Quality Assurance:
 
 Unit tests are comprehensive for Backend, Frontend and Mobile. These tests can still be expanded, improving the coverage. Integration, E2E (User Workflows), CI/CD Integration with Github Actions or Jenkins need to be implemented. 
 
 ---
-## 4. DEPLOYMENT & INFRASTRUCTURE
+## 4. Deployment & Infrastructure:
 
 Mobile Dockerfile and .env.example files need some work, which is mandatory for Milestone 2. Similarly for web application docker-compose.yml and .env needs to be reviewed prior to the Demo.  
 
