@@ -44,5 +44,63 @@ Our demo data strategy consists of a configurable `create_mock_data` script. It 
 
 # Status of software requirements compliance
 
-...
+This document provides a comprehensive assessment of the current status of software requirements compliance for Customer Milestone 2. The assessment includes workload estimates for both mobile and web platforms to complete pending requirements.
+
+
+## 1. Accessibility and W3C Standards
+
+
+There are still accessibility related W3C Standards that needs to be implemented e.g. internationalization. The corresponding issues have been opened and waiting for further implementation. 
+---
+## 2. UX Design
+
+Following from the W3C standards that will be implemented, some UX design changes will be made, e.g. Dark mode. The corresponding issues have been opened and waiting for further implementation.
+
+---
+## 3. TESTING & QUALITY ASSURANCE
+
+Unit tests are comprehensive for Backend, Frontend and Mobile. These tests can still be expanded, improving the coverage. Integration, E2E (User Workflows), CI/CD Integration with Github Actions or Jenkins need to be implemented. 
+
+---
+## 4. DEPLOYMENT & INFRASTRUCTURE
+
+Mobile Dockerfile and .env.example files need some work, which is mandatory for Milestone 2. Similarly for web application docker-compose.yml and .env needs to be reviewed prior to the Demo.  
+
+---
+
+
+
+## WORKLOAD SUMMARY
+
+### **To Meet MINIMUM Milestone 2 Requirements:**
+
+| Platform | Critical Tasks | Estimated Time |
+|----------|---------------|----------------|
+| **Mobile** | Dockerfile, .env.example, 80% test coverage, CI/CD | **3-4 days** |
+| **Web** | .env.example, 80% test coverage expansion, CI/CD | **4-5 days** |
+| **Backend** | Test coverage expansion, CI/CD setup | **2-3 days** |
+| **Total** | All platforms (can be parallelized) | **4-5 days** (with team collaboration) |
+
+---
+
+**Goal**: Complete requirements for Milestone 2 submission
+
+#### **Mobile Team (6-7 days)**
+- [ ] Create Dockerfile (1 day)
+- [ ] Increase test coverage to 80%+ (1-2 days)
+- [ ] Complete .env.example (0.5 days)
+- [ ] Test Docker build locally (0.5 days)
+- [ ] Document mobile setup in README (1 day)
+- [ ] Accessibility improvements (2 days)
+
+#### **Web Team (6-7 days)**
+- [ ] Expand test coverage (2-3 days)
+  - Add tests for pages without coverage
+  - Integration tests for critical workflows
+  - Set up coverage reporting with Jest/Vitest
+- [ ] Complete .env.example (0.5 days)
+- [ ] Update web setup documentation (1 day)
+- [ ] Accessibility improvements (2 days)
+
+---
 
