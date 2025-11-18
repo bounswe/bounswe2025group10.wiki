@@ -1,0 +1,3 @@
+- Took the [meeting notes](https://github.com/bounswe/bounswe2025group10/wiki/Lab-7-Meeting-Notes) for Lab 7.
+- Created issue [#392](https://github.com/bounswe/bounswe2025group10/issues/392).
+- Reviewed the user scenarios Berkay created for the mobile demo in issue [#398](https://github.com/bounswe/bounswe2025group10/issues/398).
