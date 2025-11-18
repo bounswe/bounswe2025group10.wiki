@@ -2,7 +2,9 @@
 
 
 ## Asya Su Şen
-
+- Completed issue [#363](https://github.com/bounswe/bounswe2025group10/issues/363)
+- Opened PR [#395](https://github.com/bounswe/bounswe2025group10/pull/395)
+- Added waste input quantity options
 ## Başar Temiz
 
 
