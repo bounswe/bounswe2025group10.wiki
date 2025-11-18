@@ -4,4 +4,4 @@
 - [Lab4 Meeting Notes](https://github.com/bounswe/bounswe2025group10/wiki/Lab-4-Meeting-Notes)
 - [Lab5 Meeting Notes](https://github.com/bounswe/bounswe2025group10/wiki/Lab-5-Meeting-Notes)
 - [Lab6 Meeting Notes](https://github.com/bounswe/bounswe2025group10/wiki/Lab6-meeting-notes)
-
+- [Lab7 Meeting Notes](https://github.com/bounswe/bounswe2025group10/wiki/Lab-7-Meeting-Notes)
