@@ -35,8 +35,8 @@
 3. Başar Temiz
 4. Berkay Ak
 5. Ceyda İrem Irwin
-6. Eren Akçin
-7. Mert Kirman
+6. Mert Kirman
+7. Eren Akçin
 8. Samed Kızılhan
 9. Umut Şendağ
 10. Cenk Yılmaz
