@@ -1,0 +1,3 @@
+- Debugged the backend code with Basar and Cenk
+- Warned the frontend team about some crucial security issues. Requested a fix
+- I wrote the meeting notes this week
