@@ -4,4 +4,4 @@
 - Created issues [#399](https://github.com/bounswe/bounswe2025group10/issues/399).
 - Closed issue [#361](https://github.com/bounswe/bounswe2025group10/issues/361)
 - Worked on [#399](https://github.com/bounswe/bounswe2025group10/issues/399)
-- Had a meeting with the back end on certain apis on upcoming issues.
+- Had a meeting with the backend team about certain apis on upcoming issues.
