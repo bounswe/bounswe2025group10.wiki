@@ -1,5 +1,5 @@
 - Completed issue [#363](https://github.com/bounswe/bounswe2025group10/issues/363).
-- Opened PR [#395](https://github.com/bounswe/bounswe2025group10/pull/395).
+- Opened PR [#395](https://github.com/bounswe/bounswe2025group10/pull/395) and [#416](https://github.com/bounswe/bounswe2025group10/pull/416).
 - Added waste input quantity options.
 - Created issues [#399](https://github.com/bounswe/bounswe2025group10/issues/399).
 - Closed issue [#361](https://github.com/bounswe/bounswe2025group10/issues/361)
