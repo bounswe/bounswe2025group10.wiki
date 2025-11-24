@@ -4,7 +4,7 @@
 
 **Base URL:**  
 ```  
-https://209-38-114-201.sslip.io/
+https://zerowaste.ink/
 ```
 
 # Admin User For Test
