@@ -443,10 +443,13 @@
 ### 10.6. Şen, Asya Su
 
 #### Responsibilities
-I was mostly responsible for front end visual improvements, ui tests changing waste input types.
+I was in the front end team.
 
 #### Main Contributions
-- <!-- high-level description of your contributions since CM1 -->
+- researched and implemented waste input type widget (to add with plastic bottles instead of grams etc etc)
+- implemented new dashboard visualization tools to see the data
+- implemented front end page for the invite a friend feature
+- rewrote most of the front end tests from scratch and wrote new ones
 
 #### Significant Issues
 
