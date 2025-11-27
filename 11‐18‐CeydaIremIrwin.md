@@ -1,0 +1,2 @@
+- Created issue [#394](https://github.com/bounswe/bounswe2025group10/issues/394).
+- Documented the software requirements compliance status. 
