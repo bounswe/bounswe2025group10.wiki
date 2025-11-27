@@ -486,39 +486,47 @@ I was in the front end team.
 
 ### 10.7. Şendağ, Umut
 
-#### Responsibilities
-<!-- General description of your assigned responsibilities (e.g., backend APIs, deployment, UX, etc.) -->
+### 10.7. Şendağ, Umut
 
+#### Responsibilities
+I was responsible of making additions to our backend such as language feature and auto translation to posts and tips. Also I worked on moving our deployment to the https domain that Başar got us. I also worked on fixing bugs and keeping our backend alive.
 #### Main Contributions
 - <!-- high-level description of your contributions since CM1 -->
 
 #### Significant Issues
 
-**Code-related (max 3):**
-1. 
-2. 
-3. 
+**Code-related:**
+1. [#379](https://github.com/bounswe/bounswe2025group10/issues/379)
+2. [#390](https://github.com/bounswe/bounswe2025group10/issues/390)
+3. [#396](https://github.com/bounswe/bounswe2025group10/issues/396)
 
-**Non-code-related (max 3):**
-1. 
-2. 
-3. 
+**Non-code-related :**
+1. [#370](https://github.com/bounswe/bounswe2025group10/issues/370)
+
 
 #### Pull Requests
 
 - **Created:**
-  - [PR #X – Title](<!-- link -->) – <!-- short description -->
-  - ...
+  - [PR #382 – Merge Follow/unfollow into main](https://github.com/bounswe/bounswe2025group10/pull/382) – Addition of following and unfollowing features for community page.
+  - [PR #391 – Tip/post/pagination](https://github.com/bounswe/bounswe2025group10/pull/391) – Addition of tip and post pagination.
+  - [PR #404 – Add swagger documentation](https://github.com/bounswe/bounswe2025group10/pull/3404) – Changing our documentation from manual page in wiki to swagger.
+  - [PR #421 – Language for tips&posts](https://github.com/bounswe/bounswe2025group10/pull/421) – Addition of language and auto translate to tips and posts.
+  - [PR #423 – Recycling centers](https://github.com/bounswe/bounswe2025group10/pull/3423) – Addition of endpoints for recycling centers.
 - **Reviewed:**
-  - [PR #Y – Title](<!-- link -->) – <!-- role in review -->
-  - ...
+For each PR below, I worked on determining whether the changes were sufficient and tested the new additions.
+  - [PR #419 – fixed the waste bug](https://github.com/bounswe/bounswe2025group10/pull/419)
+  - [PR #414 – Invite](https://github.com/bounswe/bounswe2025group10/pull/414)
+  - [PR #405 – New carbon](https://github.com/bounswe/bounswe2025group10/pull/405)
+  - [PR #403 – Suspicious waste](https://github.com/bounswe/bounswe2025group10/pull/403)
+  - [PR #402 – Get the top 5 liked post](https://github.com/bounswe/bounswe2025group10/pull/402)
+  - [PR #400 – Carbon3](https://github.com/bounswe/bounswe2025group10/pull/400)
+  - [PR #418 – URGENT fix: API url](https://github.com/bounswe/bounswe2025group10/pull/418)
+  - [PR #415 – Removed all pycache and fix the prod](https://github.com/bounswe/bounswe2025group10/pull/415)
+  - [PR #425 – the socket logic has been added , gunicorn has been changed to daphn…](https://github.com/bounswe/bounswe2025group10/pull/425)
 
 - **Conflicts experienced (if any) and resolution:**
-  - <!-- brief description of conflict and how it was resolved -->
-
-#### Additional Information
-
-- <!-- Any other significant tasks not covered above (e.g., preparing demo, documentation, customer communication) -->
+  - I have had some conflicts on overlapping migrations. I fixed them by dividing them into separate migrations.
+  - I have had some conflicts on uploaded pycache files. The solution was simply removing all pycache files.
 
 ---
 ### 10.8. Temiz, Başar
