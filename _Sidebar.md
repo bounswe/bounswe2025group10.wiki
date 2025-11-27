@@ -19,6 +19,7 @@
 - [Lab Meeting Notes](https://github.com/bounswe/bounswe2025group10/wiki/Lab-Meeting-Notes)
 - [Customer Feedback Meeting Notes](https://github.com/bounswe/bounswe2025group10/wiki/Customer-Feedback-Meeting-Notes)
 - [Customer Milestone 1 Report](https://github.com/bounswe/bounswe2025group10/wiki/Customer-Milestone-1-Report-of-CMPE-451-Fall-2025) 
+- [Customer Milestone 2 Report](https://github.com/bounswe/bounswe2025group10/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025) 
 - [Milestone 1 Demo Scenerios](https://github.com/bounswe/bounswe2025group10/wiki/Milestone-1-Demo-Scenarios)
 - [End Points](https://github.com/bounswe/bounswe2025group10/wiki/End-Points)
 - [Web User Scenarios for the Demo](https://github.com/bounswe/bounswe2025group10/wiki/Web-User-Scenarios-for-The-Demo-Presentation)
