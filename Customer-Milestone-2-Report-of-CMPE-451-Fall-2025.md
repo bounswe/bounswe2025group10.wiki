@@ -12,8 +12,7 @@
 - [Lab Meeting Notes](https://github.com/bounswe/bounswe2025group10/wiki/Lab-Meeting-Notes)
 - [Additional Meeting Notes](https://github.com/bounswe/bounswe2025group10/wiki/Meeting-5-Notes-.)
 - [Customer Feedback Meeting Notes](https://github.com/bounswe/bounswe2025group10/wiki/Customer-Feedback-Meeting-Notes)
-
-
+---
 
 
 ## 1. Summary of Customer Feedback and Reflections
