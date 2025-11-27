@@ -451,30 +451,26 @@ I was mostly responsible for front end visual improvements, ui tests changing wa
 #### Significant Issues
 
 **Code-related (max 3):**
-1. [#428](https://github.com/bounswe/bounswe2025group10/issues/428)
-2. Change the Type of Waste Quantities: [#361](https://github.com/bounswe/bounswe2025group10/issues/361)
+1. Change the Type of Waste Quantities: [#361](https://github.com/bounswe/bounswe2025group10/issues/361)
+2. Fix broken tests due to restructure: [#428](https://github.com/bounswe/bounswe2025group10/issues/428)
 3. Add an "Invite a Friend" feature : [#360](https://github.com/bounswe/bounswe2025group10/issues/360)
 
 **Non-code-related (max 3):**
-1. 
-2. 
-3. 
+1. Create a logo for the website: [#399](https://github.com/bounswe/bounswe2025group10/issues/399), I created a list of possible logos to choose from to use in our website.
+2. Create Strategic Sustainability Tips to Motivate Users: [#363](https://github.com/bounswe/bounswe2025group10/issues/363), I compiled a list of new tips to add to our data
+3. Write Implementation Plan: [#371](https://github.com/bounswe/bounswe2025group10/issues/371), I wrote the implementation plan.
 
 #### Pull Requests
 
 - **Created:**
-  - [PR #X – Title](<!-- link -->) – <!-- short description -->
-  - ...
-- **Reviewed:**
-  - [PR #Y – Title](<!-- link -->) – <!-- role in review -->
-  - ...
+  - Tests fixed: [#431](https://github.com/bounswe/bounswe2025group10/pull/431)
+  - Waste Input Helper Added: [#395](https://github.com/bounswe/bounswe2025group10/pull/395)
+  - Invite page added: [#420](https://github.com/bounswe/bounswe2025group10/pull/420)
+  - Data visualization for dashboard: [#385](https://github.com/bounswe/bounswe2025group10/pull/385)
+  - Add logo svg: [#416](https://github.com/bounswe/bounswe2025group10/pull/416)
+- **Reviewed and Merged:**
+  - [#432](https://github.com/bounswe/bounswe2025group10/pull/432)
 
-- **Conflicts experienced (if any) and resolution:**
-  - <!-- brief description of conflict and how it was resolved -->
-
-#### Additional Information
-
-- <!-- Any other significant tasks not covered above (e.g., preparing demo, documentation, customer communication) -->
 
 ---
 
