@@ -446,7 +446,7 @@
 I was in the front end team.
 
 #### Main Contributions
-- researched and implemented waste input type widget (to add with plastic bottles instead of grams etc etc)
+- researched and implemented waste input type tool
 - implemented new dashboard visualization tools to see the data
 - implemented front end page for the invite a friend feature
 - rewrote most of the front end tests from scratch and wrote new ones
