@@ -28,6 +28,8 @@ This is our weekly reports page. Here are all of our members weekly contribution
 * [10.27.2025](https://github.com/bounswe/bounswe2025group10/wiki/10%E2%80%9027%E2%80%90CeydaIremIrwin)
 * [11.04.2025](https://github.com/bounswe/bounswe2025group10/wiki/11%E2%80%9004%E2%80%90CeydaIremIrwin)
 * [11.11.2025](https://github.com/bounswe/bounswe2025group10/wiki/11%E2%80%9011%E2%80%90CeydaIremIrwin)
+* [11.18.2025](https://github.com/bounswe/bounswe2025group10/wiki/11%E2%80%9018%E2%80%90CeydaIremIrwin)
+
 
 ## Samed Kızılhan
 * [09.22.2025](https://github.com/bounswe/bounswe2025group10/wiki/9%E2%80%9022%E2%80%90SamedKizilhan)
