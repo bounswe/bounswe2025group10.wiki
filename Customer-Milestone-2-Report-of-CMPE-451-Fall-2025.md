@@ -263,20 +263,14 @@
 #### Significant Issues
 
 **Code-related (max 3):**
-1. **Issue #X – Title**  
-   - **Role:** <!-- e.g., created / implemented / reviewed -->
-   - **Summary:** <!-- 1–2 sentences -->
-2. **Issue #Y – Title**  
-   - ...
-3. **Issue #Z – Title**  
-   - ...
+1. 
+2. 
+3. 
 
 **Non-code-related (max 3):**
-1. **Issue #A – Title**  
-   - **Role:** <!-- e.g., organized meeting, clarified requirements -->
-   - **Summary:** <!-- 1–2 sentences -->
-2. ...
-3. ...
+1. 
+2. 
+3. 
 
 #### Pull Requests
 
@@ -307,20 +301,14 @@
 #### Significant Issues
 
 **Code-related (max 3):**
-1. **Issue #X – Title**  
-   - **Role:** <!-- e.g., created / implemented / reviewed -->
-   - **Summary:** <!-- 1–2 sentences -->
-2. **Issue #Y – Title**  
-   - ...
-3. **Issue #Z – Title**  
-   - ...
+1. 
+2. 
+3. 
 
 **Non-code-related (max 3):**
-1. **Issue #A – Title**  
-   - **Role:** <!-- e.g., organized meeting, clarified requirements -->
-   - **Summary:** <!-- 1–2 sentences -->
-2. ...
-3. ...
+1. 
+2. 
+3. 
 
 #### Pull Requests
 
@@ -350,20 +338,14 @@
 #### Significant Issues
 
 **Code-related (max 3):**
-1. **Issue #X – Title**  
-   - **Role:** <!-- e.g., created / implemented / reviewed -->
-   - **Summary:** <!-- 1–2 sentences -->
-2. **Issue #Y – Title**  
-   - ...
-3. **Issue #Z – Title**  
-   - ...
+1. 
+2. 
+3. 
 
 **Non-code-related (max 3):**
-1. **Issue #A – Title**  
-   - **Role:** <!-- e.g., organized meeting, clarified requirements -->
-   - **Summary:** <!-- 1–2 sentences -->
-2. ...
-3. ...
+1. 
+2. 
+3.
 
 #### Pull Requests
 
@@ -394,20 +376,14 @@
 #### Significant Issues
 
 **Code-related (max 3):**
-1. **Issue #X – Title**  
-   - **Role:** <!-- e.g., created / implemented / reviewed -->
-   - **Summary:** <!-- 1–2 sentences -->
-2. **Issue #Y – Title**  
-   - ...
-3. **Issue #Z – Title**  
-   - ...
+1.
+2. 
+3. 
 
 **Non-code-related (max 3):**
-1. **Issue #A – Title**  
-   - **Role:** <!-- e.g., organized meeting, clarified requirements -->
-   - **Summary:** <!-- 1–2 sentences -->
-2. ...
-3. ...
+1. 
+2. 
+3. 
 
 #### Pull Requests
 
@@ -438,20 +414,13 @@
 #### Significant Issues
 
 **Code-related (max 3):**
-1. **Issue #X – Title**  
-   - **Role:** <!-- e.g., created / implemented / reviewed -->
-   - **Summary:** <!-- 1–2 sentences -->
-2. **Issue #Y – Title**  
-   - ...
-3. **Issue #Z – Title**  
-   - ...
-
+1. 
+2. 
+3. 
 **Non-code-related (max 3):**
-1. **Issue #A – Title**  
-   - **Role:** <!-- e.g., organized meeting, clarified requirements -->
-   - **Summary:** <!-- 1–2 sentences -->
-2. ...
-3. ...
+1. 
+2. 
+3. 
 
 #### Pull Requests
 
@@ -474,7 +443,7 @@
 ### 10.6. Şen, Asya Su
 
 #### Responsibilities
-<!-- General description of your assigned responsibilities (e.g., backend APIs, deployment, UX, etc.) -->
+I was mostly responsible for front end visual improvements, ui tests changing waste input types
 
 #### Main Contributions
 - <!-- high-level description of your contributions since CM1 -->
@@ -482,20 +451,14 @@
 #### Significant Issues
 
 **Code-related (max 3):**
-1. **Issue #X – Title**  
-   - **Role:** <!-- e.g., created / implemented / reviewed -->
-   - **Summary:** <!-- 1–2 sentences -->
-2. **Issue #Y – Title**  
-   - ...
-3. **Issue #Z – Title**  
-   - ...
+1. 
+2. 
+3. 
 
 **Non-code-related (max 3):**
-1. **Issue #A – Title**  
-   - **Role:** <!-- e.g., organized meeting, clarified requirements -->
-   - **Summary:** <!-- 1–2 sentences -->
-2. ...
-3. ...
+1. 
+2. 
+3. 
 
 #### Pull Requests
 
@@ -526,20 +489,14 @@
 #### Significant Issues
 
 **Code-related (max 3):**
-1. **Issue #X – Title**  
-   - **Role:** <!-- e.g., created / implemented / reviewed -->
-   - **Summary:** <!-- 1–2 sentences -->
-2. **Issue #Y – Title**  
-   - ...
-3. **Issue #Z – Title**  
-   - ...
+1. 
+2. 
+3. 
 
 **Non-code-related (max 3):**
-1. **Issue #A – Title**  
-   - **Role:** <!-- e.g., organized meeting, clarified requirements -->
-   - **Summary:** <!-- 1–2 sentences -->
-2. ...
-3. ...
+1. 
+2. 
+3. 
 
 #### Pull Requests
 
@@ -569,20 +526,14 @@
 #### Significant Issues
 
 **Code-related (max 3):**
-1. **Issue #X – Title**  
-   - **Role:** <!-- e.g., created / implemented / reviewed -->
-   - **Summary:** <!-- 1–2 sentences -->
-2. **Issue #Y – Title**  
-   - ...
-3. **Issue #Z – Title**  
-   - ...
+1.
+2. 
+3. 
 
 **Non-code-related (max 3):**
-1. **Issue #A – Title**  
-   - **Role:** <!-- e.g., organized meeting, clarified requirements -->
-   - **Summary:** <!-- 1–2 sentences -->
-2. ...
-3. ...
+1. 
+2. 
+3. 
 
 #### Pull Requests
 
@@ -613,20 +564,14 @@
 #### Significant Issues
 
 **Code-related (max 3):**
-1. **Issue #X – Title**  
-   - **Role:** <!-- e.g., created / implemented / reviewed -->
-   - **Summary:** <!-- 1–2 sentences -->
-2. **Issue #Y – Title**  
-   - ...
-3. **Issue #Z – Title**  
-   - ...
+1.
+2.
+3. 
 
 **Non-code-related (max 3):**
-1. **Issue #A – Title**  
-   - **Role:** <!-- e.g., organized meeting, clarified requirements -->
-   - **Summary:** <!-- 1–2 sentences -->
-2. ...
-3. ...
+1. 
+2. 
+3. 
 
 #### Pull Requests
 
