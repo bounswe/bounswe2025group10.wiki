@@ -443,7 +443,7 @@
 ### 10.6. Şen, Asya Su
 
 #### Responsibilities
-I was mostly responsible for front end visual improvements, ui tests changing waste input types
+I was mostly responsible for front end visual improvements, ui tests changing waste input types.
 
 #### Main Contributions
 - <!-- high-level description of your contributions since CM1 -->
@@ -451,9 +451,9 @@ I was mostly responsible for front end visual improvements, ui tests changing wa
 #### Significant Issues
 
 **Code-related (max 3):**
-1. 
-2. 
-3. 
+1. [#428](https://github.com/bounswe/bounswe2025group10/issues/428)
+2. Change the Type of Waste Quantities: [#361](https://github.com/bounswe/bounswe2025group10/issues/361)
+3. Add an "Invite a Friend" feature : [#360](https://github.com/bounswe/bounswe2025group10/issues/360)
 
 **Non-code-related (max 3):**
 1. 
