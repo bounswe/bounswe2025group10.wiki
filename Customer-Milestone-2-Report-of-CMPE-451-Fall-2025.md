@@ -217,12 +217,11 @@
 ### Development Artifacts (Issues / PRs / MRs):
 
 - **Issue(s):**  
-  - #367 – Add Dark Mode and Multi-Language Support  
-  - #381 – Restructure Frontend Code Organization (related, ensures clean i18n integration)
+  - [#367](https://github.com/bounswe/bounswe2025group10/issues/367) – Add Dark Mode and Multi-Language Support  
+  - [#381](https://github.com/bounswe/bounswe2025group10/issues/381) – Restructure Frontend Code Organization (related, ensures clean i18n integration)
 
 - **Pull Request(s):**  
-  - **#413 – Frontend Restructuring + i18n + Theme Infrastructure**  
-    Link: https://github.com/bounswe/bounswe2025group10/pull/413
+  - **[#413](https://github.com/bounswe/bounswe2025group10/pull/413) – Frontend Restructuring + i18n + Theme Infrastructure**
 
 ---
 
