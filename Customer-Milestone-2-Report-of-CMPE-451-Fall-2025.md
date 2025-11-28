@@ -157,23 +157,48 @@
 
 > For each standard, duplicate the template below.
 
-### 7.1. Standard: <!-- e.g., WCAG 2.1 -->
+### 7.1. Standard: Activity Streams 2.0
 
-- **Standard name and version:** <!-- e.g., WCAG 2.1 AA -->
+- **Standard name and version:**  
+  Activity Streams (AS) 2.0 – W3C Recommendation
+
 - **Brief description of the standard’s relevance:**
-  - <!-- e.g., accessibility for web users with disabilities -->
-
-- **Development artifacts (Issues / PRs / MRs):**
-  - Issue(s): <!-- e.g., #45: Add keyboard navigation -->
-  - Pull Request(s): <!-- e.g., #52: Implement ARIA labels -->
-
-- **How our implementation fulfills the standard:**
-  - **Specific requirements / guidelines addressed:**
-    - <!-- e.g., “2.1.1 Keyboard: All functionality available via keyboard.” -->
-  - **Implementation details:**
-    - <!-- e.g., added skip links, focus states, ARIA attributes, etc. -->
+  - Activity Streams 2.0 defines a structured and interoperable JSON-based vocabulary for representing user actions (“activities”) in web applications.
+  - It ensures consistency, machine-readability, and compatibility with modern social-interaction systems.
+  - Using AS2.0 helps us model user actions in ZeroWaste (e.g., posting, creating events, achievements) in a standardized and extensible format.
 
 ---
+
+### Development Artifacts (Issues / PRs / MRs):
+  - **Issue(s):**  
+    - #343 – Implement Activity Streams infrastructure 
+    
+
+  - **Pull Request(s):**  
+    - **#346 – Activity Streams Implementation (ZeroWaste Backend)**  
+      Link: https://github.com/bounswe/bounswe2025group10/pull/346
+
+---
+
+### How Our Implementation Fulfills the Standard
+
+- **Specific requirements / guidelines addressed:**
+  - Representation of activities using AS2.0–compliant vocabulary:
+    - `actor`, `object`, `type`, `published`, `id`
+  - Support for core AS2.0 activity types (e.g., *Create*, *Add*, *Like*)
+  - Serialization of activity objects following AS2.0 JSON format
+  - Storage of activity metadata in a structured, extensible model
+  - Ensuring that activities follow standardized naming and schema conventions
+
+- **Implementation details:**
+  - Introduced `ActivityEvent` model using JSON fields aligned with AS2.0.
+  - Added serializers enforcing AS2.0 structure (actor, object, type, published).
+  - API endpoints updated to emit activity objects following the AS2.0 spec.
+  - Implemented automatic activity generation for user actions (e.g., creating posts, joining events).
+  - Extended backend logic so activities can later be filtered, queried, and used in a domain-specific way.
+  - PR #346 includes schema validation, model constraints, and example activity payloads to ensure compliance.
+
+
 
 ### 7.2. Standard: <!-- e.g., Activity Streams 2.0 -->
 
