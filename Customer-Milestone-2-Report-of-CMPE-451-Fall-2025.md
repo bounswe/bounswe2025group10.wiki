@@ -64,7 +64,6 @@
 | **Backend Tests** | ✅ **Completed**  | Django unit tests exist (`api/tests/` with 16 test files). Jenkinsfile present for deployment. |
 | **Frontend Tests** | ✅ **Completed** | Vitest unit tests exist (`src/Tests/`). |
 | **Mobile Tests** | ✅ **Completed** | Jest test suite with 165+ test cases covering utils, services, context, hooks, components, and screens.|
-| **Mobile APK Build** | ✅ **Completed** | Dockerfile configured for APK builds with Android SDK. |
 | **CI/CD** | ⚠️ **In Progress** | **Missing:** GitHub Actions workflow for automatic test execution on PR/push. |
 
 
