@@ -206,17 +206,88 @@
   - Extended backend logic so activities can later be filtered, queried, and used in a domain-specific way.
   - PR #346 includes schema validation, model constraints, and example activity payloads to ensure compliance.
 
-
-
-### 7.2. Standard: <!-- e.g., Activity Streams 2.0 -->
+### 7.2. Standard: W3C Internationalization (i18n) & CSS prefers-color-scheme
 
 - **Standard name and version:**  
-- **Artifacts (Issues / PRs):**  
-- **Explanation of how implementation satisfies the standard:**  
-
-<!-- Add more subsections for other standards (i18n, etc.) -->
+  - W3C Internationalization (i18n) Best Practices – W3C Working Group Note  
+  - CSS Color Scheme Module Level 5 – W3C Candidate Recommendation
 
 ---
+
+### Development Artifacts (Issues / PRs / MRs):
+
+- **Issue(s):**  
+  - #367 – Add Dark Mode and Multi-Language Support  
+  - #381 – Restructure Frontend Code Organization (related, ensures clean i18n integration)
+
+- **Pull Request(s):**  
+  - **#413 – Frontend Restructuring + i18n + Theme Infrastructure**  
+    Link: https://github.com/bounswe/bounswe2025group10/pull/413
+
+---
+
+### How Our Implementation Fulfills the Standard
+
+#### Specific requirements / guidelines addressed:
+
+- **Internationalization (W3C i18n):**
+  - Multi-language support implemented using a centralized translation provider.
+  - Full support for right-to-left (RTL) languages such as Arabic.
+  - Dynamic assignment of text direction (`dir="rtl"` where appropriate).
+  - All interface text externalized into language JSON files.
+  - Hot language switching without page reloads.
+  - No hardcoded strings inside components, following W3C best practices.
+
+- **Theming / prefers-color-scheme:**
+  - Implementation of light and dark themes using CSS variables.
+  - User-controlled theme switching handled via ThemeContext.
+  - Followed accessibility-friendly contrast principles.
+  - Architecture prepared for future OS-level theme detection (`prefers-color-scheme`).
+
+---
+
+### Implementation Details
+
+- **Language Infrastructure:**
+  - Introduced `LanguageContext` to manage translation state and direction (LTR/RTL).
+  - Added translation dictionaries under:
+    ```
+    src/i18n/en.json
+    src/i18n/tr.json
+    src/i18n/ar.json
+    src/i18n/es.json
+    src/i18n/fr.json
+ 
+    ```
+  - Navbar, profile menu, pages, and feature components all updated to use `t()` translator function.
+  - Arabic translation supports RTL layout mirroring for menus and flex alignments.
+
+- **Dark Mode Support:**
+  - Implemented `ThemeContext` with controlled global theme state.
+  - All visual components adapted to theme-based CSS variables (`--background`, `--text`, etc.).
+  - Navbar, cards, admin panel, forms, and tables respond correctly to theme changes.
+
+- **Restructured Codebase (PR #413):**
+  - All pages consolidated under `src/pages/`.
+  - UI components split into:
+    - `components/ui/`  
+    - `components/layout/`  
+    - `components/features/`
+  - Removed duplicate components (e.g., duplicate ChallengeCard).
+  - Route guards placed in `src/routes/`.
+  - Providers (including `AuthContext`, `LanguageContext`, `ThemeContext`) placed in `src/providers/`.
+  - Clear organization ensures global themes + translations work predictably across the entire app.
+
+---
+
+### How the Implementation Satisfies the Standard
+
+- Ensures consistent multilingual interface following W3C i18n guidelines.  
+- Supports correct bidirectional text handling and RTL layout requirements.  
+- Provides accessible light/dark themes via CSS variables and context control.  
+- Clean, modular project structure allows scalable extension of translations and themes.  
+- PR #413 demonstrates compliance through removal of duplication, unified structure, and fully integrated providers.
+
 
 ## 8. UX Design: Accessibility, Inclusivity, Ethics
 
