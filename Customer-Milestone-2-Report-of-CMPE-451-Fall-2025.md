@@ -651,10 +651,30 @@ For each PR below, I worked on determining whether the changes were sufficient a
 ### 10.5. Kirman, Mert
 
 #### Responsibilities
-<!-- General description of your assigned responsibilities (e.g., backend APIs, deployment, UX, etc.) -->
+- Mobile Accessibility & Compliance: Responsible for auditing the mobile application against WCAG 2.1 AA standards, specifically focusing on color contrast ratios and implementing dynamic typography scaling to ensure usability across various system settings.
+- Quality Assurance & Testing: In charge of establishing test coverage for core mobile components, specifically the TipsScreen, ensuring robustness in data fetching, user interactions, and error handling.
+- Requirements Analysis & Peer Review: Responsible for reviewing project documentation and user scenarios to ensure technical feasibility and alignment with stakeholder (instructor) feedback regarding usability metrics.
 
 #### Main Contributions
-- <!-- high-level description of your contributions since CM1 -->
+A. Mobile Accessibility Infrastructure (WCAG 2.1 AA Integration)
+ - **Audit & Refactoring:** Conducted a comprehensive audit of existing mobile screens to identify accessibility violations. Refactored theme tokens to ensure all text meets the 4.5:1 (normal) and 3:1 (large) contrast ratio thresholds for both light and dark modes.
+
+ - **Dynamic Text Scaling:** Replaced fixed font sizes with scalable units throughout the initial screen set. Engineered the layout constraints to support system font scaling up to 200% without causing functional regressions or UI breakage.
+
+ - **Collaboration:** Established the accessibility pattern and codebase groundwork, which was subsequently handed off to the mobile team for replication across remaining screens.
+
+B. Unit Testing Suite (TipsScreen.tsx)
+ - **Comprehensive Test Coverage:** Developed a complete unit test suite using Jest and React Native Testing Library for the TipsScreen component, covering 100% of critical user paths.
+
+ - **Interaction & State Verification:** Wrote test cases to verify:
+ - Lifecycle States: Initial loading, successful list rendering, and empty state handling.
+ - Modal Logic: Opening/closing behavior and form validation for "Create Tip" and "Report Tip" modals.
+ - User Actions: Correct invocation of likeTip and dislikeTip services.
+ - Mocking Architecture: Implemented robust mocks for external dependencies including tipService, useAppNavigation, and system Alerts to isolate component logic and simulate API success/failure scenarios.
+
+C. Project Documentation & Code Review
+ - **Scenario Refinement:** Reviewed the "User Scenarios for Web Presentation" to ensure alignment with project goals.
+ - **Usability Enforcement:** Identified a disconnect between the proposed metrics and usability best practices. Enforced a pivot from weight-based metrics (e.g., "0.5 kg plastic") to discrete/countable units (e.g., "5 bottles") in the requirement specifications to better align with the professor's feedback and real-world user mental models.
 
 #### Significant Issues
 
@@ -670,18 +690,14 @@ For each PR below, I worked on determining whether the changes were sufficient a
 #### Pull Requests
 
 - **Created:**
-  - [PR #X – Title](<!-- link -->) – <!-- short description -->
-  - ...
-- **Reviewed:**
-  - [PR #Y – Title](<!-- link -->) – <!-- role in review -->
-  - ...
+  - [PR #389 – Add comprehensive unit tests for TipsScreen](https://github.com/bounswe/bounswe2025group10/pull/389) – Addition of detailed unit tests for increasing test coverage of mobile.
 
 - **Conflicts experienced (if any) and resolution:**
-  - <!-- brief description of conflict and how it was resolved -->
+  - No conflicts encountered.
 
 #### Additional Information
 
-- <!-- Any other significant tasks not covered above (e.g., preparing demo, documentation, customer communication) -->
+- None.
 
 ---
 
