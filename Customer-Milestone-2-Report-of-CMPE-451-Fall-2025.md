@@ -134,13 +134,21 @@
 
 ### 6.1. Changes Since Milestone 1
 
-- **Process changes introduced since M1:**
-  - <!-- e.g., weekly standup, stricter PR reviews, new branching strategy -->
-- **Impact of these changes:**
-  - Positive:
-    - <!-- bullet points -->
-  - Negative / challenges:
-    - <!-- bullet points -->
+**Process changes introduced since Milestone 1:**
+- After Milestone 1, we did not introduce any major changes. We made design adjustments in the Web UI to provide a better user experience. We also placed greater emphasis on testing and worked to address our shortcomings in that area. Additionally, we focused on the client’s requests from Milestone 1 and implemented the majority of them. To be better prepared for the Final Milestone, we decided to put more emphasis on the following:
+  1) We decided to prepare a more polished presentation for the Final Milestone. For this, we will create a user scenario that clearly showcases all features of the project to the client and populate our database with well-prepared sample data for that scenario. 
+  2) Instead of spending time on features we considered adding but the client never mentioned, we will focus on what truly matters: the features explicitly requested by the client. 
+
+**Impact of these changes:**
+
+**Past Impacts:**
+- After Milestone 1, the team did not introduce any major architectural or structural shifts, but the increased emphasis on testing had a clear effect. Strengthening the testing workflow helped expose hidden gaps in functionality and stability, which in turn improved the reliability of the features already implemented. 
+- Focusing on the client’s stated requirements also streamlined development; unnecessary distractions were reduced, and most of the requested features were delivered in a more consistent and predictable manner.
+
+**Future Impacts:**
+- Looking ahead to the Final Milestone, the planned adjustments will shape both the development process and the overall project quality. 
+- Prioritizing a well-structured presentation, supported by a realistic user scenario and a properly populated database, will make the final demo more coherent and persuasive. This approach ensures that every key feature is showcased in a context that reflects real usage rather than isolated technical demonstrations. 
+- Additionally, shifting attention away from self-proposed but nonessential features will keep the team aligned with the client’s core needs. This focus is expected to reduce scope creep, tighten workload management, and ultimately increase the likelihood that the final delivery meets the client’s expectations both functionally and strategically.
 
 ### 6.2. Plan for Completing the Project
 
