@@ -545,13 +545,13 @@ For each PR below, I worked on determining whether the changes were sufficient a
 #### Significant Issues
 
 **Code-related (max 3):**
-1. 
-2. 
-3. 
+1. [#328](https://github.com/bounswe/bounswe2025group10/issues/328)
+2. [#388](https://github.com/bounswe/bounswe2025group10/issues/388)
+
 **Non-code-related (max 3):**
-1. 
-2. 
-3. 
+1. [#392](https://github.com/bounswe/bounswe2025group10/issues/392)
+2. [#398](https://github.com/bounswe/bounswe2025group10/issues/398)
+3. [#372](https://github.com/bounswe/bounswe2025group10/issues/372)
 
 #### Pull Requests
 
