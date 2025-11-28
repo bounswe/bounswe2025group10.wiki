@@ -651,9 +651,9 @@ For each PR below, I worked on determining whether the changes were sufficient a
 ### 10.5. Kirman, Mert
 
 #### Responsibilities
-- Mobile Accessibility & Compliance: Responsible for auditing the mobile application against WCAG 2.1 AA standards, specifically focusing on color contrast ratios and implementing dynamic typography scaling to ensure usability across various system settings.
-- Quality Assurance & Testing: In charge of establishing test coverage for core mobile components, specifically the TipsScreen, ensuring robustness in data fetching, user interactions, and error handling.
-- Requirements Analysis & Peer Review: Responsible for reviewing project documentation and user scenarios to ensure technical feasibility and alignment with stakeholder (instructor) feedback regarding usability metrics.
+- **Mobile Accessibility & Compliance:** Responsible for auditing the mobile application against WCAG 2.1 AA standards, specifically focusing on color contrast ratios and implementing dynamic typography scaling to ensure usability across various system settings.
+- **Quality Assurance & Testing:** In charge of establishing test coverage for core mobile components, specifically the TipsScreen, ensuring robustness in data fetching, user interactions, and error handling.
+- **Requirements Analysis & Peer Review:** Responsible for reviewing project documentation and user scenarios to ensure technical feasibility and alignment with stakeholder (instructor) feedback regarding usability metrics.
 
 #### Main Contributions
 A. Mobile Accessibility Infrastructure (WCAG 2.1 AA Integration)
