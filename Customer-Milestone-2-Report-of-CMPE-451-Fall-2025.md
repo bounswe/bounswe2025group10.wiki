@@ -419,39 +419,41 @@
 ### 10.4. Kızılhan, Samed
 
 #### Responsibilities
-<!-- General description of your assigned responsibilities (e.g., backend APIs, deployment, UX, etc.) -->
+- I was responsible of making improvements in the project's frontend, such as creating a new page for giving recycling centers info, fixing admin page and adding activities page. Also I prepared the web demo scenario for Milestone 2 presentation.
 
 #### Main Contributions
-- <!-- high-level description of your contributions since CM1 -->
+- Created the issues related to the feedbacks taken in the Demo 1 presentation. ([#360](https://github.com/bounswe/bounswe2025group10/issues/360), [#361](https://github.com/bounswe/bounswe2025group10/issues/361), [#362](https://github.com/bounswe/bounswe2025group10/issues/362), [#363](https://github.com/bounswe/bounswe2025group10/issues/363), [#364](https://github.com/bounswe/bounswe2025group10/issues/364), [#365](https://github.com/bounswe/bounswe2025group10/issues/365), [#366](https://github.com/bounswe/bounswe2025group10/issues/366), [#367](https://github.com/bounswe/bounswe2025group10/issues/367), [#368](https://github.com/bounswe/bounswe2025group10/issues/368) )
+- Made a research on the recycling centers in Turkey and created a new page which shows the address and additional information based on the selected city and the district.
+- Fixed admin page APIs and added a new page to show all the activities occurred in a filterable manner.
 
 #### Significant Issues
 
-**Code-related (max 3):**
-1.
-2. 
-3. 
+**Code-related:**
+1. Verification Mechanism to Handle Large Waste Inputs[#366](https://github.com/bounswe/bounswe2025group10/issues/366)
+2. New Page for Giving Recycling Centers Info[#362](https://github.com/bounswe/bounswe2025group10/issues/362)
+3. Fix Admin Page and Add Activities Page[#429](https://github.com/bounswe/bounswe2025group10/issues/429)
 
-**Non-code-related (max 3):**
-1. 
-2. 
-3. 
+**Non-code-related :**
+1. Prepared the [web user scenario](https://github.com/bounswe/bounswe2025group10/wiki/Lab-7:-Milestone-2-Demo-Preparation#scenario-homemaker--mother---ay%C3%A7a-%C3%A7i%C3%A7ek-39-years-old) for the second Demo.
+2. Prepared the Planning & Team Process Section in the Milestone 2 Report. The issue [#439](https://github.com/bounswe/bounswe2025group10/issues/439)
+
 
 #### Pull Requests
 
 - **Created:**
-  - [PR #X – Title](<!-- link -->) – <!-- short description -->
-  - ...
+  - [PR #417 – feature/frontend-enhanced-features](https://github.com/bounswe/bounswe2025group10/pull/417) – a handler for large waste inputs and a page in which a user can find the recycling centers info 
+  - [PR #430 – feature/frontend-admin-improvements](https://github.com/bounswe/bounswe2025group10/pull/430) – a new page to show all the activities occurred and pagination feature to all moderation pages
+ 
 - **Reviewed:**
-  - [PR #Y – Title](<!-- link -->) – <!-- role in review -->
-  - ...
+For each PR below, I worked on determining whether the changes were sufficient and tested the new additions.
+  - [PR #385 - Merge data visualization for dashboard](https://github.com/bounswe/bounswe2025group10/pull/385)
+  - [PR #395 – Waste Input Helper Added](https://github.com/bounswe/bounswe2025group10/pull/395)
+  - [PR #413 – Feature/lang and theme support](https://github.com/bounswe/bounswe2025group10/pull/413)
+  - [PR #423 – Recycling centers](https://github.com/bounswe/bounswe2025group10/pull/423)
 
 - **Conflicts experienced (if any) and resolution:**
-  - <!-- brief description of conflict and how it was resolved -->
-
-#### Additional Information
-
-- <!-- Any other significant tasks not covered above (e.g., preparing demo, documentation, customer communication) -->
-
+  - I have had some conflicts in the PR #417. I fixed them by reviewing the conflicts one by one and deciding which parts to keep.
+ 
 ---
 
 ### 10.5. Kirman, Mert
