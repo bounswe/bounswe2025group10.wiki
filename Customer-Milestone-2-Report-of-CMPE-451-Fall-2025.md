@@ -509,8 +509,8 @@
 ### 7.3. Irwin, Ceyda İrem
 
 #### Responsibilities
-- ##Automated Tests:## Responsible for mobile development efforts that improve application reliability by adding comprehensive automated tests for screens, navigation flows, and API services.
-- ##Internationalization (i18n):## Responsible for mobile development tasks that establish the foundational i18n system supporting Turkish, English, Spanish, and French across the application.
+- **Automated Tests:** Responsible for mobile development efforts that improve application reliability by adding comprehensive automated tests for screens, navigation flows, and API services.
+- **Internationalization (i18n):** Responsible for mobile development tasks that establish the foundational i18n system supporting Turkish, English, Spanish, and French across the application.
 
 #### Main Contributions
 - Led mobile development efforts to improve application reliability by implementing comprehensive automated tests covering screens, navigation flows, and API services.
