@@ -287,47 +287,161 @@
 - Clean, modular project structure allows scalable extension of translations and themes.  
 - PR #413 demonstrates compliance through removal of duplication, unified structure, and fully integrated providers.
 
-
 ## 8. UX Design: Accessibility, Inclusivity, Ethics
 
 ### 8.1. Key Use Case
 
-- **Use Case Title:** <!-- e.g., “User submits recycling feedback from mobile app at home.” -->
-- **Scenario Description (short):**  
-  <!-- 3–5 sentences describing the scenario in a smart environment (home, office, city, etc.) -->
+- **Use Case Title:** User Logs Recycling Activity and Views Environmental Impact Statistics
+
+- **Scenario Description:**  
+  A user opens the Zero Waste mobile application at home after sorting their recyclable waste. They navigate to the main page, select the type of waste (plastic, paper, glass, etc.), enter the quantity in grams, and submit their recycling activity. The system processes this data and updates their personal statistics dashboard, showing their total recycled waste, environmental impact (CO₂ saved, trees equivalent, energy saved), and their ranking on the community leaderboard. The user can also view community-wide statistics to see collective impact and participate in recycling challenges to earn achievements.
+
+---
 
 ### 8.2. Analysis of the Use Case
 
 #### 8.2.1. Accessibility
 
-- **How the system supports a wide range of abilities:**
-  - Visual:
-    - <!-- e.g., color contrast, text size, screen reader support -->
-  - Motor:
-    - <!-- e.g., keyboard-only navigation, large tap targets -->
-  - Cognitive:
-    - <!-- e.g., simple language, consistent layouts -->
+**How the system supports a wide range of abilities:**
+
+- **Visual:**
+  - **High Contrast Theme:** A dedicated high-contrast theme with maximum color contrast (black background, white text, bright yellow accents) helps users with visual impairments read content clearly
+  - **Multiple Theme Options:** Three distinct visual themes (Light, Dark, High Contrast) allow users to choose based on their visual preferences and lighting conditions
+  - **Consistent Color Usage:** All text, buttons, and interactive elements maintain consistent color contrast throughout the application
+  - **Optimized Chart Colors:** Data visualizations use carefully selected colors that are distinguishable in each theme, making charts readable for users with color vision deficiencies
+  - **Visual Icons:** Emoji icons (home 🏠, lightbulb 💡, trophy 🏆) provide visual cues alongside text labels in navigation menus
+  - **Scalable Text:** Text sizes adjust appropriately across different screen sizes and devices
+
+- **Motor:**
+  - **Large Touch Targets:** All buttons and interactive elements are sized generously to accommodate users with limited fine motor control or those using assistive devices
+  - **Keyboard Navigation:** Users can navigate the entire application using only a keyboard, without requiring a mouse
+  - **Clear Disabled States:** Buttons that cannot be clicked are visually dimmed and show a "not allowed" cursor, preventing confusion
+  - **Visual Feedback:** All interactive elements change appearance when hovered over or clicked, confirming user actions
+  - **No Time Pressure:** The application never requires users to complete actions within a time limit
+
+- **Cognitive:**
+  - **Consistent Layout:** Every page follows the same structure with navigation on the side and main content in the center, reducing cognitive load
+  - **Clear Visual Hierarchy:** Important information uses larger, bolder text while supporting details use smaller text
+  - **Simple Language:** All text uses clear, everyday language avoiding technical jargon
+  - **Progress Feedback:** The system always shows what's happening (loading, success, error) so users understand the current state
+  - **Encouraging Messages:** Positive, supportive messages with friendly emojis (💚, 🤝, 🌱) motivate users without overwhelming them
+  - **Visual Data Display:** Complex statistics are shown as colorful charts and graphs, making data easier to understand than raw numbers
+  - **Consistent Symbols:** The same icons represent the same functions throughout the app (♻️ always means recycling centers, 📊 always means statistics)
+
+---
 
 #### 8.2.2. Inclusivity
 
-- **How the design considers diverse users beyond ability differences:**
-  - Cultural / language aspects:
-    - <!-- e.g., i18n, neutral icons, etc. -->
-  - Socio-economic or device constraints:
-    - <!-- e.g., low bandwidth mode, mobile-first design -->
-  - Different contexts:
-    - <!-- e.g., night mode, multi-user environments -->
+**How the design considers diverse users beyond ability differences:**
+
+- **Cultural / Language Aspects:**
+  - **Multi-Language Support:** Full support for 5 languages (English, Turkish, French, Spanish, Arabic) allowing users to interact in their preferred language
+  - **Right-to-Left Layout:** Arabic users see the interface mirrored appropriately for right-to-left reading
+  - **Universal Icons:** Emoji and symbols that transcend language barriers (🌍 for environment, 🌳 for trees, ⚡ for energy)
+  - **Localized Formatting:** Numbers and dates display according to regional conventions
+  - **Complete Translation:** All user-facing text, including error messages and notifications, is available in all supported languages
+  - **Easy Language Switching:** Users can change languages at any time through an accessible menu with flag emojis
+
+- **Socio-economic or Device Constraints:**
+  - **Mobile-First Design:** The application works perfectly on smartphones, recognizing that mobile devices are more accessible than computers for many users
+  - **Lightweight Design:** Uses simple graphics and emojis instead of heavy image files, working well on slower internet connections
+  - **Efficient Data Loading:** Lists are paginated to avoid loading too much data at once, saving bandwidth and battery
+  - **Graceful Degradation:** Core features work even when some advanced features fail to load
+  - **Works Offline:** The app provides helpful error messages and cached data when internet connection is lost
+  - **Fallback Options:** When server data is unavailable, the system provides sample data so users can still explore features
+
+- **Different Contexts:**
+  - **Dark Mode:** A dark theme reduces eye strain in low-light environments and saves battery life on modern phone screens
+  - **Persistent Preferences:** Theme and language choices are remembered across sessions
+  - **One-Handed Operation:** Mobile menu can be easily operated with one hand
+  - **Public Profiles:** Users can view others' achievements and statistics, supporting social learning
+  - **Flexible Timing:** No features require immediate action, accommodating users in different time zones and with varying schedules
+  - **Local Time Display:** All timestamps show in the user's local time zone
+
+---
 
 #### 8.2.3. Ethical Considerations
 
-- **Identified risks (privacy, surveillance, bias, autonomy, etc.):**
-  - <!-- bullet list -->
-- **Mitigation strategies implemented in the design:**
-  - <!-- e.g., minimal data collection, consent screens, clear explanations -->
-- **Remaining open ethical questions or trade-offs:**
-  - <!-- optional -->
+**Identified risks (privacy, surveillance, bias, autonomy, etc.):**
+
+- **Privacy Risks:**
+  - User recycling data could reveal personal habits, household size, and lifestyle patterns
+  - Profile pictures and usernames are publicly visible on leaderboards
+  - Searching for recycling centers reveals approximate location (city/district)
+  - Community posts and comments create a permanent public record of user opinions
+
+- **Surveillance Concerns:**
+  - Leaderboard system continuously tracks and ranks all user recycling activity
+  - Notification system monitors user actions across the platform
+  - Detailed logging of waste disposal creates temporal patterns of user behavior
+
+- **Bias Risks:**
+  - Leaderboard rankings may favor users with more resources, larger households, or better access to recycling facilities
+  - Language support limited to 5 languages excludes many global populations
+  - Assumes users own smartphones and have reliable internet access
+  - Environmental impact calculations use generalized formulas that may not apply equally across different regions or contexts
+
+- **Autonomy Concerns:**
+  - Gamification features (challenges, achievements, leaderboards) may create addictive engagement patterns
+  - Public leaderboards may create social pressure to participate or compete
+  - Encouraging messages, while positive, could be perceived as manipulative or patronizing
+  - System nudges users toward specific behaviors without explicit consent
+
+**Mitigation strategies implemented in the design:**
+
+- **Privacy Protection:**
+  - Secure authentication system protects user accounts
+  - Users can control what information appears on their public profile
+  - No automatic location tracking—users voluntarily select cities for recycling center searches
+  - Report functionality allows users to flag inappropriate community content
+  - Clear separation between public data (leaderboard, community) and private data (personal statistics)
+
+- **Transparency:**
+  - Environmental impact calculations clearly label what they measure (CO₂ Saved, Trees Equivalent, Energy Saved)
+  - Pagination displays total counts so users understand the scope of data
+  - Loading and error messages keep users informed of system status
+  - All text has fallback translations ensuring users always see meaningful content
+
+- **User Control:**
+  - Users choose their preferred visual theme
+  - Users select their preferred language
+  - Participation in community features is entirely optional
+  - Logout option is clearly accessible
+  - Users decide what waste to log and when
+
+- **Inclusive Design:**
+  - Multiple themes accommodate different visual needs and environmental conditions
+  - Right-to-left support ensures equal experience for Arabic speakers
+  - Responsive design works across all device types and screen sizes
+  - Fallback data ensures functionality even when backend services fail
+  - Error messages are helpful and user-friendly rather than technical
+
+- **Ethical Gamification:**
+  - Encouraging messages emphasize environmental impact over competition
+  - Community statistics highlight collective achievement rather than individual ranking
+  - Achievements celebrate personal milestones without creating pressure
+  - Leaderboard shows only top 10 users, reducing competitive pressure on others
+
+**Remaining open ethical questions or trade-offs:**
+
+- **Data Retention:** How long should user recycling data be stored? Longer retention enables better environmental analysis but increases privacy risks and creates a more detailed surveillance record.
+
+- **Leaderboard Fairness:** Should rankings account for socio-economic factors like access to recycling facilities or household size? The current system may disadvantage users in areas with limited recycling infrastructure or those living alone.
+
+- **Behavioral Nudging:** While encouraging messages promote positive environmental behavior, they may be seen as paternalistic. The line between helpful motivation and manipulation is subjective and culturally dependent.
+
+- **Data Ownership:** Users generate valuable environmental data—should they have rights to export, delete, or even monetize their recycling records?
+
+- **Algorithmic Transparency:** Environmental impact calculations use simplified conversion factors. Should the exact formulas and assumptions be disclosed to users, even if this adds complexity?
+
+- **Community Moderation:** The report system relies on user reports to identify problematic content. How can we balance free expression with preventing harmful content without creating excessive surveillance or censorship?
+
+- **Accessibility vs. Aesthetics:** Some design choices (colorful charts, emoji icons, animations) enhance visual appeal and engagement but may not work optimally with all assistive technologies. There's an inherent tension between modern, attractive design and maximum accessibility.
+
+- **Competitive Pressure:** While gamification motivates some users, it may stress others who feel they can't compete. Is it ethical to use competitive elements even when they're optional?
 
 ---
+
 
 ## 9. Testing
 
