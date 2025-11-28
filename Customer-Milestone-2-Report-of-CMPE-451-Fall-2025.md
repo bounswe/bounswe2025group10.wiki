@@ -55,9 +55,6 @@
 
 ## 2. List and Status of All Project Deliverables
 
-> Status options: `Not started`, `In progress`, `Completed`  
-> _Completed means: implemented **+** tested **+** documented **+** deployed._
-
 | Feature | Status | Notes |
 |---------|--------|-------|
 | **Web Application** | ✅ **Completed** | Dockerized and deployed via Docker Compose. Frontend Dockerfile with Nginx production build. Community features (posts, comments, likes) fully implemented. |
