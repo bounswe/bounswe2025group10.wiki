@@ -18,21 +18,40 @@
 ## 1. Summary of Customer Feedback and Reflections
 
 ### 1.1. Summary of Customer Feedback
-- **Meeting Date(s):** <!-- list milestone meetings -->
+- **Meeting Date(s):**
+  - 24.11.2025 – Customer Milestone 2 Meeting & Feature Demonstration
+
 - **Main Positive Points:**
-  - <!-- bullet points -->
+  - The demonstration of newly developed features was successful and well-received.
+  - Clear technical progress since Milestone 1.
+  - Code quality and project structure were appreciated by the customer.
+  - Previous feedback was addressed effectively.
+
 - **Main Concerns / Requested Changes:**
-  - <!-- bullet points -->
+  - The Activity Streams feature was not sufficiently domain-specific and requires further refinement.
+  - Some planned components were incomplete due to reduced team participation.
+  - A clearer roadmap and prioritization for upcoming domain-specific tasks is expected.
+
+---
 
 ### 1.2. Team Reflections
 - **What went well:**
-  - <!-- bullet points -->
-- **What did not go as planned:**
-  - <!-- bullet points -->
-- **Key lessons learned:**
-  - <!-- bullet points -->
+  - The feature demonstration was smooth and technically solid.
+  - Core team members coordinated effectively despite missing teammates.
+  - Major blockers were resolved before the milestone meeting.
+  - Communication with the customer during the meeting was productive.
 
----
+- **What did not go as planned:**
+  - Four team members did not attend the meeting, affecting both presentation flow and the ability to answer certain questions.
+  - Activity Streams lacked the required domain-specific logic.
+  - Milestone preparation workload was unevenly distributed across the team.
+
+- **Key lessons learned:**
+  - Consistent attendance and equal contribution are essential for milestone success.
+  - Domain-specific features must be validated earlier to avoid misalignment with customer expectations.
+  - The team needs clearer internal deadlines and stronger communication practices.
+  - Prioritization of critical features is necessary, especially when team availability is limited.
+
 
 ## 2. List and Status of All Project Deliverables
 
