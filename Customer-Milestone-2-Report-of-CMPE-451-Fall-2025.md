@@ -847,37 +847,59 @@ My key responsibilities include:
 ### 10.9. Yılmaz, Cenk
 
 #### Responsibilities
-<!-- General description of your assigned responsibilities (e.g., backend APIs, deployment, UX, etc.) -->
+Frontend development with focus on user experience, internationalization (i18n), and theming. Responsible for implementing multilingual support, theme system, statistics visualization, real-time notifications, and overall frontend code organization and quality.
 
 #### Main Contributions
-- <!-- high-level description of your contributions since CM1 -->
+- **Internationalization & Accessibility:** Implemented comprehensive i18n infrastructure supporting 5 languages (English, Turkish, French, Spanish, Arabic) with RTL (right-to-left) layout support for Arabic users
+- **Theme System:** Developed global ThemeContext with three distinct themes (Light, Dark, High Contrast) for improved accessibility and user preference support
+- **Statistics & Visualization:** Created Statistics page with interactive charts (bar, pie) showing waste recycling data, environmental impact calculations (CO₂ saved, trees equivalent, energy saved), and community statistics
+- **Real-Time Notifications:** Implemented WebSocket-based notification system with JWT authentication for real-time user engagement
+- **Auto-Translation & Pagination:** Developed an automatic content translation system and pagination for Tips and Community pages
+- **Code Organization:** Led frontend code restructuring effort, improving maintainability and developer experience
+- **UX Enhancements:** Improved WasteHelperInput component UX, added theme/language switchers to navbar, and implemented consistent styling across all pages
+- **Code Quality:** Removed legacy code, cleaned up unused assets, extracted reusable hooks for API calls, posts, and comments logic
 
 #### Significant Issues
 
 **Code-related (max 3):**
-1.
-2.
-3. 
+1. [#406 - Implement global ThemeContext with multiple themes](https://github.com/bounswe/bounswe2025group10/issues/406) – Created theme management system with Light, Dark, and High Contrast themes
+2. [#407 - Implement LanguageContext and base i18n infrastructure with RTL support](https://github.com/bounswe/bounswe2025group10/issues/407) – Built multilingual support infrastructure with RTL layout for Arabic
+3. [#381 - WasteHelperInput improvements and backend integration](https://github.com/bounswe/bounswe2025group10/issues/381) – Enhanced waste input UX and proper backend API integration
 
 **Non-code-related (max 3):**
-1. 
-2. 
-3. 
 
 #### Pull Requests
 
 - **Created:**
-  - [PR #X – Title](<!-- link -->) – <!-- short description -->
-  - ...
+  - [PR #437 – quickix: navbar of recyclingCenters](https://github.com/bounswe/bounswe2025group10/pull/437) – Fixed navbar active state for recycling centers page
+  - [PR #436 – feat: implemented statistics](https://github.com/bounswe/bounswe2025group10/pull/436) – Added comprehensive statistics page with charts and environmental impact calculations
+  - [PR #435 – fix: whitespaces in the tipsService](https://github.com/bounswe/bounswe2025group10/pull/435) – Code formatting fix (urgent)
+  - [PR #434 – feat: implement auto translation and pagination](https://github.com/bounswe/bounswe2025group10/pull/434) – Automatic content translation and pagination system (urgent)
+  - [PR #432 – feat: implement real-time notifications with WebSocket and JWT auth](https://github.com/bounswe/bounswe2025group10/pull/432) – Real-time notification system
+  - [PR #418 – URGENT fix: API url](https://github.com/bounswe/bounswe2025group10/pull/418) – Critical production API URL fix
+  - [PR #415 – Removed all pycache and fix the prod](https://github.com/bounswe/bounswe2025group10/pull/415) – Cleaned up Python cache files and fixed production environment configuration
+  - [PR #413 – Feature/lang and theme support](https://github.com/bounswe/bounswe2025group10/pull/413) – Complete theme and language support implementation
+
 - **Reviewed:**
-  - [PR #Y – Title](<!-- link -->) – <!-- role in review -->
-  - ...
+  - [PR #427 – Feature/i18n multilanguage support](https://github.com/bounswe/bounswe2025group10/pull/427) – Reviewed multilingual support implementation by teammate
+  - [PR #417 – Feature/frontend enhanced features](https://github.com/bounswe/bounswe2025group10/pull/417) – Reviewed frontend enhancements
+  - [PR #431 – Bug/frontend Tests fixed](https://github.com/bounswe/bounswe2025group10/pull/431) – Reviewed test fixes
 
 - **Conflicts experienced (if any) and resolution:**
-  - <!-- brief description of conflict and how it was resolved -->
+  - Merge conflicts during feature/pages-end-fixes branch integration due to parallel development on multiple frontend features. Resolved by carefully reviewing changes, coordinating with team members, and ensuring all features worked together cohesively.
+  - Production environment configuration conflicts when deploying HTTPS changes. Resolved by updating .env files and coordinating with backend team on API URL changes.
 
 #### Additional Information
 
-- <!-- Any other significant tasks not covered above (e.g., preparing demo, documentation, customer communication) -->
+- **Documentation:** Created comprehensive UX Design analysis document covering accessibility, inclusivity, and ethical considerations for the Zero Waste application
+- **Code Quality Leadership:** Initiated and led code organization efforts including:
+  - Restructuring frontend directory structure for better maintainability
+  - Removing 400+ lines of unused/legacy code
+  - Establishing patterns for reusable hooks and components
+- **Cross-Team Collaboration:** Worked closely with backend team to ensure proper API integration, WebSocket implementation, and production deployment
+- **Accessibility Advocacy:** Championed accessibility features including high-contrast theme, RTL support, and keyboard navigation
+- **Performance Optimization:** Implemented pagination to reduce data transfer and improve load times on Tips and Community pages
+- **User Experience:** Conducted UX analysis and implemented encouraging messages, consistent styling, and intuitive navigation across all pages
+
 
 ---
