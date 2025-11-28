@@ -61,8 +61,9 @@
 | **Mobile Application** | ✅ **Completed** | Dockerized with multi-stage Dockerfile supporting Android SDK and EAS Build. APK build infrastructure ready. React Native/Expo application with full feature set. |
 | **Backend API** | ✅ **Completed** | Django REST Framework API with JWT authentication. Comprehensive endpoints for posts, comments, waste tracking, tips, challenges, achievements, profiles, follow/unfollow, and reporting. |
 | **Documentation** | ✅ **Completed** | Wiki and SRS documentation referenced in README. UML diagrams available in `docs/uml/`. Project structure and setup instructions documented. |
-| **Backend Tests** | ✅ **Completed**  | Django unit tests exist (`api/tests/` with 16 test files). Jenkinsfile present for deployment. **Missing:** GitHub Actions workflow for automatic test execution on PR/push. |
+| **Backend Tests** | ✅ **Completed**  | Django unit tests exist (`api/tests/` with 16 test files). Jenkinsfile present for deployment. |
 | **Frontend Tests** | ✅ **Completed** | Vitest unit tests exist (`src/Tests/`). |
+| **Mobile Tests** | ✅ **Completed** | Jest test suite with 165+ test cases covering utils, services, context, hooks, components, and screens.|
 | **Mobile APK Build** | ✅ **Completed** | Dockerfile configured for APK builds with Android SDK. |
 | **CI/CD** | ⚠️ **In Progress** | **Missing:** GitHub Actions workflow for automatic test execution on PR/push. |
 
