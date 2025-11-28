@@ -576,40 +576,63 @@ For each PR below, I worked on determining whether the changes were sufficient a
 ### 10.8. Temiz, Başar
 
 #### Responsibilities
-<!-- General description of your assigned responsibilities (e.g., backend APIs, deployment, UX, etc.) -->
+I am primarily responsible for backend development within the ZeroWaste platform.  
+My key responsibilities include:
+- Designing and implementing backend API endpoints (Activity Streams, CO₂ calculation, post analytics, reporting).
+- Integrating WebSockets for real-time notifications.
+- Ensuring API correctness, performance, and alignment with project standards.
+- Supporting demos, milestone preparation, and backend debugging.
+
+---
 
 #### Main Contributions
-- <!-- high-level description of your contributions since CM1 -->
+- Developed major backend features since Customer Milestone 1:
+  - **Activity Streams API** compliant with AS2.0.
+  - **Top 5 Most Liked Posts** retrieval logic.
+  - **CO₂ Emissions Calculation** backend implementation.
+  - **Suspicious Waste Reporting** API endpoint.
+  - **Real-Time Notifications** using WebSockets.
+- Ensured high-quality integration of backend components and improved several features with performance-focused enhancements.
+- Provided continuous backend support and helped with milestone readiness.
+
+---
 
 #### Significant Issues
 
 **Code-related (max 3):**
-1.
-2. 
-3. 
+1. **#401 – Top 5 Most Liked Posts:** Implemented optimized DB retrieval + endpoint.
+2. **#380 – CO₂ Emissions Calculation:** Integrated backend logic for environmental metrics.
+3. **#318 – Activity Streams Endpoint:** Built API endpoint aligned with Activity Streams 2.0.
 
 **Non-code-related (max 3):**
-1. 
-2. 
-3. 
+1. Supported customer demo preparation and milestone presentation.
+2. Helped with Activity Streams expectations.
+3. Assisted the team by taking on additional responsibilities during weeks with low attendance.
+
+---
 
 #### Pull Requests
 
 - **Created:**
-  - [PR #X – Title](<!-- link -->) – <!-- short description -->
-  - ...
+  - [PR #346 – Activity Event Implementation](https://github.com/bounswe/bounswe2025group10/pull/346) – Implemented AS2.0 activity events.
+  - [PR #402 – Top 5 Most Liked Posts](https://github.com/bounswe/bounswe2025group10/pull/402) – Added ranking & retrieval endpoint.
+  - [PR #403 – Suspicious Waste Reporting](https://github.com/bounswe/bounswe2025group10/pull/403) – Developed reporting endpoint.
+  - [PR #425 – WebSocket Integration](https://github.com/bounswe/bounswe2025group10/pull/425) – Implemented real-time notification system.
+
 - **Reviewed:**
-  - [PR #Y – Title](<!-- link -->) – <!-- role in review -->
-  - ...
+  - [PR #421 – General Backend Fixes & Improvements](https://github.com/bounswe/bounswe2025group10/pull/421) – Provided technical feedback and code quality checks.
+  - [PR #391 – Waste Management Enhancements](https://github.com/bounswe/bounswe2025group10/pull/391) – Reviewed logic correctness and API consistency.
+  - [PR #382 – Notification Module Updates](https://github.com/bounswe/bounswe2025group10/pull/382) – Ensured integration compatibility and validated backend–frontend alignment.
 
-- **Conflicts experienced (if any) and resolution:**
-  - <!-- brief description of conflict and how it was resolved -->
-
-#### Additional Information
-
-- <!-- Any other significant tasks not covered above (e.g., preparing demo, documentation, customer communication) -->
 
 ---
+
+#### Additional Information
+- Helped prepare and refine the Customer Milestone 2 demo.
+- Provided explanations to the customer on activity modeling and environmental calculation logic.
+- Took initiative to maintain backend development.
+
+
 
 ### 10.9. Yılmaz, Cenk
 
