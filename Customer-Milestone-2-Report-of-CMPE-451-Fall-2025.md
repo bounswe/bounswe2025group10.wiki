@@ -881,6 +881,7 @@ Frontend development with focus on user experience, internationalization (i18n),
   - [PR #413 – Feature/lang and theme support](https://github.com/bounswe/bounswe2025group10/pull/413) – Complete theme and language support implementation
 
 - **Reviewed:**
+  - [PR #416](https://github.com/bounswe/bounswe2025group10/pull/416)
   - [PR #417](https://github.com/bounswe/bounswe2025group10/pull/417)
   - [PR #420](https://github.com/bounswe/bounswe2025group10/pull/420)
   - [PR #430](https://github.com/bounswe/bounswe2025group10/pull/430)
