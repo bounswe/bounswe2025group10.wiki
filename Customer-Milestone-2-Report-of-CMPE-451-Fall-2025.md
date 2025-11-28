@@ -66,73 +66,10 @@
 
 ---
 
-## 3. Evaluation of Deliverable Status & Impact on Project Plan (Reflection)
 
-### 3.1. Overall Status
-- **Summary of current progress against original plan:**  
-  <!-- paragraph -->
+## 3. Planning and Team Process
 
-### 3.2. Impact on Schedule and Scope
-- **Deliverables at risk:**  
-  - <!-- list deliverables and reasons -->
-- **Changes to scope or priorities:**
-  - <!-- what was de-scoped, re-scoped, or brought forward -->
-
-### 3.3. Adjustments to Project Plan
-- **Planned corrective actions:**
-  - <!-- e.g., reallocating members, reducing scope, etc. -->
-- **Updated milestones / deadlines:**
-  - <!-- bullet list with dates -->
-
----
-
-## 4. Evaluation of Tools and Processes Used
-
-### 4.1. Tools
-- **Development:** <!-- e.g., VS Code, Docker, Node.js, Django, etc. -->
-- **Collaboration & Communication:** <!-- e.g., GitHub Issues, Discord, Slack, etc. -->
-- **Project Management:** <!-- e.g., GitHub Projects, Google Sheets, etc. -->
-- **CI/CD & Deployment:** <!-- e.g., GitHub Actions, Docker Hub, etc. -->
-
-**Reflection on tools:**
-- What worked well:
-  - <!-- bullet points -->
-- What caused friction:
-  - <!-- bullet points -->
-- Planned changes (if any):
-  - <!-- bullet points -->
-
-### 4.2. Processes
-- **Branching strategy:** <!-- e.g., Gitflow, trunk-based, etc. -->
-- **Code review process:** <!-- how PRs are reviewed, by whom -->
-- **Issue tracking & estimation:** <!-- labels, story points, etc. -->
-
-**Reflection on processes:**
-- Strengths:
-  - <!-- bullet points -->
-- Weaknesses:
-  - <!-- bullet points -->
-- Planned improvements:
-  - <!-- bullet points -->
-
----
-
-## 5. Requirements Addressed in This Milestone
-
-> Status options: `Not started`, `In progress`, `Completed` (implemented + tested + documented + deployed).
-
-| Requirement ID | Description                                      | Related Deliverable(s) | Status        | Evidence (Links: PR, Issue, Demo) |
-|----------------|--------------------------------------------------|------------------------|---------------|-----------------------------------|
-| R1             | <!-- e.g., Users can sign up -->                | D1                     | In progress   | <!-- links -->                    |
-| R2             |                                                  |                        |               |                                   |
-| ...            |                                                  |                        |               |                                   |
-
-
----
-
-## 6. Planning and Team Process
-
-### 6.1. Changes Since Milestone 1
+### 3.1. Changes Since Milestone 1
 
 **Process changes introduced since Milestone 1:**
 - After Milestone 1, we did not introduce any major changes. We made design adjustments in the Web UI to provide a better user experience. We also placed greater emphasis on testing and worked to address our shortcomings in that area. Additionally, we focused on the client’s requests from Milestone 1 and implemented the majority of them. To be better prepared for the Final Milestone, we decided to put more emphasis on the following:
@@ -150,7 +87,7 @@
 - Prioritizing a well-structured presentation, supported by a realistic user scenario and a properly populated database, will make the final demo more coherent and persuasive. This approach ensures that every key feature is showcased in a context that reflects real usage rather than isolated technical demonstrations. 
 - Additionally, shifting attention away from self-proposed but nonessential features will keep the team aligned with the client’s core needs. This focus is expected to reduce scope creep, tighten workload management, and ultimately increase the likelihood that the final delivery meets the client’s expectations both functionally and strategically.
 
-### 6.2. Plan for Completing the Project
+### 3.2. Plan for Completing the Project
 
 **High-level plan for remaining milestones:**
 - We reviewed the requirements, identified those that have not yet been implemented, and created draft issues for them. Within a week, we will assign these issues to the appropriate team members and add more detailed explanations about what needs to be done for their completion. For these issues, we have planned a schedule on the Project Plan leading up to the Final Milestone. The image below shows the timeline of the issues required for the completion of our project.
@@ -160,11 +97,11 @@
 
 ---
 
-## 7. Utilized Standards (W3C, etc.)
+## 4. Utilized Standards (W3C, etc.)
 
 > For each standard, duplicate the template below.
 
-### 7.1. Standard: Activity Streams 2.0
+### 4.1. Standard: Activity Streams 2.0
 
 - **Standard name and version:**  
   Activity Streams (AS) 2.0 – W3C Recommendation
@@ -205,7 +142,7 @@
   - Extended backend logic so activities can later be filtered, queried, and used in a domain-specific way.
   - PR #346 includes schema validation, model constraints, and example activity payloads to ensure compliance.
 
-### 7.2. Standard: W3C Internationalization (i18n) & CSS prefers-color-scheme
+### 4.2. Standard: W3C Internationalization (i18n) & CSS prefers-color-scheme
 
 - **Standard name and version:**  
   - W3C Internationalization (i18n) Best Practices – W3C Working Group Note  
@@ -286,9 +223,9 @@
 - Clean, modular project structure allows scalable extension of translations and themes.  
 - PR #413 demonstrates compliance through removal of duplication, unified structure, and fully integrated providers.
 
-## 8. UX Design: Accessibility, Inclusivity, Ethics
+## 5. UX Design: Accessibility, Inclusivity, Ethics
 
-### 8.1. Key Use Case
+### 5.1. Key Use Case
 
 - **Use Case Title:** User Logs Recycling Activity and Views Environmental Impact Statistics
 
@@ -297,9 +234,9 @@
 
 ---
 
-### 8.2. Analysis of the Use Case
+### 5.2. Analysis of the Use Case
 
-#### 8.2.1. Accessibility
+#### 5.2.1. Accessibility
 
 **How the system supports a wide range of abilities:**
 
@@ -329,7 +266,7 @@
 
 ---
 
-#### 8.2.2. Inclusivity
+#### 5.2.2. Inclusivity
 
 **How the design considers diverse users beyond ability differences:**
 
@@ -359,7 +296,7 @@
 
 ---
 
-#### 8.2.3. Ethical Considerations
+#### 5.2.3. Ethical Considerations
 
 **Identified risks (privacy, surveillance, bias, autonomy, etc.):**
 
@@ -442,14 +379,14 @@
 ---
 
 
-## 9. Testing
+## 6. Testing
 
-### 9.1. Test Strategy Overview
+### 6.1. Test Strategy Overview
 
 - **Overall testing approach:**  
   <!-- short paragraph about your philosophy: risk-based, requirements-based, etc. -->
 
-### 9.2. Unit Tests
+### 6.2. Unit Tests
 
 - **Scope:** <!-- which components / modules -->
 - **Example test cases and rationale:**
@@ -457,7 +394,7 @@
 - **Coverage summary (if available):**
   - <!-- e.g., approximate % or qualitative statement -->
 
-### 9.3. Integration Tests (API and Service Interactions)
+### 6.3. Integration Tests (API and Service Interactions)
 
 - **Scope:** <!-- which services and APIs -->
 - **Critical flows tested:**
@@ -465,7 +402,7 @@
 - **Failure points being validated:**
   - <!-- e.g., incorrect payloads, network errors -->
 
-### 9.4. End-to-End (E2E) Tests
+### 6.4. End-to-End (E2E) Tests
 
 - **Tools / framework:** <!-- e.g., Cypress, Playwright, Selenium -->
 - **Key user workflows covered:**
@@ -473,14 +410,14 @@
 - **Why these workflows were prioritized:**
   - <!-- relation to core requirements and demo scenario -->
 
-### 9.5. UI/UX Tests
+### 6.5. UI/UX Tests
 
 - **Accessibility / usability checks performed:**
   - <!-- e.g., manual keyboard navigation checks, screen reader smoke test -->
 - **User testing (if any):**
   - <!-- brief summary of participants and findings -->
 
-### 9.6. How Tests Ensure Core Functionality
+### 6.6. How Tests Ensure Core Functionality
 
 - **Mapping tests to core requirements:**
   - <!-- e.g., Requirement R1 validated by unit+E2E tests T1, T5 -->
@@ -489,12 +426,12 @@
 
 ---
 
-## 10. Individual Contributions
+## 7. Individual Contributions
 
 > This section covers **only** work done **between Customer Milestone 1 and Customer Milestone 2**.  
 > Each member should create a subsection sorted by surname.
 
-### 10.1. Ak, Berkay
+### 7.1 Ak, Berkay
 
 #### Responsibilities
 <!-- General description of your assigned responsibilities (e.g., backend APIs, deployment, UX, etc.) -->
@@ -532,7 +469,7 @@
 
 ---
 
-### 10.2. Akçin, Eren
+### 7. Akçin, Eren
 
 #### Responsibilities
 <!-- General description of your assigned responsibilities (e.g., backend APIs, deployment, UX, etc.) -->
@@ -569,7 +506,7 @@
 - <!-- Any other significant tasks not covered above (e.g., preparing demo, documentation, customer communication) -->
 
 ---
-### 10.3. İrwin, Ceyda İrem
+### 7.3. İrwin, Ceyda İrem
 
 #### Responsibilities
 <!-- General description of your assigned responsibilities (e.g., backend APIs, deployment, UX, etc.) -->
@@ -607,7 +544,7 @@
 
 ---
 
-### 10.4. Kızılhan, Samed
+### 7.4. Kızılhan, Samed
 
 #### Responsibilities
 - I was responsible of making improvements in the project's frontend, such as creating a new page for giving recycling centers info, fixing admin page and adding activities page. Also I prepared the web demo scenario for Milestone 2 presentation.
@@ -647,7 +584,7 @@ For each PR below, I worked on determining whether the changes were sufficient a
  
 ---
 
-### 10.5. Kirman, Mert
+### 7.5. Kirman, Mert
 
 #### Responsibilities
 - **Mobile Accessibility & Compliance:** Responsible for auditing the mobile application against WCAG 2.1 AA standards, specifically focusing on color contrast ratios and implementing dynamic typography scaling to ensure usability across various system settings.
@@ -700,7 +637,7 @@ C. Project Documentation & Code Review
 
 ---
 
-### 10.6. Şen, Asya Su
+### 7.6. Şen, Asya Su
 
 #### Responsibilities
 I was in the front end team.
@@ -737,9 +674,9 @@ I was in the front end team.
 
 ---
 
-### 10.7. Şendağ, Umut
+### 7.7. Şendağ, Umut
 
-### 10.7. Şendağ, Umut
+### 7.7. Şendağ, Umut
 
 #### Responsibilities
 I was responsible of making additions to our backend such as language feature and auto translation to posts and tips. Also I worked on moving our deployment to the https domain that Başar got us. I also worked on fixing bugs and keeping our backend alive.
@@ -782,7 +719,7 @@ For each PR below, I worked on determining whether the changes were sufficient a
   - I have had some conflicts on uploaded pycache files. The solution was simply removing all pycache files.
 
 ---
-### 10.8. Temiz, Başar
+### 7.8. Temiz, Başar
 
 #### Responsibilities
 I am primarily responsible for backend development within the ZeroWaste platform.  
@@ -843,7 +780,7 @@ My key responsibilities include:
 
 
 
-### 10.9. Yılmaz, Cenk
+### 7.9. Yılmaz, Cenk
 
 #### Responsibilities
 Frontend development with focus on user experience, internationalization (i18n), and theming. Responsible for implementing multilingual support, theme system, statistics visualization, real-time notifications, and overall frontend code organization and quality.
