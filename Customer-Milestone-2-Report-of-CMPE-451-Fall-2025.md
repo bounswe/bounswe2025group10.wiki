@@ -881,9 +881,10 @@ Frontend development with focus on user experience, internationalization (i18n),
   - [PR #413 – Feature/lang and theme support](https://github.com/bounswe/bounswe2025group10/pull/413) – Complete theme and language support implementation
 
 - **Reviewed:**
-  - [PR #427 – Feature/i18n multilanguage support](https://github.com/bounswe/bounswe2025group10/pull/427) – Reviewed multilingual support implementation by teammate
-  - [PR #417 – Feature/frontend enhanced features](https://github.com/bounswe/bounswe2025group10/pull/417) – Reviewed frontend enhancements
-  - [PR #431 – Bug/frontend Tests fixed](https://github.com/bounswe/bounswe2025group10/pull/431) – Reviewed test fixes
+  - [PR #417](https://github.com/bounswe/bounswe2025group10/pull/417)
+  - [PR #420](https://github.com/bounswe/bounswe2025group10/pull/420)
+  - [PR #430](https://github.com/bounswe/bounswe2025group10/pull/430)
+  - [PR #431](https://github.com/bounswe/bounswe2025group10/pull/431)
 
 - **Conflicts experienced (if any) and resolution:**
   - Merge conflicts during feature/pages-end-fixes branch integration due to parallel development on multiple frontend features. Resolved by carefully reviewing changes, coordinating with team members, and ensuring all features worked together cohesively.
