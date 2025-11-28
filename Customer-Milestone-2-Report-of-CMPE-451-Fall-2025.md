@@ -506,41 +506,32 @@
 - <!-- Any other significant tasks not covered above (e.g., preparing demo, documentation, customer communication) -->
 
 ---
-### 7.3. İrwin, Ceyda İrem
+### 7.3. Irwin, Ceyda İrem
 
 #### Responsibilities
-<!-- General description of your assigned responsibilities (e.g., backend APIs, deployment, UX, etc.) -->
+- ##Automated Tests:## Responsible for mobile development efforts that improve application reliability by adding comprehensive automated tests for screens, navigation flows, and API services.
+- ##Internationalization (i18n):## Responsible for mobile development tasks that establish the foundational i18n system supporting Turkish, English, Spanish, and French across the application.
 
 #### Main Contributions
-- <!-- high-level description of your contributions since CM1 -->
+- Led mobile development efforts to improve application reliability by implementing comprehensive automated tests covering screens, navigation flows, and API services.
+- Delivered core mobile development work to establish the foundational internationalization (i18n) system, enabling Turkish, English, Spanish, and French language support across the app.
 
 #### Significant Issues
 
 **Code-related (max 3):**
-1. 
-2. 
-3. 
+1. User Preferences & Language Management [#378](https://github.com/bounswe/bounswe2025group10/issues/378) - Users should be able to configure and update their language/region preferences easily, with consistent application across the mobile platforms.
+2. Create Unit Tests for Mobile App Testing [#384](https://github.com/bounswe/bounswe2025group10/issues/384)
+3. Consistent & Predictable Navigation (WCAG 2.1 AA) [#324](https://github.com/bounswe/bounswe2025group10/issues/324)
 
 **Non-code-related (max 3):**
-1. 
-2. 
-3.
+1. Documentation of Software Requirements Compliance Status [#394](https://github.com/bounswe/bounswe2025group10/issues/394)
 
 #### Pull Requests
 
 - **Created:**
-  - [PR #X – Title](<!-- link -->) – <!-- short description -->
-  - ...
-- **Reviewed:**
-  - [PR #Y – Title](<!-- link -->) – <!-- role in review -->
-  - ...
+  - [PR #387 – Add Comprehensive Unit Tests for Mobile App](https://github.com/bounswe/bounswe2025group10/pull/387) – This PR adds comprehensive automated tests for the mobile application as required.
+  - [PR #427 – Feature/i18n multilanguage support](https://github.com/bounswe/bounswe2025group10/pull/387) – This PR adds comprehensive internationalization (i18n) support to the mobile application with support for 4 languages: English, Turkish, French, Spanish
 
-- **Conflicts experienced (if any) and resolution:**
-  - <!-- brief description of conflict and how it was resolved -->
-
-#### Additional Information
-
-- <!-- Any other significant tasks not covered above (e.g., preparing demo, documentation, customer communication) -->
 
 ---
 
