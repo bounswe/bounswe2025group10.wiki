@@ -152,12 +152,11 @@
 
 ### 6.2. Plan for Completing the Project
 
-- **High-level plan for remaining milestones:**
-  - <!-- bullet list with timeboxes (Week X: ..., Week Y: ...) -->
-- **Critical path items:**
-  - <!-- what must not slip -->
-- **Risk management strategy:**
-  - <!-- how you’ll handle delays, blockers, etc. -->
+**High-level plan for remaining milestones:**
+- We reviewed the requirements, identified those that have not yet been implemented, and created draft issues for them. Within a week, we will assign these issues to the appropriate team members and add more detailed explanations about what needs to be done for their completion. For these issues, we have planned a schedule on the Project Plan leading up to the Final Milestone. The image below shows the timeline of the issues required for the completion of our project.
+
+<img width="1365" height="609" alt="Screenshot 2025-11-28 at 17 09 38" src="https://github.com/user-attachments/assets/c8b8aac5-53c0-4540-91b5-db9400bf05df" />
+
 
 ---
 
