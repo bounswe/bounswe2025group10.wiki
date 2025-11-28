@@ -890,15 +890,6 @@ Frontend development with focus on user experience, internationalization (i18n),
   - Production environment configuration conflicts when deploying HTTPS changes. Resolved by updating .env files and coordinating with backend team on API URL changes.
 
 #### Additional Information
-
-- **Documentation:** Created comprehensive UX Design analysis document covering accessibility, inclusivity, and ethical considerations for the Zero Waste application
-- **Code Quality Leadership:** Initiated and led code organization efforts including:
-  - Restructuring frontend directory structure for better maintainability
-  - Removing 400+ lines of unused/legacy code
-  - Establishing patterns for reusable hooks and components
-- **Cross-Team Collaboration:** Worked closely with backend team to ensure proper API integration, WebSocket implementation, and production deployment
-- **Accessibility Advocacy:** Championed accessibility features including high-contrast theme, RTL support, and keyboard navigation
-- **Performance Optimization:** Implemented pagination to reduce data transfer and improve load times on Tips and Community pages
 - **User Experience:** Conducted UX analysis and implemented encouraging messages, consistent styling, and intuitive navigation across all pages
 
 
