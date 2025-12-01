@@ -1,0 +1,4 @@
+- Contributed to Mobile Demo
+- Documented [List and Status of All Project Deliverables](https://github.com/bounswe/bounswe2025group10/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025#2-list-and-status-of-all-project-deliverables) in Customer Milestone 2 Report.
+- Opened and completed issues [#378](https://github.com/bounswe/bounswe2025group10/issues/378), [#384](https://github.com/bounswe/bounswe2025group10/issues/384), [#324](https://github.com/bounswe/bounswe2025group10/issues/324), [#394](https://github.com/bounswe/bounswe2025group10/issues/394)
+- Created [PR #387](https://github.com/bounswe/bounswe2025group10/pull/387), [PR #427](https://github.com/bounswe/bounswe2025group10/pull/387)
