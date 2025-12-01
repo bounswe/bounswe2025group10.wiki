@@ -1,0 +1,4 @@
+- Created prs [#420](https://github.com/bounswe/bounswe2025group10/pull/420), [#431](https://github.com/bounswe/bounswe2025group10/pull/431)
+- Open and completed [#440](https://github.com/bounswe/bounswe2025group10/issues/440), [#438](https://github.com/bounswe/bounswe2025group10/issues/438), [#428](https://github.com/bounswe/bounswe2025group10/issues/438)
+- Completed [#399](https://github.com/bounswe/bounswe2025group10/issues/399)
+- Reviewed [#431](https://github.com/bounswe/bounswe2025group10/pull/431)
