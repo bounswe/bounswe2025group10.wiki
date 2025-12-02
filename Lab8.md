@@ -31,4 +31,5 @@
 
 
 ## Umut Şendağ
-
+- Creted and refined the template for the report of Lab 8 shown [here](https://github.com/bounswe/bounswe2025group10/wiki/Lab-8:-Requirements-Review-&-Acceptance-Planning).
+- With the team discussed on how we will proceed with the project according to the feedbacks from Milestone 2.Ad
