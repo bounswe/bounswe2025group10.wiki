@@ -8,6 +8,8 @@
 
 ## Başar Temiz
 
+- Wrote requirement review for final demo with my teammate Samed.(https://github.com/bounswe/bounswe2025group10/wiki/Lab-8:-Requirements-Review-&-Acceptance-Planning)
+- Assigned issues to my team mates as the team leader.
 
 ## Berkay Ak
 
