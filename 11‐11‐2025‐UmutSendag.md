@@ -1,0 +1,2 @@
+- Attended the lab.
+- Created and finished [#370](https://github.com/bounswe/bounswe2025group10/issues/370)
