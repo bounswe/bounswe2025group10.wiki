@@ -71,11 +71,8 @@ Describe the overall testing approach:
 ### 2.2 Acceptance Test Structure
 
 Explain how acceptance tests are structured:
-- Test ID system
-- Input conditions
-- Expected outputs
-- Validation method
-- Acceptance decision criteria
+- How our testing is handled through the application.
+- How they are handled.
 
 ---
 
@@ -97,7 +94,7 @@ Examples:
 
 ### 3.1 Applicable Standards
 
-List all standards used by your project (examples):
+List the standards that are currently satisfied. :
 - ISO / IEEE / WS standards
 - Security standards
 - Coding standards
@@ -132,15 +129,6 @@ Describe how you will close gaps:
 - Validation checks
 - Code review policies
 - Testing strategy
-
----
-
-### 3.4 Final Compliance Validation Method
-
-Explain:
-- How compliance will be verified before final delivery
-- Who performs the review
-- Evidence produced (logs, tests, documentation)
 
 ---
 
