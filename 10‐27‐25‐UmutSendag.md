@@ -1,0 +1,2 @@
+- Attended Milestone 1.
+- Made a meeting on what to do next with the team
