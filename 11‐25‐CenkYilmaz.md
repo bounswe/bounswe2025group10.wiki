@@ -1,0 +1,2 @@
+- Documented [User Experience (UX) Assessment for frontend](https://github.com/bounswe/bounswe2025group10/wiki/Lab-8:-Requirements-Review-&-Acceptance-Planning#42-front-end-ux-assessment).
+- Outlined next steps and action items required for continued frontend development.
