@@ -95,13 +95,13 @@ Examples:
 ### 3.1.1 Applicable Standards (Mobile)
 
 Standards that are currently satisfied. :
-- *WCAG 2.1 AA:* Primary accessibility standard used for color contrast, scalable text, and touch targets.
-- *Mobile Platform Accessibility Guidelines:* iOS Human Interface Guidelines (HIG) and Android accessibility guidance (TalkBack / Material accessibility patterns).
-- *OWASP Mobile Top 10 / OWASP ASVS basics:* Security hygiene for front-end (avoid leaking tokens in UI, secure network calls).
-- *ISO 25010 – Software Quality Model:* Usability, reliability, and maintainability attributes used as high-level QA criteria.
-- *IEEE 830 / IEEE 29148:* Requirements specification discipline (traceability & acceptance criteria).
-- *Internal Coding & Style Standards:* TypeScript + React Native conventions used in codebase (centralized theme.ts, typography usage, spacing scale).
-- *Testing Standards:* Unit + integration testing with Jest/react-native-testing-library; E2E testing recommendations (Detox / Appium).
+- **WCAG 2.1 AA:** Primary accessibility standard used for color contrast, scalable text, and touch targets.
+- **Mobile Platform Accessibility Guidelines:** iOS Human Interface Guidelines (HIG) and Android accessibility guidance (TalkBack / Material accessibility patterns).
+- **OWASP Mobile Top 10 / OWASP ASVS basics:** Security hygiene for front-end (avoid leaking tokens in UI, secure network calls).
+- **ISO 25010 – Software Quality Model:** Usability, reliability, and maintainability attributes used as high-level QA criteria.
+- **IEEE 830 / IEEE 29148:** Requirements specification discipline (traceability & acceptance criteria).
+- **Internal Coding & Style Standards:** TypeScript + React Native conventions used in codebase (centralized theme.ts, typography usage, spacing scale).
+- **Testing Standards:** Unit + integration testing with Jest/react-native-testing-library.
 
 ---
 
