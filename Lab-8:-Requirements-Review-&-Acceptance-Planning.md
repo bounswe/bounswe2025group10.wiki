@@ -134,7 +134,9 @@ Describe how you will close gaps:
 
 # 4. User Experience (UX) Assessment
 
-## 4.1.1 User Feedback Summary - Mobile
+## 4.1 Mobile UX Assessment
+
+### 4.1.1 User Feedback Summary - Mobile
 
 UX evaluation was based on feedback collected from:
 
@@ -152,7 +154,7 @@ UX evaluation was based on feedback collected from:
 
 ---
 
-## 4.1.2 Identified UX Issues - Mobile
+### 4.1.2 Identified UX Issues - Mobile
 
 1. Misaligned elements in RTL mode  
 2. Lack of a dedicated colorblind accessibility mode  
@@ -161,7 +163,7 @@ UX evaluation was based on feedback collected from:
 
 ---
 
-## 4.1.3 Planned UX Improvements - Mobile
+### 4.1.3 Planned UX Improvements - Mobile
 
 - **Error Handling Refinement**  
   Provide clearer, actionable error messages.
@@ -177,7 +179,7 @@ UX evaluation was based on feedback collected from:
 
 ---
 
-## 4.1.4 UX Goals for Final Delivery - Mobile
+### 4.1.4 UX Goals for Final Delivery - Mobile
 
 - No blocking or critical UI bugs  
 - Full mobile compatibility  
