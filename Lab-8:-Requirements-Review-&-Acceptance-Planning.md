@@ -187,3 +187,60 @@ UX evaluation was based on feedback collected from:
 - Stable **Dark/Light themes** and fully scalable font sizing  
 - **Font size can be enlarged further** without layout distortion  
 - Fully corrected and consistent **RTL layout** across all screens  
+
+---
+
+## 4.2 Front-End UX Assessment
+
+### 4.2.1 User Feedback Summary – Front-End
+
+UX evaluation was based on feedback collected from:
+
+- **Demo Sessions and Instructor Reviews**
+  - Admin activity feeds exist but are **not detailed enough**
+  - Activity feed features are **missing for regular users**
+  - Current setup is **not scenario-appropriate**
+  - CO₂ emission unit on the leaderboard is displayed incorrectly
+
+- **Stakeholder Expectations**
+  - Users should be able to see activities of people they follow
+  - Activity entries should include richer metadata  
+  - Scenarios and related data should be updated
+  - Environmental metrics must be consistent and scientifically accurate
+
+---
+
+### 4.2.2 Identified UX Issues – Front-End
+
+1. Admin activity feed is too limited in detail and structure  
+2. Activity feed feature is missing for regular users  
+3. Does not match scenarios
+4. CO₂ emission unit on the leaderboard is incorrect 
+
+---
+
+### 4.2.3 Planned UX Improvements – Front-End
+
+- **Activity Feed Enhancement – Admin**
+  - Provide more detailed, structured activity entries  
+
+- **Activity Feed Implementation – User**
+  - Add an activity feed for users
+
+- **Data Quality Improvements**
+  - Replace placeholder data with scenario-accurate, meaningful examples  
+  - Ensure each activity reflects a realistic system event
+
+- **Leaderboard Accuracy Fix**
+  - Correct the CO₂ emission unit  
+  - Ensure conversion and measurement are scientifically valid
+
+---
+
+### 4.2.4 UX Goals for Final Delivery – Front-End
+
+- Detailed and reliable **activity feeds for both admins and users**  
+- Realistic, clear, and context-appropriate data for scenarios  
+- Accurate and trustworthy **CO₂ emission metrics**  
+- A consistent, intuitive, and informative UI that supports user engagement  
+
