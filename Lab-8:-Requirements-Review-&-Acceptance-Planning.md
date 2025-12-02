@@ -104,21 +104,17 @@ Standards that are currently satisfied. :
 - **Testing Standards:** Unit + integration testing with Jest/react-native-testing-library.
 
 ### 3.1.2 Applicable Standards (Frontend)
-List the standards that are currently satisfied. :
-- ISO / IEEE / WS standards
-- Security standards
-- Coding standards
-- Design standards
+Standards that are currently satisfied:
 
-Example:
-
-- ISO 25010 – Software Quality Model  
-- IEEE 830 – Requirements Specification  
-- OWASP Security Guidelines  
-- WCAG Accessibility  
-- Internal Coding Standard  
-
----
+- **WCAG 2.1 AA (Web Content Accessibility Guidelines)**: Semantic HTML5 elements, keyboard navigation support, multi-theme system with accessible color contrast, scalable text (rem/em units), proper heading hierarchy, RTL/BiDi support, ARIA attributes on interactive elements
+- **W3C Internationalization (i18n) Standards (BCP 47)**: Multi-language support (en/tr/ar), proper language tags, RTL layout implementation, locale-aware date formatting, comprehensive translation coverage via React Context API
+- **W3C Activity Streams 2.0**: JSON-based activity tracking system, real-time notifications with unread count badges, social engagement features (like/comment/follow), standardized activity types and metadata
+- **ISO/IEC 25010 – Software Quality Model**: Usability (responsive design, intuitive navigation), maintainability (component-based architecture), portability (cross-browser compatibility), accessibility (theme system, keyboard navigation)
+- **OWASP Web Security Standards**: Secure authentication flow, protected routes, token management, XSS prevention through React's built-in escaping, input validation
+- **React Best Practices & Coding Standards**: Functional components with hooks, Context API for state management (LanguageContext, ThemeContext, AuthContext), modular component structure, consistent naming conventions, proper prop handling
+- **W3C HTML5 & CSS3 Standards**: Semantic markup (nav, main, button elements), modern CSS (Flexbox, transitions, responsive design), valid HTML structure
+- **Design System Standards**: Centralized theme configuration (currentTheme object with primary, secondary, background colors), consistent spacing and typography, reusable component patterns, mobile-first responsive design with Tailwind CSS
+- **Testing Standards**: Component testing infrastructure with Jest/React Testing Library, unit test coverage for hooks and utilities
 
 ### 3.2 Compliance Gaps
 
