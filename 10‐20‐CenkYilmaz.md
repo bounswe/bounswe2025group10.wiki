@@ -1,0 +1,2 @@
+- Participated in both the pre-milestone report meeting and the pre-milestone presentation meeting.
+- Wrote my contributions to [Customer Milestone 1 Report](https://github.com/bounswe/bounswe2025group10/wiki/Customer-Milestone-1-Report-of-CMPE-451-Fall-2025).
