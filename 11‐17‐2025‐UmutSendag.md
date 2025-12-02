@@ -1,0 +1,2 @@
+- Worked on adding a follow/unfollow feature with issue [#379](https://github.com/bounswe/bounswe2025group10/issues/379) and PR [#382](https://github.com/bounswe/bounswe2025group10/pull/382).
+- Reviewed the issue [#380](https://github.com/bounswe/bounswe2025group10/issues/380) and the regarding pull request.
