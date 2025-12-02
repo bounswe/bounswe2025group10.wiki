@@ -103,6 +103,21 @@ Standards that are currently satisfied. :
 - **Internal Coding & Style Standards:** TypeScript + React Native conventions used in codebase (centralized theme.ts, typography usage, spacing scale).
 - **Testing Standards:** Unit + integration testing with Jest/react-native-testing-library.
 
+### 3.1.2 Applicable Standards (Frontend)
+List the standards that are currently satisfied. :
+- ISO / IEEE / WS standards
+- Security standards
+- Coding standards
+- Design standards
+
+Example:
+
+- ISO 25010 – Software Quality Model  
+- IEEE 830 – Requirements Specification  
+- OWASP Security Guidelines  
+- WCAG Accessibility  
+- Internal Coding Standard  
+
 ---
 
 ### 3.2 Compliance Gaps
