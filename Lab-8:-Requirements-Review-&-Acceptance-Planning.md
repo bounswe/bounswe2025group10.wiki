@@ -159,7 +159,19 @@ For each gap:
 
 ### 3.3 Compliance Action Plan
 
-Describe how you will close gaps:
+How we will close gaps (Mobile):
+- Technical Fixes (code-level)
+    - Finish migrating all mobile screens to the theme and typography system: ensure no remaining inline fontSize values. Files already updated: HomeScreen, LoginScreen, SignupScreen, CustomTabBar, LeaderboardScreen, ProfileScreen. Remaining target screens: Community, Challenges, Achievements, Tips, Admin panels, and any other screens listed in the repo.
+    - Enforce touch targets: Add MIN_TOUCH_TARGET where interactive elements are used. Convert height -> minHeight for flexible layouts.
+    - Screen reader labels: Ensure accessibilityLabel, accessibilityRole, and accessibilityHint are present for all custom buttons, images, and important controls. Add a11yProps() helper usage where appropriate.
+
+- Testing Strategy (manual + automated)
+    - Unit & Integration: Add/extend Jest tests using @testing-library/react-native to verify presence of accessibilityLabel, that text scales (snapshot at different font scales), and that accessible roles match expectations.
+    - E2E: Run one pass of E2E tests (Detox or Appium) simulating enlarged font sizes and verifying no text truncation and that interactions are reachable (tap targets).
+    - Manual Accessibility Audit: Perform a focused manual audit (VoiceOver on iOS, TalkBack on Android) for all main flows (Login, Signup, Home, Leaderboard, Profile, create post, chart view). Log issues into tracker with screenshots or screen recordings.
+    - User Testing: Schedule 2–3 sessions with users relying on accessibility features (screen readers, large text) to validate end-to-end experience and gather feedback.
+
+Describe how you will close gaps (Frontend):
 - Technical fixes
 - Documentation
 - Validation checks
