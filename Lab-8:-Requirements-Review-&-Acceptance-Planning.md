@@ -58,36 +58,63 @@ Describe the action plan to close open gaps.
 
 ## 2. Acceptance Test Planning
 
-### 2.1 Acceptance Test Strategy
-
-Describe the overall testing approach:
-- Black-box / user-level validation
-- Scenario-based testing
-- Requirement-based verification
-- Stakeholder validation
-
 ---
 
-### 2.2 Acceptance Test Structure
+## 2. Acceptance Test Planning
 
-Explain how acceptance tests are structured:
-- How our testing is handled through the application.
-- How they are handled.
+### Overview
+
+Acceptance tests validate that the Zero Waste Challenge mobile app meets user and stakeholder expectations. Tests are structured around user stories using **Given-When-Then** format to ensure we build the right product.
+
+### Test Structure
+
+Tests are organized by feature area with clear acceptance criteria:
+
+| Feature | Key Acceptance Criteria |
+|---------|------------------------|
+| **Authentication** | Users can signup, login, logout; sessions persist across app restarts |
+| **Waste Tracking** | Users can add waste entries and view history in charts |
+| **Community** | Users can view, like, comment on, and report posts |
+| **Tips** | Users can view, create, like/dislike, and report tips |
+| **Challenges** | Users can view and join challenges |
+| **Achievements** | Users can view earned and locked achievements |
+| **Leaderboard** | Users can see rankings with their position highlighted |
+| **Profile** | Users can view/edit profile, upload picture, update bio |
+| **Admin** | Admins can view and moderate reported content |
+
+### Acceptance Criteria Format
+
+Each feature uses Gherkin syntax:
+
+```gherkin
+Scenario: Successful login
+  GIVEN a registered user on the login screen
+  WHEN they enter valid credentials and submit
+  THEN they should be redirected to home screen
+```
+
+### Test Execution Plan
+
+| Phase | Focus | Participants |
+|-------|-------|--------------|
+| Alpha | Core functionality | Dev team |
+| Beta | All features | Internal testers |
+| UAT | User validation | Selected users |
+| Release | Final verification | Stakeholders |
+
+### Validation Methods
+
+- **Manual Testing**: Usability, cross-device, visual validation
+- **Automated Testing**: Regression, API contracts, performance (Jest + React Native Testing Library)
+- **Exploratory Testing**: Time-boxed sessions to find edge cases
+
+### Success Criteria
+
+- Test pass rate > 95%
+- Zero critical defects at release
+- All stakeholders sign off (Product Owner, UX, Tech Lead, QA)
 
 ---
-
-### 2.3 Acceptance Criteria
-
-Define what "success" means from a stakeholder perspective.
-
-Examples:
-- Performance thresholds
-- Usability goals
-- Reliability limits
-- Response time
-- Output accuracy
-- Feature completeness
-
 
 
 ## 3. Current Compliance Status (Standards)
