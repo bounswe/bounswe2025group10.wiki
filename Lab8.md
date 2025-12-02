@@ -2,7 +2,7 @@
 
 
 ## Asya Su Şen
-- Wrote 4. User Experience (UX) Assessment for front end under [Lab 8: Requirements Review & Acceptance Planning](https://github.com/bounswe/bounswe2025group10/wiki/Lab-8:-Requirements-Review-&-Acceptance-Planning)
+- Wrote User Experience (UX) Assessment for front end under [Lab 8: Requirements Review & Acceptance Planning](https://github.com/bounswe/bounswe2025group10/wiki/Lab-8:-Requirements-Review-&-Acceptance-Planning)
 -Opened and closed issue [#455](https://github.com/bounswe/bounswe2025group10/issues/455)
 
 
