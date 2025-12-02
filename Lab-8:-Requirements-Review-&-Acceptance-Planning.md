@@ -56,11 +56,9 @@ Describe the action plan to close open gaps.
 
 ---
 
-## 2. Acceptance Test Planning
 
----
 
-## 2. Acceptance Test Planning
+## 2. Acceptance Test Planning(Mobile)
 
 ### Overview
 
