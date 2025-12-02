@@ -21,7 +21,9 @@
 - Discussed further actions that need to be taken in mobile development. 
 
 ## Eren Akçin
-
+- Edited the test documentation.
+- Attended the lab meeting
+- Hit the testing milestone
 
 ## Mert Kirman
 
