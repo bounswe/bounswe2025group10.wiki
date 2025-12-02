@@ -1,0 +1,4 @@
+- Documented [Current Compliance Status for Mobile](https://github.com/bounswe/bounswe2025group10/wiki/Lab-8:-Requirements-Review-&-Acceptance-Planning#3-current-compliance-status-standards).
+- Created and closed [issue #456](https://github.com/bounswe/bounswe2025group10/issues/456).
+- Attended lab meeting.
+- Discussed further actions that need to be taken in mobile development. 
