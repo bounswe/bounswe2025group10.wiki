@@ -9,9 +9,11 @@
 - [Lab5](https://github.com/bounswe/bounswe2025group10/wiki/Lab5)
 - [Lab6](https://github.com/bounswe/bounswe2025group10/wiki/Lab6)
 - [Lab7](https://github.com/bounswe/bounswe2025group10/wiki/Lab-7)
+- [Lab8](https://github.com/bounswe/bounswe2025group10/wiki/Lab8)
 - [Weekly Reports](https://github.com/bounswe/bounswe2025group10/wiki/Weekly-Reports)
 - [Lab Meeting Notes](https://github.com/bounswe/bounswe2025group10/wiki/Lab-Meeting-Notes)
 - [Customer Feedback Meeting Notes](https://github.com/bounswe/bounswe2025group10/wiki/Customer-Feedback-Meeting-Notes)
+
 
 # Labs 
 - [LAB 5: MVP Implementation & Planning](https://github.com/bounswe/bounswe2025group10/wiki/Lab-5:-MVP-Implementation-&-Planning)
