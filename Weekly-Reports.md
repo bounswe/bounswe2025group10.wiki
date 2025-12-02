@@ -12,6 +12,7 @@ This is our weekly reports page. Here are all of our members weekly contribution
 * [11.10.2025](https://github.com/bounswe/bounswe2025group10/wiki/11%E2%80%9010%E2%80%902025%E2%80%90UmutSendag)
 * [11.17.2025](https://github.com/bounswe/bounswe2025group10/wiki/11%E2%80%9017%E2%80%902025%E2%80%90UmutSendag)
 * [11.24.2025](https://github.com/bounswe/bounswe2025group10/wiki/11%E2%80%9024%E2%80%902025%E2%80%90UmutSendag)
+* [12.01.2025](https://github.com/bounswe/bounswe2025group10/wiki/12%E2%80%9001%E2%80%902025%E2%80%90UmutSendag)
 
 ## Mert Kirman
 * [09.22.2025](https://github.com/bounswe/bounswe2025group10/wiki/9%E2%80%9022%E2%80%90MertKirman)
