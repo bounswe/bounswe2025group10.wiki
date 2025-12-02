@@ -34,6 +34,10 @@
 - Discussed further actions that need to be taken in mobile development. 
 
 ## Samed Kızılhan
+- Reviewed the Projects Requirements and decide which ones will be implemented for the Final Milestone. (with Başar Temiz)
+- Generated the [**Revisit Requirements**](https://github.com/bounswe/bounswe2025group10/wiki/Lab-8:-Requirements-Review-&-Acceptance-Planning#1-revisit-requirements) part of the Lab 8: Requirements Review & Acceptance Planning. (with Başar Temiz)
+- Informed the related team members about the feedbacks of the Milestone 2.
+- Prepared the Lab 8 Meeting Report.
 
 
 
