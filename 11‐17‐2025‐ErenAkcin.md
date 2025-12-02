@@ -1,0 +1,2 @@
+- Worked on preparing the presentation
+- Reviewed the changes done by Umut Sendag
