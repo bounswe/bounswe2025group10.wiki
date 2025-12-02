@@ -132,46 +132,56 @@ Describe how you will close gaps:
 
 ---
 
-## 4. User Experience (UX) Assessment
+# 4. User Experience (UX) Assessment
 
-### 4.1 User Feedback Summary
+## 4.1.1 Mobile User Feedback Summary
 
-Summarize feedback sources:
-- Demo sessions
-- Instructor reviews
-- Peers
-- User testing sessions
+UX evaluation was based on feedback collected from:
 
----
+- **Demo Sessions and Instructor Reviews**
+  - Certain user flows include unnecessary steps  
+  - Right-to-left (RTL) layout alignment issues  
+  - Scalable font sizing works without breaking UI  
+  - Some buttons remain too small on compact screens  
 
-### 4.2 Identified UX Issues
-
-- Summarize the UX issues that are identified with items.
-
----
-
-### 4.3 Planned UX Improvements
-
-Describe improvements to be implemented before submission.
-
-Example:
-
-- Improve navigation clarity  
-- Reduce input complexity  
-- Add visual feedback  
-- Error handling refinement  
-- Accessibility enhancement  
+- **User Testing Sessions**
+  - Missing colorblind-friendly mode  
+  - Some areas have insufficient contrast  
+  - Error messages not descriptive enough  
+  - Visual feedback could be more prominent  
 
 ---
 
-### 4.4 UX Goals for Final Delivery
+## 4.2 Identified UX Issues
 
-Define measurable targets:
+1. Misaligned elements in RTL mode  
+2. Lack of a dedicated colorblind accessibility mode  
+3. Error messages not descriptive enough and limited visual cues  
+4. Font size increase has an upper limit; users want **larger maximum font size**  
 
-Examples:
-- ≤ 3 steps per main user task  
-- Response time < 2 seconds  
-- No blocking UI bugs  
-- Mobile or browser compatibility  
-- Clear onboarding flow  
+---
 
+## 4.3 Planned UX Improvements
+
+- **Error Handling Refinement**  
+  Provide clearer, actionable error messages.
+
+- **Accessibility Enhancements**
+  - Add **Colorblind Mode**  
+  - Improve contrast in **Dark Mode** and **Light Mode**  
+  - Maintain scalable font size and **allow even larger maximum font size** without breaking layout  
+  - Fix all RTL alignment bugs  
+
+- **Responsive UI Adjustments**  
+  Increase button sizes and spacing on small screens.
+
+---
+
+## 4.4 UX Goals for Final Delivery
+
+- No blocking or critical UI bugs  
+- Full mobile compatibility  
+- Functional and accessible **Colorblind Mode**  
+- Stable **Dark/Light themes** and fully scalable font sizing  
+- **Font size can be enlarged further** without layout distortion  
+- Fully corrected and consistent **RTL layout** across all screens  
