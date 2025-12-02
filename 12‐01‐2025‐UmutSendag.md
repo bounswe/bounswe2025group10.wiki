@@ -1,0 +1,4 @@
+- Worked on implementing features for Milestone 2.
+- Created issues [#424](https://github.com/bounswe/bounswe2025group10/issues/424) and [#422](https://github.com/bounswe/bounswe2025group10/issues/422).
+- Closed the stated issues and also closed the issues I mentioned in previous week's report with their corresponding PR's.
+- Reviewed PR's for work done by my friends.
