@@ -1,0 +1,2 @@
+- Opened the issues [#390](https://github.com/bounswe/bounswe2025group10/issues/390), [#393](https://github.com/bounswe/bounswe2025group10/issues/393), [#396](https://github.com/bounswe/bounswe2025group10/issues/396) and [#401](https://github.com/bounswe/bounswe2025group10/issues/401).
+- Started working on specified issues
