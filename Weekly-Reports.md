@@ -59,6 +59,7 @@ This is our weekly reports page. Here are all of our members weekly contribution
 * [11.11.2025](https://github.com/bounswe/bounswe2025group10/wiki/11%E2%80%9011%E2%80%90AsyaSuSen)
 * [11.18.2025](https://github.com/bounswe/bounswe2025group10/wiki/11%E2%80%9018%E2%80%90AsyaSuSen)
 * [11.25.2025](https://github.com/bounswe/bounswe2025group10/wiki/11%E2%80%9025%E2%80%90AsyaSuSen)
+* [12.01.2025](https://github.com/bounswe/bounswe2025group10/wiki/12%E2%80%9001%E2%80%90AsyaSuSen)
 
 ## Cenk Yilmaz
 * [09.22.2025](https://github.com/bounswe/bounswe2025group10/wiki/9%E2%80%9022%E2%80%90CenkYilmaz)
