@@ -19,6 +19,8 @@
 - [LAB 5: MVP Implementation & Planning](https://github.com/bounswe/bounswe2025group10/wiki/Lab-5:-MVP-Implementation-&-Planning)
 - [Lab 7: Milestone 2 Demo Preparation](https://github.com/bounswe/bounswe2025group10/wiki/Lab-7:-Milestone-2-Demo-Preparation)
 - [Lab 8: Requirements Review & Acceptance Planning](https://github.com/bounswe/bounswe2025group10/wiki/Lab-8:-Requirements-Review-&-Acceptance-Planning)
+- [Lab 9: Milestone 3 Demo Preparation](https://github.com/bounswe/bounswe2025group10/wiki/Lab-9:-Milestone-3-Demo-Preparation)
+
 
 # Milestones and Demo
 - [Customer Milestone 1 Report](https://github.com/bounswe/bounswe2025group10/wiki/Customer-Milestone-1-Report-of-CMPE-451-Fall-2025) 
