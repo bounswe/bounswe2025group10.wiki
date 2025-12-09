@@ -13,7 +13,8 @@
 - Prepared and wrote the Lab 9 report.
 
 ## Ceyda İrem Irwin
-- Identified missing requirements and created issues. Worked with Mert and Berkay to divide mobile-related Milestone 3 tasks among team members.
+- Identified missing requirements and created issues [#459](https://github.com/bounswe/bounswe2025group10/issues/459), [#460](https://github.com/bounswe/bounswe2025group10/issues/460), [#461](https://github.com/bounswe/bounswe2025group10/issues/461). 
+- Worked with Mert and Berkay to divide mobile-related Milestone 3 tasks among team members.
 
 ## Eren Akçin
 - Contributed to developing user scenarios for the demo.
