@@ -1,20 +1,29 @@
 # Lab 9 Report
 
-
 ## Asya Su Şen
+- Collaborated with the frontend team to distribute and assign all Milestone 3–related issues among members.
 
 ## Başar Temiz
+- Identified missing requirements, created the necessary issues, and organized the remaining tasks by assigning them across the entire team.
 
 ## Berkay Ak
+- Detected incomplete requirements and generated corresponding issues. Alongside Ceyda and Mert, coordinated the distribution of Milestone 3 tasks within the mobile team.
 
-## Cenk Yilmaz
+## Cenk Yılmaz
+- Prepared and wrote the Lab 9 report.
 
 ## Ceyda İrem Irwin
+- Identified missing requirements and created issues. Worked with Mert and Berkay to divide mobile-related Milestone 3 tasks among team members.
 
 ## Eren Akçin
+- Contributed to developing user scenarios for the demo.
 
 ## Mert Kirman
+- Determined missing requirements and created issues. Collaborated with Ceyda and Berkay to allocate Milestone 3 tasks within the mobile team.
 
 ## Samed Kızılhan
+- Developed user scenarios and drafted the demo plan for the frontend team.
 
 ## Umut Şendağ
+- Resolved issues causing the application to go down.
+- Worked on defining and aligning the demo-data strategy with realistic content and use cases.
