@@ -17,6 +17,7 @@
 - Identified missing requirements and created issues. Worked with Mert and Berkay to divide mobile-related Milestone 3 tasks among team members.
 
 ## Eren Akçin
+- Contributed to developing user scenarios for the demo.
 
 ## Mert Kirman
 - Determined missing requirements and created issues. Collaborated with Ceyda and Berkay to allocate Milestone 3 tasks within the mobile team.
