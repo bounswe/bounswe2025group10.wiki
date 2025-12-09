@@ -5,23 +5,24 @@
 - Split up the issues related to Milestone 3 among the front-end team members.
 
 ## Başar Temiz
-- Split up the remaining requirements among all team members.
+- Detected the missing requirements and created issues. Split up the remaining requirements among all team members.
 
 ## Berkay Ak
+- Detected the missing requirements and created issues. Split up the issues related to Milestone 3 among the mobile team members with Ceyda and Mert.
 
 ## Cenk Yilmaz
-
+- Wrote lab report
 
 ## Ceyda İrem Irwin
-- Split up the issues related to Milestone 3 among the mobile team members with Mert Kirman
+- Detected the missing requirements and created issues. Split up the issues related to Milestone 3 among the mobile team members with Mert and Berkay
 
 ## Eren Akçin
 
 ## Mert Kirman
-- Split up the issues related to Milestone 3 among the mobile team members with Ceyda İrem Irwin
+- Detected the missing requirements and created issues. Split up the issues related to Milestone 3 among the mobile team members with Ceyda and Berkay.
 
 ## Samed Kızılhan
-- Wrote user scenarios for mobile.
+- Wrote user scenarios/demo plan for front-end.
 
 ## Umut Şendağ
 - Fixed the down application
