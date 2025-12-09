@@ -4,6 +4,7 @@
 ## Asya Su Şen
 
 ## Başar Temiz
+- Splitting up the remaining requirements among the team members.
 
 ## Berkay Ak
 
