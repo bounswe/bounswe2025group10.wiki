@@ -2,28 +2,28 @@
 
 
 ## Asya Su Şen
-- Split up the issues related to Milestone 3 among the front-end team members.
+- Collaborated with the frontend team to distribute and assign all Milestone 3–related issues among members.
 
 ## Başar Temiz
-- Detected the missing requirements and created issues. Split up the remaining requirements among all team members.
+- Identified missing requirements, created the necessary issues, and organized the remaining tasks by assigning them across the entire team.
 
 ## Berkay Ak
-- Detected the missing requirements and created issues. Split up the issues related to Milestone 3 among the mobile team members with Ceyda and Mert.
+- Detected incomplete requirements and generated corresponding issues. Alongside Ceyda and Mert, coordinated the distribution of Milestone 3 tasks within the mobile team.
 
 ## Cenk Yilmaz
-- Wrote lab report
+- Prepared and wrote the Lab 9 report.
 
 ## Ceyda İrem Irwin
-- Detected the missing requirements and created issues. Split up the issues related to Milestone 3 among the mobile team members with Mert and Berkay
+- Identified missing requirements and created issues. Worked with Mert and Berkay to divide mobile-related Milestone 3 tasks among team members.
 
 ## Eren Akçin
 
 ## Mert Kirman
-- Detected the missing requirements and created issues. Split up the issues related to Milestone 3 among the mobile team members with Ceyda and Berkay.
+- Determined missing requirements and created issues. Collaborated with Ceyda and Berkay to allocate Milestone 3 tasks within the mobile team.
 
 ## Samed Kızılhan
-- Wrote user scenarios/demo plan for front-end.
+- Developed user scenarios and drafted the demo plan for the frontend team.
 
 ## Umut Şendağ
-- Fixed the down application
-- Worked on demo-data strategy (Content & Use-case Alignment)
+- Resolved issues causing the application to go down.
+- Worked on defining and aligning the demo-data strategy with realistic content and use cases.
