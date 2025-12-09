@@ -1,101 +1,61 @@
-# Demo data strategy
-## Overview
+# Lab 9
 
-
-## Key Features
-
-## Usage Examples
-
-
-## Test Account
-
-## Configuration
-
-## Summary
-
-# Demo cases
-
-## Web User Scenario
-## Scenario: Homemaker & Mother - Ayça Çiçek (39 years old)
-
-### Profile
-
-
-**Key Features Demonstrated**: 
-
-## Mobile — Scenario 1: 
+## Lab Contribution Report
+- …
+- …
+- …
 
 ---
 
-#### Flow (≈4–5 min)
+# Lab 9: Milestone 3 Demo Preparation
 
+## Demo-Data Strategy (Content & Use-Case Alignment)
 
----
+### Overview of Data Requirements
+…
 
+### User Roles
+…
 
+### Pre-Populated State
+…
 
+### Realistic Content
+…
 
-## Mobile — Scenario 2:
-
-## Mobile — Scenario 3: 
-
-# Demo plan (presentation flow, key scenarios)
-
-## 🧭 Presentation Flow
-
-### 1. 🎤 Introduction 
----
-
-### 2. 🖥️ Front-End Demo — Part 1 
----
-
-### 3. 🖥️ Mobile-End Demo — Part 2 
+### Edge Case Data
+…
 
 ---
 
-### 4. ❓ Q&A Session
-- Open the floor for questions from the audience.
-- Each presenter addresses questions related to their part.
-- Summarize key takeaways before closing.
+## Demo Plan (Presentation Flow & Key Scenarios)
 
+### General Structure
+…
 
-# Status of software requirements compliance
+### Introduction
+- Presenter:
+- Actions:
 
+### Scenario 1 — Login & Dashboard
+- Presenter:
+- Actions:
 
+### Scenario 2 — Data Filtering / Viewing
+- Presenter:
+- Actions:
 
-## 1. Accessibility and W3C Standards:
+### Scenario 3 — Main Workflow Demonstration
+- Presenter:
+- Actions:
 
+### Scenario 4 — Role Switch
+- Presenter:
+- Actions:
 
----
-## 2. UX Design:
+### Scenario 5 — Additional Use Case (Optional)
+- Presenter:
+- Actions:
 
-
----
-## 3. Testing & Quality Assurance:
-
-
----
-## 4. Deployment & Infrastructure:
-
-
----
-
-
-
-## WORKLOAD SUMMARY
-
-### **To Meet MINIMUM Final Requirements:**
-
-
----
-
-**Goal**: Complete requirements for Final submission
-
-#### **Mobile Team **
-
-
-#### **Web Team **
-
-
----
-
+### Conclusion
+- …
