@@ -1,12 +1,3 @@
-# Lab 9
-
-## Lab Contribution Report
-- …
-- …
-- …
-
----
-
 # Lab 9: Milestone 3 Demo Preparation
 
 ## Demo-Data Strategy (Content & Use-Case Alignment)
