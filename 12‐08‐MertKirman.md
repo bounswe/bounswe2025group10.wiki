@@ -1,0 +1,3 @@
+- Identified missing requirements and created issues [#462](https://github.com/bounswe/bounswe2025group10/issues/462), [#463](https://github.com/bounswe/bounswe2025group10/issues/463).
+- Determined missing requirements and created issues. Collaborated with Ceyda and Berkay to allocate Milestone 3 tasks within the mobile team.
+- Assigned myself to the common issues Samed created previously about the issues I created stating my responsibility on the mobile implementation to the entire team [#442](https://github.com/bounswe/bounswe2025group10/issues/442), [#447](https://github.com/bounswe/bounswe2025group10/issues/447).
