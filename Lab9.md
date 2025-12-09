@@ -24,7 +24,9 @@
 - Determined missing requirements and created issues. Collaborated with Ceyda and Berkay to allocate Milestone 3 tasks within the mobile team.
 
 ## Samed Kızılhan
+- Review the web app page in order to generate a scenario.
 - Developed user scenarios and drafted the demo plan for the frontend team.
+- Communicated with teammates on their questions related to requirements need to be added for the final milestone.
 
 ## Umut Şendağ
 - Resolved issues causing the application to go down.
