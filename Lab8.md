@@ -12,6 +12,10 @@
 - Assigned issues to my team mates as the team leader.
 
 ## Berkay Ak
+- Edited the test documentation for the mobile part.
+- Developed a testing work flow.
+- Hit the testing milestone
+
 
 ## Cenk Yilmaz
 - Documented [User Experience (UX) Assessment for frontend](https://github.com/bounswe/bounswe2025group10/wiki/Lab-8:-Requirements-Review-&-Acceptance-Planning#42-front-end-ux-assessment).
