@@ -78,7 +78,7 @@ Meryem Teyze checks her progress in the competition.
 
 1.  **Navigation:** She goes to the **Challenges Tab**.
 2.  **Observation:** She views her active challenge: *"Kitchen Master: Recycle Organic Waste"*.
-3.  **Planning:** She looks at the deadline information. She sees the text **"Due Date: 15 Dec 2025"**.
+3.  **Planning:** She looks at the deadline information. She sees the text **"Due Date: 17 Dec 2025"**.
 4.  **Action:** Seeing she has time left, she plans to log her vegetable peels tomorrow.
 
 ### Phase 4: Community & Reporting (Moderation Flow)
