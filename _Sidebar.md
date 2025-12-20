@@ -26,6 +26,7 @@
 # Milestones and Demo
 - [Customer Milestone 1 Report](https://github.com/bounswe/bounswe2025group10/wiki/Customer-Milestone-1-Report-of-CMPE-451-Fall-2025) 
 - [Customer Milestone 2 Report](https://github.com/bounswe/bounswe2025group10/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025) 
+- [Customer Milestone 3 Report](https://github.com/bounswe/bounswe2025group10/wiki/Customer-Milestone-3-Report)
 - [Milestone 1 Demo Presentation Notes](https://github.com/bounswe/bounswe2025group10/wiki/Milestone-1-Demo-Presentation-Notes)
 - [Milestone 2 Demo Preperation](https://github.com/bounswe/bounswe2025group10/wiki/Lab-7:-Milestone-2-Demo-Preparation)
 - [Milestone 1 Demo Scenerios](https://github.com/bounswe/bounswe2025group10/wiki/Milestone-1-Demo-Scenarios)
