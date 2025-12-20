@@ -47,23 +47,10 @@ Status
 
 ### 4.1 Team Contribution Summary
 
-Team Member
-
-Contributions (Summary)
-
-Major PRs/Issues
-
-**[Name]**
-
-[Summary]
-
-[Link #1], [Link #2]
-
-**[Name]**
-
-[Summary]
-
-[Link #1], [Link #2]
+| Team Member| Contributions | Major PRs/Issues |
+| -------- | ------- | ------- |
+| [Name] | [Summary]   | [Link #1], [Link #2] |
+| [Name] | [Summary]     | [Link #1], [Link #2] |
 
 ### 4.2 Status of Requirements
 
