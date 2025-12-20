@@ -11,12 +11,16 @@ Status
 
 **Group Number**
 
-[Insert Group Number]
+Group 10
 
 ## 1. Weekly Reports and Meeting Notes
 
--   **Weekly Reports:** [Link to weekly reports]
--   **Meeting Notes:** [Link to meeting notes]
+### -   [**Weekly Reports**](https://github.com/bounswe/bounswe2025group10/wiki/Weekly-Reports)
+-   **Meeting Notes:** 
+> * [Lab Meeting Notes](https://github.com/bounswe/bounswe2025group10/wiki/Lab-Meeting-Notes)
+> * [Customer Feedback Meeting Notes](https://github.com/bounswe/bounswe2025group10/wiki/Customer-Feedback-Meeting-Notes)
+> * [Additional Meeting Notes](https://github.com/bounswe/bounswe2025group10/wiki/Meeting-5-Notes-.)
+
 
 ----------
 
