@@ -47,23 +47,10 @@ Status
 
 ### 4.1 Team Contribution Summary
 
-Team Member
-
-Contributions (Summary)
-
-Major PRs/Issues
-
-**[Name]**
-
-[Summary]
-
-[Link #1], [Link #2]
-
-**[Name]**
-
-[Summary]
-
-[Link #1], [Link #2]
+| Team Member| Contributions | Major PRs/Issues |
+| -------- | ------- | ------- |
+| Umut Şendağ | Worked on adding new featuers and fixing bugs in backend | Issues:  [#458](https://github.com/bounswe/bounswe2025group10/issues/458), [#470](https://github.com/bounswe/bounswe2025group10/issues/470), [#486](https://github.com/bounswe/bounswe2025group10/issues/486), [#464](https://github.com/bounswe/bounswe2025group10/issues/464), [#466](https://github.com/bounswe/bounswe2025group10/issues/466).<br> PR's Created [#465](https://github.com/bounswe/bounswe2025group10/pull/465), [#467](https://github.com/bounswe/bounswe2025group10/pull/467), [#489](https://github.com/bounswe/bounswe2025group10/pull/489), [#496](https://github.com/bounswe/bounswe2025group10/pull/496). <br> PR's Reviewed: [#484](https://github.com/bounswe/bounswe2025group10/pull/484), [#477](https://github.com/bounswe/bounswe2025group10/pull/477), [#491](https://github.com/bounswe/bounswe2025group10/pull/491), [#485](https://github.com/bounswe/bounswe2025group10/pull/485) |
+| [Name] | [Summary] | [Link #1], [Link #2] |
 
 ### 4.2 Status of Requirements
 
@@ -255,6 +242,27 @@ Major PRs/Issues
     
     -   [PR #ID]: [Description] - [Conflict Resolution if applicable]
 5.  **Additional Information:**
+
+
+### Umut Şendağ (Backend)
+
+1.  **Responsibilities:** Worked on adding new features to our system such as statistics, additions to challenges, etc. Also worked on fixing bugs when they arise and keeping our deployment running 
+    
+2.  **Main Contributions:** Added timestamps to challenges, created the backend code for notifications for badges and badges itself, Fixed bugs on deployment and application.
+    
+3.  **Significant Issues (Top 3 per category):**
+    
+    -   **Code-Related:**
+        -   [#466](https://github.com/bounswe/bounswe2025group10/issues/466): Added notifications and timestamps to challenges.
+        -   [#470](https://github.com/bounswe/bounswe2025group10/issues/470): Fixed a bug on challenges that made it so that the user cannot enter new challenges after it joined to three challenges.
+        - [#486](https://github.com/bounswe/bounswe2025group10/issues/486): Implemented an endpoint for statistics retreival.
+    -   **Non-Code-Related:**
+        -   Worked on rewriting our README. However I didn't create an issue. I can provide this commit [# 330eab6](https://github.com/bounswe/bounswe2025group10/commit/330eab6f38fe7a4016df8c8dec80c1badf6f3134).
+4.  **Pull Requests:**
+    
+    -   [#491](https://github.com/bounswe/bounswe2025group10/pull/491): Review for Başar's PR for image endpoints.
+    - [#489](https://github.com/bounswe/bounswe2025group10/pull/489): PR for the addition of an endpoint for statistics retreival (Issue [#486](https://github.com/bounswe/bounswe2025group10/issues/486)).
+    - [#496](https://github.com/bounswe/bounswe2025group10/pull/496): PR for the addition of a full docker compose file.
     
 
 ----------
