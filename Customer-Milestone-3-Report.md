@@ -15,7 +15,7 @@ Group 10
 
 ## 1. Weekly Reports and Meeting Notes
 
-### -   [**Weekly Reports**](https://github.com/bounswe/bounswe2025group10/wiki/Weekly-Reports)
+-   [**Weekly Reports**](https://github.com/bounswe/bounswe2025group10/wiki/Weekly-Reports)
 -   **Meeting Notes:** 
 > * [Lab Meeting Notes](https://github.com/bounswe/bounswe2025group10/wiki/Lab-Meeting-Notes)
 > * [Customer Feedback Meeting Notes](https://github.com/bounswe/bounswe2025group10/wiki/Customer-Feedback-Meeting-Notes)
