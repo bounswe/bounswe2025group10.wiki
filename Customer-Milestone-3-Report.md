@@ -298,30 +298,31 @@ The ZeroWaste v1.0.0 release currently implements compliance with the following 
 
 ### Asya Su Şen (Front end)
 
-1.  **Responsibilities:** I was responsible for everything related to privacy features, distributing the front end tasks, presenting the milestone 3 front end demo, user deletion and account recovery, time based statistics, follow unfollow features.
-    
-2.  **Main Contributions:** I added privacy features, the preferences page, deletion and account recovery, following a user feature, terms and conditions, statistics visualizations, . I fixed the admin page and had to rewrite a lot of stuff.
-    
-3.  **Significant Issues (Top 3 per category):**
-    
-    -   **Code-Related:**
-	- [#445](github.com/bounswe/bounswe2025group10/issues/445): Implement configurable privacy settings for profiles
-	- [#450](https://github.com/bounswe/bounswe2025group10/issues/450): Deletion and recovery of user account
-	- [#446](https://github.com/bounswe/bounswe2025group10/issues/446): UI for following a user feature
+1. **Responsibilities:**  
+   I was responsible for everything related to privacy features, distributing the front end tasks, presenting the Milestone 3 front end demo, user deletion and account recovery, time-based statistics, and follow/unfollow features.
 
-    -   **Non-Code-Related:**
-	- [#509](https://github.com/bounswe/bounswe2025group10/issues/509): I presented Milestone 3 front end demo
-	- [#455](https://github.com/bounswe/bounswe2025group10/issues/455): I wrote user experience assessment part of requirements review & acceptance planning
-	- [#450](https://github.com/bounswe/bounswe2025group10/issues/510): Distributed front end issues for Milestone 3
+2. **Main Contributions:**  
+   I implemented privacy features, the preferences page, deletion and account recovery flows, the follow-a-user feature, terms and conditions, and statistics visualizations. I also fixed the admin page, which required rewriting a significant portion of the existing code.
 
-4.  **Pull Requests:**
-    	- [#490](https://github.com/bounswe/bounswe2025group10/pull/490): Preferences page, account recovery and deletion added - I had a very big conflict and had to split preferences page from settings to deal with it
-	- [#493](https://github.com/bounswe/bounswe2025group10/pull/493): I've implemented privacy features
-	- [#471](https://github.com/bounswe/bounswe2025group10/pull/471): I've added time based visualisation tool
-	- [#472](https://github.com/bounswe/bounswe2025group10/pull/472): I've added follow/unfollow feature
-	- [#497](https://github.com/bounswe/bounswe2025group10/pull/497): Fix PR after someone force pushed main
-	- [#498](https://github.com/bounswe/bounswe2025group10/pull/498): I've added terms and conditions
+3. **Significant Issues (Top 3 per category):**
 
+   - **Code-Related:**
+     - [#445](https://github.com/bounswe/bounswe2025group10/issues/445): Implement configurable privacy settings for profiles  
+     - [#450](https://github.com/bounswe/bounswe2025group10/issues/450): Deletion and recovery of user account  
+     - [#446](https://github.com/bounswe/bounswe2025group10/issues/446): UI for following a user feature  
+
+   - **Non-Code-Related:**
+     - [#509](https://github.com/bounswe/bounswe2025group10/issues/509): Presented Milestone 3 front end demo  
+     - [#455](https://github.com/bounswe/bounswe2025group10/issues/455): Wrote user experience assessment part of requirements review & acceptance planning  
+     - [#450](https://github.com/bounswe/bounswe2025group10/issues/510): Distributed front end issues for Milestone 3  
+
+4. **Pull Requests:**
+   - [#490](https://github.com/bounswe/bounswe2025group10/pull/490): Preferences page, account recovery, and deletion added (required resolving a major merge conflict by separating preferences from settings)  
+   - [#493](https://github.com/bounswe/bounswe2025group10/pull/493): Implemented privacy features  
+   - [#471](https://github.com/bounswe/bounswe2025group10/pull/471): Added time-based visualization tool  
+   - [#472](https://github.com/bounswe/bounswe2025group10/pull/472): Added follow/unfollow feature  
+   - [#497](https://github.com/bounswe/bounswe2025group10/pull/497): Fixed PR after main branch was force-pushed  
+   - [#498](https://github.com/bounswe/bounswe2025group10/pull/498): Added terms and conditions
 
 ### Umut Şendağ (Backend)
 
