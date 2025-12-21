@@ -1,0 +1,3 @@
+- I conducted research on recycling centers in metropolitan cities and compiled a list including their addresses and the types of waste they accept.
+- I started to create a new page on the frontend to allow users to view the recycling centers.
+- Added comments to these issues. [#302](https://github.com/bounswe/bounswe2025group10/issues/302) and [#367](https://github.com/bounswe/bounswe2025group10/issues/367)
