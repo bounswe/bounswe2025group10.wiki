@@ -499,17 +499,19 @@ The ZeroWaste v1.0.0 release currently implements compliance with the following 
 3. **Significant Issues (Top 3 per category):**
 
    - **Code-Related:**
-     - **Issue #454:** Implemented Internationalization & Localization (i18n) support across the entire platform, including the admin pages.
-     - **Issue #452:** Implemented global accessibility settings allowing users to adjust text size across the application.
-     - **Issue #442:** Developed the frontend logic and UI for challenge deadlines, notifications, and enrolled challenge status cards.
+     - **Issue [#454](https://github.com/bounswe/bounswe2025group10/issues/454):** Implemented Internationalization & Localization (i18n) support across the entire platform, including the new MainPage.
+     - **Issue [#452](https://github.com/bounswe/bounswe2025group10/issues/452):** Implemented global accessibility settings allowing users to adjust text size across the application.
+     - **Issue [#442](https://github.com/bounswe/bounswe2025group10/issues/442):** Developed the frontend logic and UI for challenge deadlines, notifications, and enrolled challenge status cards.
 
    - **Non-Code-Related:**
-     - **Issue #454:** Milestone 3 Frontend Coordination: Distributed issues and tracked progress for the frontend sprint.
-     - **Issue #300:** Defined the architectural requirements for the global user preferences and settings state management.
+     - **Issue [#454](https://github.com/bounswe/bounswe2025group10/issues/454):** Milestone 3 Frontend Coordination: Distributed issues and tracked progress for the frontend sprint.
+     - **Issue [#300](https://github.com/bounswe/bounswe2025group10/issues/300):** Defined the architectural requirements for the global user preferences and settings state management.
 
 4. **Pull Requests:**
-   - **PR #488:** Final Frontend Sprint: Implemented i18n, accessibility settings, challenge deadlines, and authentication UI improvements (6,635+ additions).
-   - **PR #505:** Added comprehensive unit tests and fixed UI warnings to ensure component reliability.
+   - **PR [#488](https://github.com/bounswe/bounswe2025group10/pull/488):** Final Frontend Sprint: Implemented i18n, accessibility settings, challenge deadlines, and authentication UI improvements.
+   - **PR [#505](https://github.com/bounswe/bounswe2025group10/pull/505):** Added missing tests and fixed warnings to ensure UI stability.
+   - **PR [#501](https://github.com/bounswe/bounswe2025group10/pull/501):** Merge conflict fixed and notifications reworked.
+   - **PR [#495](https://github.com/bounswe/bounswe2025group10/pull/495):** Notifications integration
 
 5. **Additional Information:**
    The contributions focused on making the platform inclusive and user-friendly through accessibility and localization. Significant effort was placed on the "Final Phase" milestone to ensure all frontend features were tested, localized, and integrated seamlessly before the release.
