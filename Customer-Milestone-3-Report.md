@@ -295,7 +295,8 @@ The ZeroWaste v1.0.0 release currently implements compliance with the following 
     - [#476](https://github.com/bounswe/bounswe2025group10/pull/476): 2-method waste input, filtering and additional wastes with chart fix (Issues: [#475](https://github.com/bounswe/bounswe2025group10/issues/475), [#459](https://github.com/bounswe/bounswe2025group10/issues/459), [#441](https://github.com/bounswe/bounswe2025group10/issues/441)).
     - [#480](https://github.com/bounswe/bounswe2025group10/pull/480): PR for the addition of follow/unfollow, points information features (Issues: [#478](https://github.com/bounswe/bounswe2025group10/issues/478), [#460](https://github.com/bounswe/bounswe2025group10/issues/460)).
     - [#487](https://github.com/bounswe/bounswe2025group10/pull/487): PR for the addition of a mobile activity feeds (Issue: [#461](https://github.com/bounswe/bounswe2025group10/issues/461).
-    ### Asya Su Şen (Front end)
+
+### Asya Su Şen (Front end)
 
 1.  **Responsibilities:** I was responsible for everything related to privacy features, distributing the front end tasks, presenting the milestone 3 front end demo, user deletion and account recovery, time based statistics, follow unfollow features.
     
