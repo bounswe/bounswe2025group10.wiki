@@ -28,7 +28,7 @@ Group 10
 -   **Final Design:** [Sequence Diagram](https://github.com/bounswe/bounswe2025group10/wiki/Sequence-Diagram), [Project Class Diagram](https://github.com/bounswe/bounswe2025group10/wiki/Project-Class-Diagram)
 -   **API Documentation:** [zerowaste.ink/api/docs/](https://zerowaste.ink/api/docs/)
 -   **Deployed Web App:** [zerowaste.ink](https://zerowaste.ink)
--   **Mobile Release:** [Link to GitHub Release with .apk]
+-   **Mobile Release:** [app-release.apk](https://github.com/bounswe/bounswe2025group10/releases/download/customer-milestone-3_cmpe451-fall2025/app-release.apk)
 
 ----------
 
@@ -403,4 +403,4 @@ The ZeroWaste v1.0.0 release currently implements compliance with the following 
 -   **Live Deployment:** [zerowaste.ink](https://zerowaste.ink)
 -   **README Instructions:** [README.md](https://github.com/bounswe/bounswe2025group10/blob/customer-milestone-3_cmpe451-fall2025/README.md)
 -   **Docker Setup:** [docker-compose.yml](https://github.com/bounswe/bounswe2025group10/blob/customer-milestone-3_cmpe451-fall2025/application/docker-compose.yml)
--   **Mobile APK:** [Link to release asset]
+-   **Mobile APK:** [app-release.apk](https://github.com/bounswe/bounswe2025group10/releases/download/customer-milestone-3_cmpe451-fall2025/app-release.apk)
