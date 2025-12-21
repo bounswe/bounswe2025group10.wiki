@@ -264,8 +264,10 @@ Group 10
 #### UX & Accessibility Analysis (New Work Only)
 
 -   **Accessibility & Inclusivity:**
--   **Ethical Considerations:**
+- Users can choose between Dark, High Contrast, and Light themes in the Settings page. As part of this, readability issues in specific themes were resolved by fixing low-contrast text. Additionally, the interface offers five different font size options (Extra Small, Small, Medium, Large, and X-Large). All these configurations are managed through a highly intuitive interface within the Settings page, ensuring the application meets the needs of users across all age groups.
 
+-   **Ethical Considerations:**
+- In the Privacy Settings, users can manage their Profile and Statistics Visibility. Furthermore, the Anonymous Mode allows users to hide their names throughout the platform. Users also have the autonomy to delete their accounts at any time. To ensure transparency, a Terms of Service agreement was integrated into the registration process to inform users about the application's policies and functionality.
 ## 4.5 Utilized Standards
 
 ### Compliance Summary
