@@ -397,6 +397,26 @@ The ZeroWaste v1.0.0 release currently implements compliance with the following 
    - [#505](https://github.com/bounswe/bounswe2025group10/pull/505): Reviewed the fix. 
    - [#488](https://github.com/bounswe/bounswe2025group10/pull/488): Pulled the branch, tested and left a comment.
 
+### Mert Kirman (Mobile)
+
+1.  **Responsibilities:**
+  I was responsible for implementing privacy and user experience features in the mobile application, with a focus on user anonymization and challenge management enhancements. My primary responsibilities included designing and developing the Anonymous Mode feature that allows users to control their visibility across the platform, integrating frontend components with existing backend privacy APIs, and ensuring accessibility compliance (WCAG 2.1 AA standards). Additionally, I was tasked with enhancing the challenges screen by implementing deadline visualization features with color-coded urgency indicators to improve user awareness of time-sensitive tasks.
+    
+2.  **Main Contributions:**
+  My main contributions to the MVP phase include the implementation of the User Anonymization feature for mobile, which enables users to toggle Anonymous Mode through a dedicated Privacy Settings section in the profile screen. This involved creating API service methods, implementing responsive UI components with proper state management, and adding comprehensive translations. I also significantly enhanced the Challenges screen by developing deadline display functionality with helper functions that provide users with intuitive, color-coded deadline information (red for overdue/urgent, yellow for approaching, green for normal). Both features demonstrate strong integration with existing backend infrastructure, proper error handling with Alert-based user feedback, and adherence to the application's design patterns and accessibility standards. All implementations were tested, documented, and successfully merged into the main codebase.
+    
+3.  **Significant Issues (Top 3 per category):**
+    
+    -   **Code-Related:**
+        -   [#462](https://github.com/bounswe/bounswe2025group10/issues/462): Implementation of challenge deadline
+        -   [#463](https://github.com/bounswe/bounswe2025group10/issues/463): Implementation of user anonymization controls in the mobile app, allowing users to hide their real identity on public leaderboards and when sharing posts
+    -   **Non-Code-Related:**
+        -   [#456](https://github.com/bounswe/bounswe2025group10/issues/456): Wrote compliance status part of Requirements Review & Acceptance Planning
+4.  **Pull Requests:**
+    
+    -   [#479](https://github.com/bounswe/bounswe2025group10/pull/479): Deadline functionality for challenges, allowing users to create challenges with deadlines and view deadline information with visual urgency indicators
+    -   [#482](https://github.com/bounswe/bounswe2025group10/pull/482): User anonymization feature allowing users to appear anonymous in leaderboards, posts, and comments throughout the platform
+
 ### Asya Su Şen (Front end)
 
 1. **Responsibilities:**  
