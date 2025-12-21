@@ -358,6 +358,40 @@ The ZeroWaste v1.0.0 release currently implements compliance with the following 
     - [#496](https://github.com/bounswe/bounswe2025group10/pull/496): PR for the addition of a full docker compose file.
     
 
+### Başar Temiz (Backend / Integration)
+
+1. **Responsibilities:**  
+   - Backend development and integration  
+   - Real-time communication infrastructure (WebSockets)  
+   - Privacy, activity feeds, and user-related system requirements  
+   - API documentation and deployment-related configurations  
+
+2. **Main Contributions:**  
+   - Implemented WebSocket-based real-time communication using Daphne and ASGI  
+   - Integrated anonymous mode into user privacy settings  
+   - Added and maintained Swagger API documentation  
+   - Designed and implemented domain-specific activity feeds  
+   - Contributed to user privacy, account deletion, and activity feed requirements  
+
+3. **Significant Issues (Top 3 per category):**  
+
+   - **Code-Related:**  
+     - **Issue #451:** Implemented a standardized, chronological, filterable activity feed system supporting likes, comments, following, and viewing both personal and followed users’ activities.  
+     - **Issue #450:** Implemented user account deletion logic ensuring complete data removal within 30 days of a deletion request.  
+     - **Issue #445:** Implemented configurable user profile privacy settings (public, private, followers-only) for bio and waste statistics.  
+
+   - **Non-Code-Related:**  
+     - Coordinating backend changes with frontend and mobile teams for WebSocket integration  
+     - Ensuring privacy requirements align with system-wide behavior and UX expectations  
+
+4. **Pull Requests:**  
+   - **PR #425:** Added WebSocket logic, migrated from Gunicorn to Daphne for async WebSocket support, and updated `settings.py` and `requirements.txt`.  
+   - **PR #477:** Added anonymous mode to privacy settings and integrated Swagger documentation (requested review from @umtsndg).  
+   - **PR #481:** Refactored and implemented domain-specific activity feeds.  
+
+5. **Additional Information:**  
+   The contributions primarily focused on backend robustness, real-time features, privacy compliance, and activity feed architecture. Special emphasis was placed on ensuring scalability, correctness, and alignment with system requirements.
+
 ----------
 
 ## 6. Final Software Release & Setup
