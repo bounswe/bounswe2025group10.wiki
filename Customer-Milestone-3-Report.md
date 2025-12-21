@@ -313,6 +313,30 @@ The ZeroWaste v1.0.0 release currently implements compliance with the following 
     - [#480](https://github.com/bounswe/bounswe2025group10/pull/480): PR for the addition of follow/unfollow, points information features (Issues: [#478](https://github.com/bounswe/bounswe2025group10/issues/478), [#460](https://github.com/bounswe/bounswe2025group10/issues/460)).
     - [#487](https://github.com/bounswe/bounswe2025group10/pull/487): PR for the addition of a mobile activity feeds (Issue: [#461](https://github.com/bounswe/bounswe2025group10/issues/461).
 
+### Samed Kızılhan (Front end)
+
+1. **Responsibilities:**  
+   I was responsible for developing and implementing activity feed and badge system features for the Final Milestone and creating the Web User Scenario for the Final Milestone.
+
+2. **Main Contributions:**  
+   I have created the Web User Scenario for the final presentation. I implemented the activity feed and badge system features. 
+
+3. **Significant Issues (Top 3 per category):**
+
+   - **Code-Related:**
+     - [#443](https://github.com/bounswe/bounswe2025group10/issues/443): Implement required badge system features.
+     - [#451](https://github.com/bounswe/bounswe2025group10/issues/451): Activity Feed feature
+      
+   - **Non-Code-Related:**
+     - [#439](https://github.com/bounswe/bounswe2025group10/issues/439): Planning and Team Process 
+     - Developed [user scenario and drafted the demo plan](https://github.com/bounswe/bounswe2025group10/wiki/Lab-9:-Milestone-3-Demo-Preparation#demo-plan-presentation-flow--key-scenarios) for the frontend team.	
+
+4. **Pull Requests:**
+   - [#500](https://github.com/bounswe/bounswe2025group10/pull/500): Added Activities page that shows activities of the user and followed users, updated the CO2 emission unit as kg.
+   - [#504](https://github.com/bounswe/bounswe2025group10/pull/504): Added Badges tab into the Achievements page and appropriate UI for badge categories and badge progress.
+   - [#505](https://github.com/bounswe/bounswe2025group10/pull/505): Reviewed the fix. 
+   - [#488](https://github.com/bounswe/bounswe2025group10/pull/488): Pulled the branch, tested and left a comment.
+
 ### Asya Su Şen (Front end)
 
 1. **Responsibilities:**  
