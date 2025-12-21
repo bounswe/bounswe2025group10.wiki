@@ -1,4 +1,4 @@
 - Opened PR [#471](https://github.com/bounswe/bounswe2025group10/pull/471), [#472](https://github.com/bounswe/bounswe2025group10/pull/472), [#490](https://github.com/bounswe/bounswe2025group10/pull/490), [#493](https://github.com/bounswe/bounswe2025group10/pull/493), [#497](https://github.com/bounswe/bounswe2025group10/pull/497), [#498](https://github.com/bounswe/bounswe2025group10/pull/498)
 - Completed issues [#450](https://github.com/bounswe/bounswe2025group10/issues/450), [#447](https://github.com/bounswe/bounswe2025group10/issues/447), [#446](https://github.com/bounswe/bounswe2025group10/issues/446), [#445](https://github.com/bounswe/bounswe2025group10/issues/445), [#441](https://github.com/bounswe/bounswe2025group10/issues/441).
  - Opened and completed issue [#499](https://github.com/bounswe/bounswe2025group10/issues/499), [#492](https://github.com/bounswe/bounswe2025group10/issues/492)
-- Wrote 4.5 and 5 in Milestone 3 report
+- Wrote 4.5 and 5 in [Milestone 3 report](https://github.com/bounswe/bounswe2025group10/wiki/Customer-Milestone-3-Report)
