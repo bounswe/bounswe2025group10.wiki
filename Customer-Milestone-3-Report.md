@@ -276,6 +276,26 @@ The ZeroWaste v1.0.0 release currently implements compliance with the following 
     -   [PR #ID]: [Description] - [Conflict Resolution if applicable]
 5.  **Additional Information:**
 
+### Ceyda İrem Irwin (Mobile)
+
+1.  **Responsibilities:** I was responsible for adding the new desired features to the mobile part. 
+    
+2.  **Main Contributions:** Added the follow/unfollow, activity feed for both the user and his/her followings, filtering for waste functionality. Also added the 3 new waste types, input by item option, points system information and fixed the waste chart to display the correct data.
+    
+3.  **Significant Issues (Top 3 per category):**
+    
+    -   **Code-Related:**
+        -   [#461](https://github.com/bounswe/bounswe2025group10/issues/461): Implemented activity feed & following feed
+        -   [#460](https://github.com/bounswe/bounswe2025group10/issues/460): Implemented user follow system (Follow/Unfollow functionality)
+        - [#459](https://github.com/bounswe/bounswe2025group10/issues/459): Implemented visualization customization (time range & waste type filters)
+    -   **Non-Code-Related:**
+        -   Even though I didn't open an issue, i documented the parts 1, 2 and 6 along with my contributions sections of this Customer Milestone 3 Report.
+4.  **Pull Requests:**
+    
+    - [#476](https://github.com/bounswe/bounswe2025group10/pull/476): 2-method waste input, filtering and additional wastes with chart fix (Issues: [#475](https://github.com/bounswe/bounswe2025group10/issues/475), [#459](https://github.com/bounswe/bounswe2025group10/issues/459), [#441](https://github.com/bounswe/bounswe2025group10/issues/441)).
+    - [#480](https://github.com/bounswe/bounswe2025group10/pull/480): PR for the addition of follow/unfollow, points information features (Issues: [#478](https://github.com/bounswe/bounswe2025group10/issues/478), [#460](https://github.com/bounswe/bounswe2025group10/issues/460)).
+    - [#487](https://github.com/bounswe/bounswe2025group10/pull/487): PR for the addition of a mobile activity feeds (Issue: [#461](https://github.com/bounswe/bounswe2025group10/issues/461).
+    
 
 ### Umut Şendağ (Backend)
 
