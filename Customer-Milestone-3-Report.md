@@ -26,8 +26,8 @@ Group 10
 
 -   **Final SRS:** [Software Requirements Specification](https://github.com/bounswe/bounswe2025group10/wiki/Project-%235-%E2%80%90-ZERO-WASTE-CHALLENGE), [Recently Added Requirements](https://github.com/bounswe/bounswe2025group10/wiki/Recently-Added-Requirements)
 -   **Final Design:** [Sequence Diagram](https://github.com/bounswe/bounswe2025group10/wiki/Sequence-Diagram), [Project Class Diagram](https://github.com/bounswe/bounswe2025group10/wiki/Project-Class-Diagram)
--   **API Documentation:** [https://zerowaste.ink/api/docs/](https://zerowaste.ink/api/docs/)
--   **Deployed Web App:** [https://zerowaste.ink](https://zerowaste.ink)
+-   **API Documentation:** [zerowaste.ink/api/docs/](https://zerowaste.ink/api/docs/)
+-   **Deployed Web App:** [zerowaste.ink](https://zerowaste.ink)
 -   **Mobile Release:** [Link to GitHub Release with .apk]
 
 ----------
@@ -302,7 +302,7 @@ The ZeroWaste v1.0.0 release currently implements compliance with the following 
 ## 6. Final Software Release & Setup
 
 -   **Release Tag:** `customer-milestone-3_cmpe451-fall2025`
--   **Live Deployment:** [URL]
--   **README Instructions:** [Link to README.md]
--   **Docker Setup:** [Link to docker-compose.yml]
+-   **Live Deployment:** [zerowaste.ink](https://zerowaste.ink)
+-   **README Instructions:** [README.md](https://github.com/bounswe/bounswe2025group10/blob/customer-milestone-3_cmpe451-fall2025/README.md)
+-   **Docker Setup:** [docker-compose.yml](https://github.com/bounswe/bounswe2025group10/blob/customer-milestone-3_cmpe451-fall2025/application/docker-compose.yml)
 -   **Mobile APK:** [Link to release asset]
