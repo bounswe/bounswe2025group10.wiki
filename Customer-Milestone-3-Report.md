@@ -199,10 +199,67 @@ Group 10
 
 #### Artifacts
 
--   **Link to Frontend Code:** [Link]
+-   **Link to Frontend Code:**
+- [Achievements](https://github.com/bounswe/bounswe2025group10/blob/main/application/front-end/zero-waste/src/pages/Achievements.jsx)
+- [Activities](https://github.com/bounswe/bounswe2025group10/blob/main/application/front-end/zero-waste/src/pages/Activities.jsx)
+- [Challenges](https://github.com/bounswe/bounswe2025group10/blob/main/application/front-end/zero-waste/src/pages/Challenges.jsx)
+- [ActivityCard](https://github.com/bounswe/bounswe2025group10/blob/main/application/front-end/zero-waste/src/components/features/ActivityCard.jsx)
+- [Terms of Services](https://github.com/bounswe/bounswe2025group10/blob/main/application/front-end/zero-waste/src/components/features/TermsModal.jsx)
+- [Navbar](https://github.com/bounswe/bounswe2025group10/blob/main/application/front-end/zero-waste/src/components/layout/Navbar.jsx)
+- [Invite a friend](https://github.com/bounswe/bounswe2025group10/blob/main/application/front-end/zero-waste/src/pages/Invite.jsx)
+- [Leaderboard](https://github.com/bounswe/bounswe2025group10/blob/main/application/front-end/zero-waste/src/pages/Leaderboard.jsx)
+- [Recycling Centers](https://github.com/bounswe/bounswe2025group10/blob/main/application/front-end/zero-waste/src/pages/RecyclingCenters.jsx)
+- [Settings](https://github.com/bounswe/bounswe2025group10/blob/main/application/front-end/zero-waste/src/pages/Settings.jsx)
+- [Statistics](https://github.com/bounswe/bounswe2025group10/blob/main/application/front-end/zero-waste/src/pages/Statistics.jsx)
 -   **Screenshots:**
-    -   [Link] & [Description]
-    -   [Link] & [Description]
+- <img width="404" height="455" alt="Screenshot 2025-12-21 at 14 00 21" src="https://github.com/user-attachments/assets/51b5b529-2539-4884-ba7b-98186cdb4aff" /> 
+- New Challenge Template with Start and Due Date
+- <img width="672" height="699" alt="Screenshot 2025-12-21 at 14 00 52" src="https://github.com/user-attachments/assets/cb9869bd-e66d-4446-8ca1-d25e3cdf3e9d" />
+- User Profile Card
+- <img width="370" height="161" alt="Screenshot 2025-12-21 at 14 04 24" src="https://github.com/user-attachments/assets/e6a63465-c19a-4978-9d99-cf3c88d7371f" />
+- Badges tab in Achievements
+- <img width="1152" height="409" alt="Screenshot 2025-12-21 at 14 04 42" src="https://github.com/user-attachments/assets/c4f6001e-1a6e-4bb4-add2-fe94e424f23a" />
+- Oil&Fats badge
+- <img width="1148" height="404" alt="Screenshot 2025-12-21 at 14 04 49" src="https://github.com/user-attachments/assets/c27e9734-4dd0-4362-b649-5fd9405262b2" />
+- Total Waste Badge
+- <img width="1153" height="418" alt="Screenshot 2025-12-21 at 14 04 56" src="https://github.com/user-attachments/assets/852962d0-0f10-4bb3-aad1-df82df908c80" />
+- Electronic Waste Badge
+- <img width="1161" height="415" alt="Screenshot 2025-12-21 at 14 05 04" src="https://github.com/user-attachments/assets/8718f755-c26a-473b-8ec8-50ccd33afe58" />
+- Metal Waste Badge
+- <img width="1154" height="409" alt="Screenshot 2025-12-21 at 14 05 10" src="https://github.com/user-attachments/assets/734c9bfa-f01b-4b99-957b-06730b0cadd7" />
+- Plastic Waste Badge
+- <img width="1170" height="418" alt="Screenshot 2025-12-21 at 14 05 28" src="https://github.com/user-attachments/assets/31e6a199-fa4e-47fd-b53f-732ca8a6f235" />
+- Glass Waste Badge
+- <img width="1423" height="750" alt="Screenshot 2025-12-21 at 14 05 42" src="https://github.com/user-attachments/assets/900bae5f-71fd-472a-82aa-7f048f75e88f" />
+- Activities Page
+- <img width="1427" height="752" alt="Screenshot 2025-12-21 at 14 06 00" src="https://github.com/user-attachments/assets/eec19fa5-f38b-4f12-8678-fd48e488d51a" />
+- Recycling Centers Page
+- <img width="1112" height="619" alt="Screenshot 2025-12-21 at 14 06 21" src="https://github.com/user-attachments/assets/3a911e4f-0b2f-4024-af34-4b2ac184e6d9" />
+- Waste Statistics
+- <img width="1084" height="493" alt="Screenshot 2025-12-21 at 14 06 33" src="https://github.com/user-attachments/assets/d8e0dd16-28d1-44db-8fa2-872be1223ab1" />
+- Waste Summary in Statistics
+- <img width="1136" height="342" alt="Screenshot 2025-12-21 at 14 06 42" src="https://github.com/user-attachments/assets/a6a6ebb7-6603-41d8-af8b-81f1968c4598" />
+- Environmental Impact in Statistics
+- <img width="1130" height="575" alt="Screenshot 2025-12-21 at 14 06 53" src="https://github.com/user-attachments/assets/fae322eb-36a6-422b-acd7-bf55ca0149a9" />
+- Community Statistics
+- <img width="907" height="501" alt="Screenshot 2025-12-21 at 14 38 14" src="https://github.com/user-attachments/assets/931813f1-8056-487f-8b13-95a697878969" />
+- Settings
+- <img width="890" height="331" alt="Screenshot 2025-12-21 at 14 38 31" src="https://github.com/user-attachments/assets/ad3f6672-4937-4041-85fa-a22306e9250f" />
+- Accessibility in Settings
+- <img width="857" height="689" alt="Screenshot 2025-12-21 at 14 38 58" src="https://github.com/user-attachments/assets/64148c1b-6d95-45a0-b2c7-3bbe2257967b" />
+- Privacy Settings
+- <img width="537" height="293" alt="Screenshot 2025-12-21 at 14 39 13" src="https://github.com/user-attachments/assets/7df760c8-d56d-4d71-8481-e2a5ca53de8c" />
+- Invite a friend feature
+- <img width="225" height="755" alt="Screenshot 2025-12-21 at 16 05 21" src="https://github.com/user-attachments/assets/b5014187-d84d-4bc0-a35a-82d98da71a4f" />
+- Enhanced Navbar
+- <img width="693" height="663" alt="Screenshot 2025-12-21 at 16 15 40" src="https://github.com/user-attachments/assets/65f3d7bf-6c8c-40dd-877a-66afd03ae782" />
+- Terms of Services
+- <img width="1424" height="750" alt="Screenshot 2025-12-21 at 16 16 04" src="https://github.com/user-attachments/assets/39ccb5c8-9808-49cf-b2e9-2728f85c9784" />
+- Enhanced introductory page
+- <img width="1144" height="363" alt="Screenshot 2025-12-21 at 16 09 53" src="https://github.com/user-attachments/assets/2bd2f912-8cb0-49f6-99dc-38bddde3b03c" />
+- Enhanced Leaderboard
+
+
 
 #### UX & Accessibility Analysis (New Work Only)
 
