@@ -480,6 +480,40 @@ The ZeroWaste v1.0.0 release currently implements compliance with the following 
 5. **Additional Information:**  
    The contributions primarily focused on backend robustness, real-time features, privacy compliance, and activity feed architecture. Special emphasis was placed on ensuring scalability, correctness, and alignment with system requirements.
 
+### Cenk Yılmaz (Frontend)
+
+1. **Responsibilities:**
+   - Frontend development and feature implementation
+   - Internationalization (i18n) and localization infrastructure
+   - Accessibility standards and user settings
+   - UI testing and quality assurance
+   - Coordination of frontend tasks for Milestone 3
+
+2. **Main Contributions:**
+   - Implemented a comprehensive localization system using `useLanguage` and translation hooks across all pages.
+   - Developed the global Settings page with a font size adjuster and theme consistency.
+   - Engineered the challenge deadline system, integrating date-pickers and localized metadata cards.
+   - Enhanced authentication security by adding password visibility toggles and improving redirection logic.
+   - Established a frontend testing suite and resolved console warnings to ensure a production-ready UI.
+
+3. **Significant Issues (Top 3 per category):**
+
+   - **Code-Related:**
+     - **Issue #454:** Implemented Internationalization & Localization (i18n) support across the entire platform, including the admin pages.
+     - **Issue #452:** Implemented global accessibility settings allowing users to adjust text size across the application.
+     - **Issue #442:** Developed the frontend logic and UI for challenge deadlines, notifications, and enrolled challenge status cards.
+
+   - **Non-Code-Related:**
+     - **Issue #454:** Milestone 3 Frontend Coordination: Distributed issues and tracked progress for the frontend sprint.
+     - **Issue #300:** Defined the architectural requirements for the global user preferences and settings state management.
+
+4. **Pull Requests:**
+   - **PR #488:** Final Frontend Sprint: Implemented i18n, accessibility settings, challenge deadlines, and authentication UI improvements (6,635+ additions).
+   - **PR #505:** Added comprehensive unit tests and fixed UI warnings to ensure component reliability.
+
+5. **Additional Information:**
+   The contributions focused on making the platform inclusive and user-friendly through accessibility and localization. Significant effort was placed on the "Final Phase" milestone to ensure all frontend features were tested, localized, and integrated seamlessly before the release.
+
 ----------
 
 ## 6. Final Software Release & Setup
