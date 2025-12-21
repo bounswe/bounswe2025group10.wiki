@@ -310,9 +310,9 @@ The ZeroWaste v1.0.0 release currently implements compliance with the following 
 	- [#446](https://github.com/bounswe/bounswe2025group10/issues/446): UI for following a user feature
 
     -   **Non-Code-Related:**
-	- [https://github.com/bounswe/bounswe2025group10/issues/509](509): I presented Milestone 3 front end demo
-	- [https://github.com/bounswe/bounswe2025group10/issues/455](#455): I wrote user experience assessment part of requirements review & acceptance planning
-	- [https://github.com/bounswe/bounswe2025group10/issues/510](#510): Distributed front end issues for Milestone 3
+	- [#509](https://github.com/bounswe/bounswe2025group10/issues/509): I presented Milestone 3 front end demo
+	- [#455](https://github.com/bounswe/bounswe2025group10/issues/455): I wrote user experience assessment part of requirements review & acceptance planning
+	- [#450](https://github.com/bounswe/bounswe2025group10/issues/510): Distributed front end issues for Milestone 3
 
 4.  **Pull Requests:**
     	- [#490](https://github.com/bounswe/bounswe2025group10/pull/490): Preferences page, account recovery and deletion added - I had a very big conflict and had to split preferences page from settings to deal with it
