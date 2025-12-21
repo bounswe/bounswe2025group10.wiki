@@ -24,10 +24,10 @@ Group 10
 
 ## 2. Project Documentation
 
--   **Final SRS:** [Link to updated SRS v1.0.0]
--   **Final Design:** [Link to updated UML Diagrams]
--   **API Documentation:** [Link to Swagger/OpenAPI]
--   **Deployed Web App:** [Link]
+-   **Final SRS:** [Software Requirements Specification](https://github.com/bounswe/bounswe2025group10/wiki/Project-%235-%E2%80%90-ZERO-WASTE-CHALLENGE), [Recently Added Requirements](https://github.com/bounswe/bounswe2025group10/wiki/Recently-Added-Requirements)
+-   **Final Design:** [Sequence Diagram](https://github.com/bounswe/bounswe2025group10/wiki/Sequence-Diagram), [Project Class Diagram](https://github.com/bounswe/bounswe2025group10/wiki/Project-Class-Diagram)
+-   **API Documentation:** [https://zerowaste.ink/api/docs/](https://zerowaste.ink/api/docs/)
+-   **Deployed Web App:** [https://zerowaste.ink](https://zerowaste.ink)
 -   **Mobile Release:** [Link to GitHub Release with .apk]
 
 ----------
