@@ -32,18 +32,30 @@ Group 10
 
 ----------
 
+
 ## 3. Project Review
 
 ### Executive Summary
 
-1.  **Project Status Summary:**
-2.  **Deliverable Status:**
-3.  **Final Release Notes:**
-4.  **Process Improvements:**
-5.  **Final Milestone Demo Reflections:**
-6.  **What Could Have Been Done Differently:**
+1. **Project Status Summary:**  
+   The project has reached a stable and functional state. The backend operates reliably, while the frontend and mobile applications are practical, user-friendly, and aligned with the project’s goals. A custom domain has been successfully deployed, and the majority of features that were planned to be implemented by the beginning of the semester have been completed correctly and integrated into the system.
 
-----------
+2. **Deliverable Status:**  
+   All major deliverables have been completed. The frontend, mobile application, and backend services are fully implemented and integrated. The system is live and accessible online at **zerowaste.ink**, meeting the expected scope and functionality defined in the project milestones.
+
+3. **Final Release Notes:**  
+   The final release includes a fully functional backend API, a responsive web frontend, and a working mobile application. Core features are stable, the deployment is complete, and the system is publicly accessible through the project domain. Overall, the release reflects a cohesive and usable product.
+
+4. **Process Improvements:**  
+   Throughout the project, iterative development and integration helped identify issues early and improved overall system stability. Coordination between backend, frontend, and mobile development ensured consistent feature delivery and smoother deployment.
+
+5. **Final Milestone Demo Reflections:**  
+   The final demo successfully showcased the end-to-end functionality of the system. However, frontend performance could have been improved further by ensuring that JSON files and data representations were more efficiently structured and handled on the client side.
+
+6. **What Could Have Been Done Differently:**  
+   With additional time and resources, more features and enhancements could have been implemented. Further refinement of existing features and additional functionality would have improved the overall completeness and polish of the project.
+
+
 
 ## 4. Progress Based on Teamwork
 
