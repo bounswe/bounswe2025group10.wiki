@@ -7,7 +7,7 @@
 - Identified missing requirements, created the necessary issues, and organized the remaining tasks by assigning them across the entire team.
 
 ## Berkay Ak
-- Detected incomplete requirements and generated corresponding issues. Alongside Ceyda and Mert, coordinated the distribution of Milestone 3 tasks within the mobile team.
+- Detected incomplete requirements and generated corresponding issues. Alongside Ceyda and Mert, coordinated the distribution of Milestone 3 tasks within the mobile team.[#457](https://github.com/bounswe/bounswe2025group10/issues/457),[#511](https://github.com/bounswe/bounswe2025group10/issues/511).
 
 ## Cenk Yılmaz
 - Prepared and wrote the Lab 9 report.
