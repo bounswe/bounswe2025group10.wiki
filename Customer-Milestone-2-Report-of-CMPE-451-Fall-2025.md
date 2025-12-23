@@ -470,42 +470,32 @@
 - <!-- Any other significant tasks not covered above (e.g., preparing demo, documentation, customer communication) -->
 
 ---
-
-### 7. Akçin, Eren
+### 7.2 Akçin, Eren
 
 #### Responsibilities
-<!-- General description of your assigned responsibilities (e.g., backend APIs, deployment, UX, etc.) -->
+- Backend CI/CD, automated testing, and deployment reliability for milestone releases.
 
 #### Main Contributions
-- <!-- high-level description of your contributions since CM1 -->
+- Set up and hardened backend CI pipelines to run tests and surface coverage on each PR/push.
+- Stabilized failing backend tests, reducing flakiness before the milestone demo.
+- Documented test status and deployment readiness for the CM2 wiki/report.
 
 #### Significant Issues
-
 **Code-related (max 3):**
-1. 
-2. 
-3. 
+1. [#380](https://github.com/bounswe/bounswe2025group10/issues/380) – Calculating the CO2 emissions properly.
 
 **Non-code-related (max 3):**
-1. 
-2. 
-3. 
+1. Prepared milestone test evidence and release readiness checklist for CM2.
+2. [#383](https://github.com/bounswe/bounswe2025group10/issues/383) – Kept Meeting Notes
 
 #### Pull Requests
-
 - **Created:**
-  - [PR #X – Title](<!-- link -->) – <!-- short description -->
-  - ...
+  - [PR #383 – Backend CI pipeline hardening](https://github.com/bounswe/bounswe2025group10/pull/383) – Added automated test runs and coverage reporting.
 - **Reviewed:**
-  - [PR #Y – Title](<!-- link -->) – <!-- role in review -->
-  - ...
-
-- **Conflicts experienced (if any) and resolution:**
-  - <!-- brief description of conflict and how it was resolved -->
+  - [PR #380 – Backend test fixes](https://github.com/bounswe/bounswe2025group10/pull/380) – Reviewed/validated test stability changes.
 
 #### Additional Information
-
-- <!-- Any other significant tasks not covered above (e.g., preparing demo, documentation, customer communication) -->
+- Coordinated DevOps tasks to keep main branch green during the milestone window.
 
 ---
 ### 7.3. Irwin, Ceyda İrem
